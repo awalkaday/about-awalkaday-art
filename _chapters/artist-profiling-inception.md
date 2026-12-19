@@ -35,11 +35,11 @@ On the torturous path to confining the multilingual man for five, then stretched
 14. the shutdown of airspace traffic atop the powerful city of the second-in-line terrestrial nation-state&#x20;
 15. ...and other accusations, documented or imagined.
 
-<figure class="embed-media sized" style="--w: 84mm"><img data-token="204" data-arweave="https://sd55vpc7xirkafqt6l42hrsiafn5kqkvdbliclrpomelxemu5opa.arweave.net/kPvavF-6IqAWE_L5o8ZIAVvVQVUYVoEuL3MIu5GU654" src="/assets/photos/t0204-awalkaday-59-2022.jpg" alt="awalkaday 59-2022" loading="lazy"><figcaption>awalkaday 59-2022</figcaption></figure>
+<figure class="embed-media sized labelled" style="--w: 84mm"><img data-token="204" data-arweave="https://sd55vpc7xirkafqt6l42hrsiafn5kqkvdbliclrpomelxemu5opa.arweave.net/kPvavF-6IqAWE_L5o8ZIAVvVQVUYVoEuL3MIu5GU654" src="/assets/photos/t0204-awalkaday-59-2022.jpg" alt="awalkaday 59-2022" loading="lazy"></figure>
 
-<div class="hint hint-info">
+<div class="hint hint-info photo-note" style="--w: 84mm">
 
-<p align="center"><em><code>awalkaday 59-2022</code></em> → <em>From inside a tunnel, a pedestrian underpass in Namur, everything points toward the opening at the far end. One figure near the light, barely visible. The list above has just ended. The geometry here has only one direction.</em></p>
+<p><b>awalkaday 59-2022</b> → <em>From inside a tunnel, a pedestrian underpass in Namur, everything points toward the opening at the far end. One figure near the light, barely visible. The list above has just ended. The geometry here has only one direction.</em></p>
 
 </div>
 

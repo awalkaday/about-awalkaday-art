@@ -59,6 +59,7 @@
   --color-text:   #131313;   /* ink */
   --color-muted:  #4F4F4B;
   --color-rule:   #B9B9B5;
+  --color-label:  #E7E8E4;   /* notes */
   --color-tint:   #F0F0ED;   /* code, table heads */
   --accent:       var(--color-text);   /* optional yellow edition: #F2B705 */
 }
@@ -889,20 +890,30 @@ pre code { background: none; padding: 0; overflow-wrap: anywhere; }
 .pagedjs_page_content > nav { display: none !important; }
 
 
-/* ── Hint blocks ──────────────────────────────────────────────── */
-/* Monochrome: the hint kinds differ by rule weight, not by colour */
+/* ── Notes ────────────────────────────────────────────────────── */
+/* A grey label, as beside a work in an exhibition, with the black line of the web pages.
+   The kinds differ by the weight of the line, not by colour. */
 .hint {
-  margin: 4mm 0;
-  padding: 2.5mm 4mm;
-  border-left: 2pt solid var(--color-muted);
+  margin: 4mm 0 5mm;
+  padding: 3.2mm 4.5mm 3.4mm;
+  border-left: 2pt solid var(--color-text);
+  background: var(--color-label);
   font-size: 9.5pt;
   page-break-inside: avoid;
   break-inside: avoid;
 }
-.hint-info    { border-left-color: var(--color-text); }
+.hint p { margin: 0; text-indent: 0; text-align: left; }
+.hint p + p { padding-top: 2mm; }
+.hint code { background: none; padding: 0; }
 .hint-warning { border-left-width: 3pt; }
-.hint-danger  { border-left-width: 4pt; border-left-color: var(--color-text); }
+.hint-danger  { border-left-width: 4pt; }
 .hint-success { border-left-style: double; border-left-width: 3pt; }
+
+/* A note about a photograph: "name → text". The name is printed here, so the photograph carries no caption. */
+.hint.photo-note { font-size: 9pt; line-height: 1.38; }
+.hint.photo-note b { font-family: var(--font-mono); font-size: 7.4pt; font-weight: 700; }
+/* directly under its photograph, at the same width: class "labelled" on the figure, the same --w on both */
+.hint.photo-note[style] { width: var(--w); margin: 0 auto 5mm; }
 
 
 /* ── Arweave media embeds ─────────────────────────────────────── */
@@ -1310,7 +1321,15 @@ pre {
 #postscript { page: register; }
 
 /* a note under a full-page photograph */
-.plate-page figcaption.noted { right: 21mm; bottom: auto; top: 192.5mm; line-height: 1.35; }
+.plate-page figcaption.noted {
+  right: 21mm;
+  bottom: auto;
+  top: 188.6mm;                /* touches the print, like the other labels */
+  padding: 2.6mm 4.5mm 2.8mm;
+  border-left: 2pt solid var(--color-text);
+  background: var(--color-label);
+  line-height: 1.35;
+}
 .plate-page figcaption em {
   display: block;
   margin-top: 0.8mm;
@@ -1389,3 +1408,4 @@ pre {
   font-weight: 600;
   letter-spacing: -0.01em;
 }
+.fx-inset .chapter figure.embed-media.sized.labelled:not(.plate) { margin-bottom: 0; }
