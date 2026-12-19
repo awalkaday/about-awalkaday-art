@@ -95,7 +95,7 @@ _A token of gratitude goes to:_&#x20;
 
 <h4 align="right">Artist Residency</h4>
 
-<div align="right"><figure><img src="/assets/external/hectolitre-logo-black.png" alt="Hectolitre logo" width="120"><figcaption>Artist-in-residence at <a href="https://hectolitre.space/">Hectolitre</a> while editing this book</figcaption></figure></div>
+<div align="right"><figure><img src="/assets/external/hectolitre-logo-black.png" alt="Hectolitre logo" width="120"><figcaption>Artist-in-residence at <a href="https://hectolitre.space/">Hectolitre</a> while editing this book <em>('25-'26)</em></figcaption></figure></div>
 
 #### Political Asylum Overseers
 
