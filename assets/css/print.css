@@ -1107,3 +1107,30 @@ pre {
   font-family: var(--font-mono);
   font-size: 8pt;
 }
+
+/* ── Pictures side by side ──────────────────────────────────────
+     <div class="photo-row"> two figures </div>         half the text width each
+     <div class="photo-row small"> two figures </div>   56mm each, for badges */
+.photo-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 6mm;
+  clear: both;
+  margin: 5mm 0;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+.fx-inset .chapter .photo-row figure.embed-media:not(.plate) {
+  float: none;
+  flex: 1 1 0;
+  width: auto;
+  min-width: 0;
+  margin: 0;
+}
+.fx-inset .chapter .photo-row figure.embed-media:not(.plate) img {
+  max-height: 85mm;
+}
+.fx-inset .chapter .photo-row.small figure.embed-media:not(.plate) {
+  flex: 0 0 56mm;
+}
