@@ -46,6 +46,7 @@ def words(text):
         found = {k: v.strip().strip('"') for k, v in re.findall(r"(?m)^(title|description):\s*(.*)$", m[1])}
         head = f"{found.get('title', '')} {found.get('description', '')} "
     text = re.sub(r"\{%.*?%\}", "", text)
+    text = re.sub(r"(?s)<table[^>]*data-view=\"cards\".*?</table>", "", text)                 # GitBook link cards: menus, not text
     text = re.sub(r"<figcaption>\s*awalkaday [\d.]+-\d+\s*</figcaption>", "", text)      # print places photographs differently
     text = re.sub(r"(?m)^\[[\w-]+\.md\]\([^)]*\)$", "", text)                       # web navigation stubs
     text = re.sub(r"(?m)^(<p[^>]*>)?(<strong>)?<code>[\w-]+</code>(</strong>)?(</p>)?$",

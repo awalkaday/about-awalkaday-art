@@ -32,8 +32,8 @@
   <header class="site-header" role="banner">
     <a href="{{ '/' | relative_url }}" class="site-title">{{ site.title }}</a>
     <nav class="site-nav" aria-label="Main navigation">
-      <a href="{{ '/impression/' | relative_url }}" class="nav-print-link" title="Open print / PDF view">
-        Print → PDF
+      <a href="{{ '/pdf/' | relative_url }}" class="nav-print-link" title="Read the draft edition {{ site.pdf.version }}: {{ site.pdf.pages }} pages, {{ site.pdf.size }}">
+        PDF {{ site.pdf.version }}
       </a>
     </nav>
   </header>

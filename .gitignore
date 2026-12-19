@@ -4,3 +4,7 @@
 vendor/
 __pycache__/
 .photo-cache/
+
+# the published PDF, fetched at deployment (scripts/fetch-pdf.py)
+/pdf/
+/_pdf.yml

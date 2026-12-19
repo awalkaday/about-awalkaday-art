@@ -22,6 +22,13 @@ social:
 url: "https://printlab.awalkaday.art"   # ← change to your chosen subdomain
 baseurl: ""                         # leave empty for apex subdomain
 
+# The published PDF (page /pdf/). The live site finds the newest release by itself (scripts/fetch-pdf.py); these values
+# are used for local builds and if GitHub does not answer.
+pdf:
+  version: "v0.3.1"
+  pages: 128
+  size: "33 MB"
+
 # Build
 markdown: kramdown
 highlighter: rouge
@@ -51,6 +58,7 @@ exclude:
   - docs/
   - CITATION.cff
   - _chapters/
+  - data/register.md
   - "*.sh"
 
 include:

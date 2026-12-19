@@ -15,7 +15,7 @@ rewrite the chapters to embed the local copies.
 Keys and names
   * The token ID is the key. Photo names are NOT unique (5 repeat, 30 are ".5"
     variants), so a name is only used to look a token up in the register
-    (postscript.md), and only when it matches exactly one row.
+    (data/register.md), and only when it matches exactly one row.
   * Anything ambiguous goes to data/photos-needs-review.csv. Settle it once in
     data/photo-overrides.csv  (columns: arweave_txid,token_id).
 
@@ -54,7 +54,7 @@ def read_register(path=None):
     The link behind the title may be Foundation, Manifold or anything else; the token ID is read from the
     last cell, the contract from a Foundation-style link when there is one (else the default contract).
     """
-    text = (Path(path) if path else ROOT / "postscript.md").read_text(encoding="utf-8")
+    text = (Path(path) if path else ROOT / "data" / "register.md").read_text(encoding="utf-8")
     out = {}
     for row in re.findall(r"<tr>(.*?)</tr>", text, flags=re.S)[1:]:
         cells = re.findall(r"<td[^>]*>(.*?)</td>", row, flags=re.S)

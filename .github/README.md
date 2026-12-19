@@ -78,6 +78,7 @@ Place them in `impression.md`; names, places and dates come from `_data/tokens.c
 | One plate opposite a quiet page | `{% include quiet.html token="133" %}` then `plate.html` with `quiet="yes"` |
 | A walk, eight photographs over a spread | `{% include walk.html title="…" dates="…" tokens="8 IDs" %}` |
 | Visual index of all 263 | `{% include visual-index.html %}` (in `_chapters/postscript.md`) |
+| The same on the web, by year | `{% include photo-index.html %}` (in `postscript.md`); GitBook's table is kept in `data/register.md` |
 
 In the text: `<figure class="embed-media sized" style="--w: 78mm">` centres one photograph at that width (the text area is
 170 × 168 mm), `<div class="photo-row">` puts pictures side by side (`small` for badges, `three` for three). A note under a
@@ -215,6 +216,7 @@ A release is only made on purpose; pushing to `printlab` never makes one (it onl
 
 * **Make one:** `git tag -a v0.3.0 <commit> -m "Walking Memories v0.3.0" && git push origin v0.3.0`, on a commit of `printlab`. The "Run workflow" button is not available, because `release.yml` is not on the default branch (`book`).
 * **Rehearse first:** a tag such as `v0.3.0-rc.1` publishes the same files as a candidate. A published version is never replaced: a correction gets the next number.
+* **The PDF on the website.** The button at the top of every page opens `/pdf/`: computers show the book there, phones get a button to open it. `deploy.yml` runs `scripts/fetch-pdf.py`, which fetches the newest released PDF (never an `-rc`); the file is not committed. After a release, `release.yml` runs the last deployment again so that the site shows the new edition. If it does not: Actions > Build and deploy > latest run > Re-run all jobs.
 * **Notes for readers:** write them in `.github/releases/<version>.md` before tagging. Without that file, GitHub lists the pull requests.
 * **Version in the PDF:** the release prints "Draft edition: v0.3.0" in the Imprint (`_includes/edition.html`) and writes it in the metadata. Test PDFs carry no version.
 * **Versions:** semver. `v0.x.y` are drafts towards the final edition and are marked pre-release; `v1.0.0` is the first final edition; `-rc.1` suffixes are also pre-release. Raise the minor number for a content change a reader would notice (a chapter, a layout, new photographs), the patch number for corrections.
