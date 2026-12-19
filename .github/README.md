@@ -62,6 +62,10 @@ Re-render: `mmdc -i docs/flow.mmd -o docs/flow.svg`.</sub>
   800 px copy with `srcset`.
 * Result: the print book and the web book load only local files. 55 images are mirrored.
 
+* **How many?** 263, checked on 2026-12-19 against Ethereum and Arweave: 263 tokens, 263 different pictures, no clones.
+  Five names are used by two *different* photographs each, so write the token ID when it matters. `data/tokens.csv` holds
+  every token's name, date, place, season, gallery file and SHA-256; rebuild it with `scripts/token-ledger.py`.
+
 ## 4. How text moves
 
 ```
@@ -122,6 +126,7 @@ sentence over. A chapter can be added to the map but must not be regenerated who
 | Check links in a PDF | `python3 scripts/check-pdf-links.py out.pdf` | Python 3, pypdf |
 | Contact sheets | `python3 scripts/contact-sheets.py out.pdf sheets/` | Python 3, Pillow, poppler (`pdftoppm`) |
 | Mirror / refresh photos | `python3 scripts/fetch-photos.py --max-px 1600 --external --rewrite` | Python 3, Pillow, internet (Arweave, an Ethereum RPC) |
+| Count the tokens, check the register | `python3 scripts/token-ledger.py` (`--check` works offline) | Python 3, internet (Arweave, an Ethereum RPC) |
 | Shrink `.gitbook` images | `python3 scripts/shrink-assets.py --apply` | Python 3, Pillow |
 | Compare GitBook, web, print | `python3 scripts/content-sync.py {incoming,drift,toc}` | Python 3, git |
 | Vendor Paged.js once (already done) | `scripts/vendor-pagedjs.sh` | bash, curl, internet |
