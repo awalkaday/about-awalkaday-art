@@ -8,7 +8,7 @@ title: "Walking Memories — Print / PDF"
 <div class="book-cover" id="cover">
   <h1 class="book-title">Walking<br>Memories</h1>
   <p class="book-subtitle">An open-source artist's book tracing the digital footprints of an exiled wanderer and his Belgian pixels during an eight-year odyssey</p>
-  <p class="book-tagline">
+  <p class="book-tagline" lang="fr">
     <span>Ceci <del>n’</del></span>
     <span>est <del>pas</del></span>
     <span>un Livre</span>
