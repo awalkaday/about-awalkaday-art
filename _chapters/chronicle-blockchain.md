@@ -36,10 +36,6 @@ About half a year onward, in the midst of his desperate migration to a nomadic l
 
 In the virtual realm of blockchain-based art platforms, the artist created a profile on behalf of his work, then listed artworks on [Coinbase](https://wallet.coinbase.com/assets/nft/collection/0xe31801c2e58b151c3ded2cb29da56147b7f27eb1?chainId=1), [Foundation](https://foundation.app/collection/awalkaday-art), [Rightclick](https://rc.xyz/daqhris/collections/awalkaday.art), [The Hug](https://thehug.xyz/artists/daqhris/portfolio/gallery/86a4f0a8-5609-4885-a9e2-ca0b625082e9), [Zora](https://zora.co/collect/eth:0xe31801c2e58b151c3ded2cb29da56147b7f27eb1), [SuperRare](https://superrare.com/daqhris?artwork=ONLY_SERIES), [Manifold](https://manifold.gallery/eth:0xE31801C2E58b151C3deD2cB29dA56147b7f27eB1), [Highlight](https://highlight.xyz/mint/ethereum:0xE31801C2E58b151C3deD2cB29dA56147b7f27eB1) and [OpenSea](https://opensea.io/collection/awalkaday-art) starting from the second half of 2023.
 
-<div class="embed-link">
-  <a href="https://foundation.app/collection/awalkaday-art" rel="noopener" target="_blank">foundation.app</a>
-</div>
-
 As an artist, coder and hacker with published work on a blockchain, he participated in a 3-day international hackathon and gathering of Ethereum software developers organized by [ETHGlobal](https://ethglobal.com/events/brussels) and held for one time only in Brussels, Belgium (July 2024).&#x20;
 
 It's uncertain if the Goddess of unpredictable fate and luck had to intervene for an undocumented person tethered to one country, in order to gift his timeline with three last-minute acts of good fortune. Firstly, the relocation of large-scale events out of Paris due to lodging reasons linked to concurrent Olympic Games.&#x20;
