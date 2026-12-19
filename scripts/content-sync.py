@@ -7,9 +7,10 @@ Keep the three copies of the text honest:  GitBook (branch `book`)  ->  web page
         page and print chapter each change belongs to, and whether we also edited that page
         here (= a merge conflict is likely).  --patch prints the GitBook-side diffs.
 
-    python3 scripts/content-sync.py drift [--min 0.98] [--diff CHAPTER]
-        How far each print chapter (_chapters/*.md) has drifted from its web page.
-        1.00 = same text.  Photos and front matter are ignored.  --diff shows the lines.
+    python3 scripts/content-sync.py drift [--diff CHAPTER]
+        Wording differences between each print chapter (_chapters/*.md) and its web page.
+        Only the words a reader sees are compared: markup, links, photos, page labels
+        (FRONT-1, 12 ...) and where the title is stored do not count.  --diff shows the words.
 
     python3 scripts/content-sync.py toc
         Cross-checks SUMMARY.md (GitBook's table of contents), _data/toc.yml (the web menu),
@@ -17,7 +18,7 @@ Keep the three copies of the text honest:  GitBook (branch `book`)  ->  web page
 
 The page <-> chapter map lives in data/chapters-map.csv. Standard library only.
 """
-import argparse, csv, difflib, re, subprocess, sys
+import argparse, csv, difflib, html, re, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -32,10 +33,26 @@ def chapter_map():
         return [(r["chapter"], r["web_page"]) for r in csv.DictReader(f)]
 
 
-def body_lines(text):
-    text = re.sub(r"\A﻿?---.*?---\n", "", text.replace("\r\n", "\n"), count=1, flags=re.S)
-    text = re.sub(r"<img[^>]*>", "<img>", text)               # photo paths differ by design
-    return [l.strip() for l in text.split("\n") if l.strip()]
+LABEL = re.compile(r"(COVER|OUTLINE|(FRONT|ANNEX|BACK)-\d+|\d{1,2})$")
+
+
+def words(text):
+    """The words a reader sees, without markup. Title and description may sit in the front matter."""
+    text = text.lstrip("\ufeff").replace("\r\n", "\n")
+    head, m = "", re.match(r"---\n(.*?)\n---\n", text, re.S)
+    if m:
+        text = text[m.end():]
+        found = {k: v.strip().strip('"') for k, v in re.findall(r"(?m)^(title|description):\s*(.*)$", m[1])}
+        head = f"{found.get('title', '')} {found.get('description', '')} "
+    text = re.sub(r"\{%.*?%\}", "", text)
+    text = re.sub(r"(?m)^\[[\w-]+\.md\]\([^)]*\)$", "", text)                       # web navigation stubs
+    text = re.sub(r"(?m)^(<p[^>]*>)?(<strong>)?<code>[\w-]+</code>(</strong>)?(</p>)?$",
+                  lambda m: "" if LABEL.search(re.sub("<[^>]+>", "", m[0])) else m[0], text)   # page label at the foot
+    text = re.sub(r"→ (\[`[^`]*`\]\([^)]*\)|<a class=\"toc-page\".*?</a>)", "→ ", text)        # Reading Guide numbers
+    text = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", text)
+    text = html.unescape(html.unescape(re.sub(r"<[^>]+>", " ", text)))
+    text = re.sub(r"[*_`~#\\>|]", " ", head + text)
+    return re.sub(r"\s+([,.;:!?])", r"\1", text).split()
 
 
 def cmd_incoming(a):
@@ -63,20 +80,22 @@ def cmd_incoming(a):
 
 
 def cmd_drift(a):
-    rows = []
+    differ = 0
     for c, w in chapter_map():
         cp, wp = ROOT / "_chapters" / f"{c}.md", ROOT / w
+        if a.diff and a.diff != c:
+            continue
         if not cp.exists() or not wp.exists():
-            rows.append((0.0, c, w, "missing")); continue
-        A, B = body_lines(cp.read_text(encoding="utf-8")), body_lines(wp.read_text(encoding="utf-8"))
-        if a.diff == c:
-            print("\n".join(difflib.unified_diff(B, A, f"web:{w}", f"print:_chapters/{c}.md", lineterm="", n=1)))
-            return
-        rows.append((difflib.SequenceMatcher(None, A, B, autojunk=False).ratio(), c, w, ""))
-    for r, c, w, note in sorted(rows):
-        if r < a.min:
-            print(f"{r:5.2f}  {c:30} <- {w} {note}")
-    print(f"\n{sum(1 for r in rows if r[0] < a.min)} of {len(rows)} chapters differ from their web page by more than {round((1-a.min)*100)}%")
+            print(f"{c:32} missing"); differ += 1; continue
+        web, prt = words(wp.read_text(encoding="utf-8")), words(cp.read_text(encoding="utf-8"))
+        ops = [o for o in difflib.SequenceMatcher(None, web, prt, autojunk=False).get_opcodes() if o[0] != "equal"]
+        if ops:
+            differ += 1
+            print(f"{c:32} {len(ops)} place(s)  <- {w}")
+        if a.diff:
+            for _, i, j, k, l in ops:
+                print(f"  ...{' '.join(web[max(0, i-5):i])}\n      web:   {' '.join(web[i:j]) or '-'}\n      print: {' '.join(prt[k:l]) or '-'}")
+    print(f"\n{differ} of {1 if a.diff else len(chapter_map())} chapters differ in wording from their web page")
 
 
 def cmd_toc(a):
@@ -97,6 +116,6 @@ def cmd_toc(a):
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 sub = ap.add_subparsers(dest="cmd", required=True)
 p = sub.add_parser("incoming"); p.add_argument("--ref", default="origin/book"); p.add_argument("--patch", action="store_true"); p.set_defaults(f=cmd_incoming)
-p = sub.add_parser("drift"); p.add_argument("--min", type=float, default=0.98); p.add_argument("--diff"); p.set_defaults(f=cmd_drift)
+p = sub.add_parser("drift"); p.add_argument("--diff"); p.set_defaults(f=cmd_drift)
 p = sub.add_parser("toc"); p.set_defaults(f=cmd_toc)
 a = ap.parse_args(); a.f(a)

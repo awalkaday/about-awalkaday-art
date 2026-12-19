@@ -15,11 +15,11 @@
 
 <p align="center">◈</p>
 
-<h3 align="center">book.awalkaday.art</h3>
+<h3 align="center">book.awalkaday.art<br>printlab.awalkaday.art</h3>
 
 <p align="center"><strong>Made in the Kingdom of Belgium</strong><br><em>An Undocumented Artistic Product Of Afro-Surrealism,</em><br><em>By An Undocumented Artist On The Land of Surrealism.</em></p>
 
-<h4 align="center"><code>32</code> Pages — ENGLISH — Black &#x26; White Digital Photography</h4>
+<h4 align="center"><code>32</code> Chapters — ENGLISH — Black &#x26; White Digital Photography</h4>
 
 <h4 align="center">Source Code: <a href="https://github.com/awalkaday/about-awalkaday-art/tree/book">github.com/awalkaday/about-awalkaday-art/tree/book</a></h4>
 
