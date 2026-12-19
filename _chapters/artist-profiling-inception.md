@@ -66,7 +66,7 @@ Until the day his exhausted mind and hypervigilant body gave an incorrect locati
 
 ### Loss, Silence, Rebirth
 
-After half a year of posting on [Instagram](../evolution-of-a-trek-on-platforms/instagram.md) and coding on [GitHub](../evolution-of-a-trek-on-platforms/github.md) — from the second continent he had discovered in his lifetime — the mission was abruptly halted. His laptop crashed; his smartphone was stolen. Both losses occurred within the refugee camp enclosure in Francophone Belgium, at the start of 2018.
+After half a year of posting on [Instagram](#evolution-instagram) and coding on [GitHub](#evolution-github) — from the second continent he had discovered in his lifetime — the mission was abruptly halted. His laptop crashed; his smartphone was stolen. Both losses occurred within the refugee camp enclosure in Francophone Belgium, at the start of 2018.
 
 Three years later, during the season of blooming lush gardens in 2020, the photographic odyssey relaunched. Funded by earnings from a painting job, the lonely photo walks were ran from an attic room in Bastogne — near the Belgian-Luxembourg border — until the season of dry skin shivering in 2022.&#x20;
 

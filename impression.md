@@ -5,7 +5,7 @@ sitemap: false
 title: "Walking Memories — Print / PDF"
 ---
 
-<div class="book-cover">
+<div class="book-cover" id="cover">
   <h1 class="book-title">Walking<br>Memories</h1>
   <p class="book-subtitle">An open-source artist's book tracing the digital footprints of an exiled wanderer and his Belgian pixels during an eight-year odyssey</p>
   <p class="book-tagline">

@@ -1083,3 +1083,15 @@ p[align]         { text-indent: 0; }
   font-size: 8pt;
   margin: 2mm 0;
 }
+
+/* ── Reading Guide: real page numbers ───────────────────────────
+   Paged.js looks the number up from the link's target while it lays the
+   book out, so the list can never disagree with the folios.
+     <a class="toc-page" href="#chapter-id"></a>                 → 13
+     <a class="toc-page" href="#chapter-id"><code>FRONT-1</code> · </a> → FRONT-1 · 3
+   Keep the selector this plain: with `:has()` on it Paged.js never finishes. */
+.toc-page::after {
+  content: target-counter(attr(href), page);
+  font-family: var(--font-mono);
+  font-size: 8pt;
+}

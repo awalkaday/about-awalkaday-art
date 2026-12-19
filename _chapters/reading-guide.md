@@ -4,49 +4,49 @@
 
 ## Contents
 
-* Walking Memories                                      → [`COVER`](./)
-* One Step Forward                                      → [`OUTLINE`](one-step-forward.md)
-* ARTIST STATEMENT                                      → [`FRONT-1`](artist-statement.md)
+* Walking Memories                                      → <a class="toc-page" href="#cover"><code>COVER</code> · </a>
+* One Step Forward                                      → <a class="toc-page" href="#one-step-forward"><code>OUTLINE</code> · </a>
+* ARTIST STATEMENT                                      → <a class="toc-page" href="#artist-statement"><code>FRONT-1</code> · </a>
   * First Steps
   * Technical Start-up
   * Memory Work
   * Writing Oneself, Third Person
-* READING GUIDE                                      → [`FRONT-2`](reading-guide.md)
-* Introduction to the Photo Series                   → [`1`](introduction-to-the-photo-series.md)
-* Beyond Pixels: A Stroll into Nature                → [`2`](beyond-pixels-a-stroll-into-nature.md)
-* Mobile Studio and Digital Toolkit                  → [`3`](mobile-studio-and-digital-toolkit/) &#x20;
-  * On-the-go Photography                              → [`4`](mobile-studio-and-digital-toolkit/on-the-go-photography.md)&#x20;
-  * Cameras and Photo Editing                          → [`5`](mobile-studio-and-digital-toolkit/cameras-and-photo-editing.md)&#x20;
-  * Gaming Laptop                                      → [`6`](mobile-studio-and-digital-toolkit/gaming-laptop.md)&#x20;
-* Chronicle of Milestones Navigation                 → [`7`](chronicle-of-milestones-navigation/)&#x20;
-  * Parallel Pathways                                  → [`8`](chronicle-of-milestones-navigation/parallel-pathways.md)&#x20;
-  * Internet Footprints                                → [`9`](chronicle-of-milestones-navigation/internet-footprints.md)&#x20;
-  * Blockchain Records                                 → [`10`](chronicle-of-milestones-navigation/blockchain-records.md)&#x20;
-* Evolution of a Trek on Platforms                   → [`11`](evolution-of-a-trek-on-platforms/)&#x20;
-  * Instagram                                          → [`12`](evolution-of-a-trek-on-platforms/instagram.md)&#x20;
-  * GitHub                                             → [`13`](evolution-of-a-trek-on-platforms/github.md)&#x20;
-  * Web Gallery                                        → [`14`](evolution-of-a-trek-on-platforms/web-gallery.md)&#x20;
-  * X (Twitter)                                       → [`15`](evolution-of-a-trek-on-platforms/x-twitter.md)&#x20;
-  * Ethereum                                           → [`16`](evolution-of-a-trek-on-platforms/ethereum.md)&#x20;
-* Artist's Proofs and Ethos                          → [`17`](artists-proofs-and-ethos/)&#x20;
-  * Public GIT Commits                                 → [`18`](artists-proofs-and-ethos/public-git-commits.md)&#x20;
-  * Open Source Software                               → [`19`](artists-proofs-and-ethos/open-source-software.md)&#x20;
-  * GIT Usage History                                  → [`20`](artists-proofs-and-ethos/git-usage-history.md)&#x20;
-* Artist Profiling                                     → [`21`](artist-profiling/)&#x20;
-  * Human Identity                                    → [`22`](artist-profiling/human-identity.md)&#x20;
-  * Training Ground                                    → [`23`](artist-profiling/training-ground.md)&#x20;
-  * Project Inception                                  → [`24`](artist-profiling/project-inception.md)&#x20;
-* Contact                                            → [`25`](contact.md)&#x20;
-* IMPRINT                                            → [`ANNEX-1`](imprint.md)&#x20;
+* READING GUIDE                                      → <a class="toc-page" href="#reading-guide"><code>FRONT-2</code> · </a>
+* Introduction to the Photo Series                   → <a class="toc-page" href="#introduction-to-the-photo-series"></a>
+* Beyond Pixels: A Stroll into Nature                → <a class="toc-page" href="#beyond-pixels"></a>
+* Mobile Studio and Digital Toolkit                  → <a class="toc-page" href="#mobile-studio"></a> &#x20;
+  * On-the-go Photography                              → <a class="toc-page" href="#mobile-studio-on-the-go"></a>&#x20;
+  * Cameras and Photo Editing                          → <a class="toc-page" href="#mobile-studio-cameras"></a>&#x20;
+  * Gaming Laptop                                      → <a class="toc-page" href="#mobile-studio-gaming"></a>&#x20;
+* Chronicle of Milestones Navigation                 → <a class="toc-page" href="#chronicle"></a>&#x20;
+  * Parallel Pathways                                  → <a class="toc-page" href="#chronicle-parallel"></a>&#x20;
+  * Internet Footprints                                → <a class="toc-page" href="#chronicle-internet"></a>&#x20;
+  * Blockchain Records                                 → <a class="toc-page" href="#chronicle-blockchain"></a>&#x20;
+* Evolution of a Trek on Platforms                   → <a class="toc-page" href="#evolution"></a>&#x20;
+  * Instagram                                          → <a class="toc-page" href="#evolution-instagram"></a>&#x20;
+  * GitHub                                             → <a class="toc-page" href="#evolution-github"></a>&#x20;
+  * Web Gallery                                        → <a class="toc-page" href="#evolution-web"></a>&#x20;
+  * X (Twitter)                                       → <a class="toc-page" href="#evolution-twitter"></a>&#x20;
+  * Ethereum                                           → <a class="toc-page" href="#evolution-ethereum"></a>&#x20;
+* Artist's Proofs and Ethos                          → <a class="toc-page" href="#artists-proofs"></a>&#x20;
+  * Public GIT Commits                                 → <a class="toc-page" href="#artists-proofs-commits"></a>&#x20;
+  * Open Source Software                               → <a class="toc-page" href="#artists-proofs-oss"></a>&#x20;
+  * GIT Usage History                                  → <a class="toc-page" href="#artists-proofs-git"></a>&#x20;
+* Artist Profiling                                     → <a class="toc-page" href="#artist-profiling"></a>&#x20;
+  * Human Identity                                    → <a class="toc-page" href="#artist-profiling-human"></a>&#x20;
+  * Training Ground                                    → <a class="toc-page" href="#artist-profiling-training"></a>&#x20;
+  * Project Inception                                  → <a class="toc-page" href="#artist-profiling-inception"></a>&#x20;
+* Contact                                            → <a class="toc-page" href="#contact"></a>&#x20;
+* IMPRINT                                            → <a class="toc-page" href="#imprint"><code>ANNEX-1</code> · </a>&#x20;
   * Public Licensing
   * Copyrights
   * Online Photo Store
   * Acknowledgments
-* CATALOGUE                                          → [`ANNEX-2`](catalogue.md)&#x20;
-* APPENDIX                                           → [`BACK-1`](appendix.md)&#x20;
+* CATALOGUE                                          → <a class="toc-page" href="#catalogue"><code>ANNEX-2</code> · </a>&#x20;
+* APPENDIX                                           → <a class="toc-page" href="#appendix"><code>BACK-1</code> · </a>&#x20;
   * The Cover Photo's Secret
   * Four Ethereal Domains
-* POSTSCRIPT                                         → [`BACK-2`](postscript.md)&#x20;
+* POSTSCRIPT                                         → <a class="toc-page" href="#postscript"><code>BACK-2</code> · </a>&#x20;
 
 <figure class="embed-media">
   <img data-token="226" data-arweave="https://7n5x6ki3xr2zlkzlhcpukbprymt3dhxl2kju2haif2y3xqajshpa.arweave.net/-3t_KRu8dZWrKzifRQXxwyexnuvSk00cCC6xu8AJkd4" src="/assets/photos/t0226-awalkaday-129-2022.jpg" alt="awalkaday 129-2022" loading="lazy">
