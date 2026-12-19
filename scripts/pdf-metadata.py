@@ -13,13 +13,15 @@ Finish the PDF Chromium produced: navigation, metadata and reading comfort.
   * The register of the 263 photographs travels inside the file as an attachment (photographs.csv).
   * PDF 1.7, compressed and linearised ("fast web view": the first page shows before the download ends).
 
-Tags (headings, figures with alternative text) come from make-pdf.js and are kept.
+Tags (headings, figures with alternative text) come from make-pdf.js; pdf_structure.py repairs them.
+The file does not declare itself PDF/UA: the alternative texts are still names ("awalkaday 91-2022"), not descriptions.
 Needs pikepdf (pip install pikepdf).
 """
 import argparse, csv, datetime as dt, html, io, re
 from pathlib import Path
 import pikepdf
 from pikepdf import Array, Dictionary, Name, OutlineItem, String
+from pdf_structure import mark_decoration, repair_tags
 
 ROOT = Path(__file__).resolve().parent.parent
 cfg = (ROOT / "_config.yml").read_text(encoding="utf-8-sig")
@@ -180,6 +182,8 @@ def main():
         entries, chapters = make_outline(pdf)
         metadata(pdf)
         links = links_and_order(pdf)
+        repair_tags(pdf)
+        decoration = mark_decoration(pdf)
         attach(pdf)
         root, last = pdf.Root, len(pdf.pages) - 1
         root.Lang = String("en")
@@ -194,7 +198,7 @@ def main():
     with pikepdf.open(out) as pdf:
         print(f"{out}: {len(pdf.pages)} pages | PDF {pdf.pdf_version} | {out.stat().st_size / 1048576:.1f} MB | linearised: {pdf.is_linearized} | "
               f"tagged: {'/StructTreeRoot' in pdf.Root} | bookmarks: {entries} at the top level, {chapters} chapters | "
-              f"links described: {links} | attached: {', '.join(pdf.attachments)}")
+              f"links described: {links} | decoration marked: {decoration} | attached: {', '.join(pdf.attachments)}")
 
 
 if __name__ == "__main__":
