@@ -22,6 +22,12 @@ social:
 url: "https://printlab.awalkaday.art"   # ← change to your chosen subdomain
 baseurl: ""                         # leave empty for apex subdomain
 
+# The published PDF behind the button at the top of every page. Change it in the pull request that prepares a release.
+pdf:
+  version: "v0.3.1"
+  pages: 128
+  size: "33 MB"
+
 # Build
 markdown: kramdown
 highlighter: rouge
@@ -51,6 +57,7 @@ exclude:
   - docs/
   - CITATION.cff
   - _chapters/
+  - data/register.md
   - "*.sh"
 
 include:

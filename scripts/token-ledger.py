@@ -58,8 +58,8 @@ def token(number):
 
 
 def register():
-    """Rows of the web register (postscript.md): name, Instagram link or "", date, token ID."""
-    page = (ROOT / "postscript.md").read_text(encoding="utf-8")
+    """Rows of the web register (data/register.md): name, Instagram link or "", date, token ID."""
+    page = (ROOT / "data" / "register.md").read_text(encoding="utf-8")
     return re.findall(r'<a href="[^"]+/\d+"[^>]*>([^<]+)</a></td><td align="center">(?:<a href="([^"]+)">)?([\d-]+)(?:</a>)?</td>'
                       r'<td align="center">(\d+)</td>', page)
 

@@ -15,7 +15,7 @@ Full guide: `.github/README.md`. Read only the section you need.
 - The text is autobiographical. Do not reword it without being asked; propose changes instead.
 - Three tones, each with a meaning: white (photographs, story), cover grey (covers, parts), black (life interrupted: page 60 and the pause before Project Inception, nowhere else).
 - Print must stay recognisable next to the web version. Notes: black line, "→", grey label (a lighter grey than the covers), photo name in bold and printed once.
-- No colour in print: pictures outside the series use grey copies from `assets/mono/` (`scripts/mono.py`). Never convert the 263.
+- No colour, in print and on the web: pictures outside the series use grey copies from `assets/mono/` (`scripts/mono.py`). Never convert the 263.
 - Photographs are shown whole: never cropped, retouched or enlarged beyond their size. Token ID is the key, not the photo name.
 - `README.md` and `SUMMARY.md` belong to GitBook. Do not edit them here.
 - Never re-run `scripts/archive/` or `scripts/remigrate-from-book.py`.
@@ -23,11 +23,12 @@ Full guide: `.github/README.md`. Read only the section you need.
 ## Where things are
 - Print: `impression.md` (order, covers) includes `_chapters/*.md`; layout in `assets/css/print.css`.
 - Photobook pages: `_includes/plate.html`, `quiet.html`, `walk.html`, `visual-index.html`, placed in `impression.md`. How-to: guide, section 3.
-- Tokens: `_data/tokens.csv` (263, settled: no clones). The register is `postscript.md`; in print it is the visual index.
+- Tokens: `_data/tokens.csv` (263, settled: no clones). Both Postscripts are the visual index made from it: `photo-index.html` (web), `visual-index.html` (print). GitBook's old table is kept in `data/register.md`.
+- The button at the top of every web page opens the published PDF: `pdf:` in `_config.yml`, to raise with each release.
 - Web: root and sub-folder `*.md`; layout in `assets/css/screen.css`. `data/chapters-map.csv` pairs web and print.
 
 ## Do not read whole (large, little to learn)
-`postscript.md`, `photographs.json`, `_data/tokens.csv`, `data/photos.csv`, `assets/js/paged.polyfill.js`. Use grep or a script.
+`data/register.md`, `photographs.json`, `_data/tokens.csv`, `data/photos.csv`, `assets/js/paged.polyfill.js`. Use grep or a script.
 
 ## Build and check
 ```bash

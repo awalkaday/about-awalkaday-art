@@ -4,7 +4,7 @@ Publish the register of photographs as machine-readable data: photographs.json (
 
     python3 scripts/build-jsonld.py [--base https://printlab.awalkaday.art] [--out photographs.json]
 
-One `Photograph` per token (all 263, from the register in postscript.md): token ID, title,
+One `Photograph` per token (all 263, from the register in data/register.md): token ID, title,
 publication date, token and Instagram links, the contract address; and, for the photographs mirrored in
 this repo (data/photos.csv), the Arweave original, the local copies (print 1600 px / web 800 px), pixel
 size and SHA-256. Re-run after fetch-photos.py. Standard library only.

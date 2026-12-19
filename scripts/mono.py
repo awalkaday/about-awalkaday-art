@@ -5,8 +5,9 @@ Black-and-white copies of the pictures that are not part of the 263 photographs:
     python3 scripts/mono.py                 write assets/mono/ from the colour originals, which are never changed
     python3 scripts/mono.py --pdf out.pdf   list the pages of a PDF that still show colour [--summary summary.md]
 
-The print chapters use the copies. The photographs of the series are never converted: they are shown as they were minted.
-assets/mono/bruzz-newspaper.png was cut out by hand from fn-e1zgwaaqhvna-b340bb54.jpg and is not rebuilt here.
+The print chapters and the web pages use the copies. The photographs of the series are never converted: they are shown as they were minted.
+assets/mono/bruzz-newspaper.png was cut out by hand from fn-e1zgwaaqhvna-b340bb54.jpg and is not rebuilt here
+(bruzz-newspaper-web.jpg is the same on black, lighter to load).
 Needs pillow; --pdf also needs poppler (pdftoppm).
 """
 import argparse, re, subprocess, sys, tempfile
