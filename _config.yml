@@ -38,6 +38,7 @@ exclude:
   - Gemfile.lock
   - README.md
   - README-lab.md
+  - CLAUDE.md
   - SUMMARY.md
   - node_modules/
   - vendor/
