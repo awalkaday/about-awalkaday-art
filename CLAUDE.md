@@ -19,16 +19,19 @@ Full guide: `.github/README.md`. Read only the section you need.
 
 ## Where things are
 - Print: `impression.md` (order, covers) includes `_chapters/*.md`; layout in `assets/css/print.css`.
+- Photobook pages: `_includes/plate.html`, `quiet.html`, `walk.html`, `visual-index.html`, placed in `impression.md`. How-to: guide, section 3.
+- Tokens: `_data/tokens.csv` (263, settled: no clones). The register is `postscript.md`; in print it is the visual index.
 - Web: root and sub-folder `*.md`; layout in `assets/css/screen.css`. `data/chapters-map.csv` pairs web and print.
 
 ## Do not read whole (large, little to learn)
-`postscript.md`, `_chapters/postscript.md`, `photographs.json`, `data/photos.csv`, `assets/js/paged.polyfill.js`. Use grep or a script.
+`postscript.md`, `photographs.json`, `_data/tokens.csv`, `data/photos.csv`, `assets/js/paged.polyfill.js`. Use grep or a script.
 
 ## Build and check
 ```bash
 bundle exec jekyll build --baseurl "" && python3 -m http.server 4000 --directory _site &
 node scripts/make-pdf.js http://localhost:4000/impression/ /tmp/out.pdf --placeholder --strict
 python3 scripts/check-pdf-links.py /tmp/out.pdf
+python3 scripts/plates.py --check
 python3 scripts/contact-sheets.py /tmp/out.pdf /tmp/sheets     # look at the pages before and after
 ```
 

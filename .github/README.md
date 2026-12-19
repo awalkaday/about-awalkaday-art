@@ -63,8 +63,25 @@ Re-render: `mmdc -i docs/flow.mmd -o docs/flow.svg`.</sub>
 * Result: the print book and the web book load only local files. 55 images are mirrored.
 
 * **How many?** 263, checked on 2026-12-19 against Ethereum and Arweave: 263 tokens, 263 different pictures, no clones.
-  Five names are used by two *different* photographs each, so write the token ID when it matters. `data/tokens.csv` holds
+  Five names are used by two *different* photographs each, so write the token ID when it matters. `_data/tokens.csv` holds
   every token's name, date, place, season, gallery file and SHA-256; rebuild it with `scripts/token-ledger.py`.
+
+### Photobook pages (print)
+
+The photographs are square prints with their own white mat, and the page is square: a full page simply *is* the print.
+Place them in `impression.md`; names, places and dates come from `_data/tokens.csv`.
+
+| Page | Markup |
+|---|---|
+| Chapter opening: plate on the left, chapter on the right | `{% include plate.html token="195" side="left" %}` before the `<section>` |
+| Facing pair | two `plate.html`, the first with `side="left"` |
+| One plate opposite a quiet page | `{% include quiet.html token="133" %}` then `plate.html` with `quiet="yes"` |
+| A walk, eight photographs over a spread | `{% include walk.html title="…" dates="…" tokens="8 IDs" %}` |
+| Visual index of all 263 | `{% include visual-index.html %}` (in `_chapters/postscript.md`) |
+
+After adding a token: `python3 scripts/plates.py` makes its picture file and warns when a photograph is shown twice.
+`make-pdf.js` lists blank pages: fill one with a `plate.html` without `side`. Keep the page count even, so that the back
+cover is a left-hand page. Two layout aids: `photo-row` (pictures side by side) and the figure class `plate` (large, in the text).
 
 ## 4. How text moves
 
@@ -126,6 +143,7 @@ sentence over. A chapter can be added to the map but must not be regenerated who
 | Check links in a PDF | `python3 scripts/check-pdf-links.py out.pdf` | Python 3, pypdf |
 | Contact sheets | `python3 scripts/contact-sheets.py out.pdf sheets/` | Python 3, Pillow, poppler (`pdftoppm`) |
 | Mirror / refresh photos | `python3 scripts/fetch-photos.py --max-px 1600 --external --rewrite` | Python 3, Pillow, internet (Arweave, an Ethereum RPC) |
+| Make the pictures for plates, walks and the index | `python3 scripts/plates.py` (`--check` only reports) | Python 3, Pillow, internet for originals not yet cached |
 | Count the tokens, check the register | `python3 scripts/token-ledger.py` (`--check` works offline) | Python 3, internet (Arweave, an Ethereum RPC) |
 | Shrink `.gitbook` images | `python3 scripts/shrink-assets.py --apply` | Python 3, Pillow |
 | Compare GitBook, web, print | `python3 scripts/content-sync.py {incoming,drift,toc}` | Python 3, git |

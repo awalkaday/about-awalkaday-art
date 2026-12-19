@@ -1134,3 +1134,161 @@ pre {
 .fx-inset .chapter .photo-row.small figure.embed-media:not(.plate) {
   flex: 0 0 56mm;
 }
+
+/* ================================================================
+   PHOTOBOOK PAGES (2026-12)
+   The photographs are square prints with their own white mat, and the
+   page is square: a full page simply is the print, whole, never cropped.
+   Markup: _includes/plate.html, quiet.html, walk.html, visual-index.html
+   ================================================================ */
+@page plate {
+  margin: 0;
+  background: #fff;
+  @top-left      { content: none; }
+  @top-right     { content: none; }
+  @bottom-left   { content: none; }
+  @bottom-right  { content: none; }
+  @bottom-center { content: none; }
+}
+.plate-page,
+.walk-page,
+.quiet-page {
+  page: plate;
+  position: relative;
+  width: 210mm;
+  height: 209.5mm;              /* a hair under the page, like the cover */
+  margin: 0;
+  overflow: hidden;
+  background: #fff;
+  break-before: page;
+  break-after: page;
+  break-inside: avoid;
+}
+.plate-page.on-left,
+.walk-page.on-left,
+.quiet-page { break-before: left; }
+.plate-page.on-right { break-before: right; }
+
+.plate-page img {
+  width: 210mm;
+  height: 210mm;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+}
+.plate-page figcaption,
+.quiet-page p,
+.walk-page figcaption,
+.walk-page .walk-title {
+  font-family: var(--font-mono);
+  color: var(--color-muted);
+  text-align: left;
+  text-indent: 0;
+  margin: 0;
+}
+.plate-page b, .quiet-page b, .walk-page b { font-weight: 500; color: var(--color-text); }
+.plate-page figcaption {
+  position: absolute;
+  left: 21mm;                   /* the edge of the print */
+  bottom: 9mm;
+  font-size: 7.5pt;
+}
+.plate-page figcaption b { margin-right: 3mm; }
+.quiet-page p {
+  position: absolute;
+  left: 16mm;
+  bottom: 42mm;
+  font-size: 8pt;
+  line-height: 1.6;
+}
+.walk-page figure {
+  position: absolute;
+  width: 105mm;
+  height: 105mm;
+  margin: 0;
+}
+.walk-page .q2, .walk-page .q4 { left: 105mm; }
+.walk-page .q1, .walk-page .q3 { left: 0; }
+.walk-page .q1, .walk-page .q2 { top: 0; }
+.walk-page .q3, .walk-page .q4 { top: 104.7mm; }
+.walk-page img { width: 105mm; height: 105mm; max-width: none; margin: 0; }
+.walk-page figcaption {
+  position: absolute;
+  left: 10.5mm;
+  bottom: 2.6mm;
+  font-size: 6.5pt;
+}
+.walk-page .walk-title {
+  position: absolute;
+  left: 10.5mm;
+  top: 3mm;
+  font-size: 6.5pt;
+  z-index: 1;
+}
+.walk-page .walk-title b { margin-right: 2mm; }
+
+/* Visual index: 6 across, 24 on the title page and 30 on the others */
+.index-page { break-after: page; break-inside: avoid; height: 167mm; overflow: hidden; }
+.index-page.first { height: 134.5mm; }
+.index-page figure {
+  float: left;
+  width: 28.3mm;
+  height: 33.4mm;
+  margin: 0;
+}
+.index-page img { width: 28.3mm; height: 28.3mm; max-width: none; margin: 0; }
+.index-page figcaption {
+  position: relative;
+  margin: -2mm 0 0 2.8mm;
+  width: 23.4mm;
+  font-size: 5.6pt;
+  line-height: 1.22;
+  letter-spacing: 0;
+  color: var(--color-muted);
+  white-space: nowrap;
+}
+.index-page figcaption span { display: flex; justify-content: space-between; }
+.index-page figcaption b { font-weight: 500; color: var(--color-text); }
+.index-page figcaption i { font-style: normal; }
+.index-page figcaption a { color: inherit; }
+.index-page figcaption a::after { content: none !important; }
+#postscript h1 { margin-bottom: 3mm; }
+#postscript > p { margin-bottom: 2mm; }
+
+/* Part-title pages: the subchapters and their page numbers */
+.part-contents {
+  list-style: none;
+  margin: 10mm 0 0 0;
+  border-top: 0.5pt solid var(--color-rule);
+}
+.part-contents li {
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  padding: 2.2mm 0;
+  border-bottom: 0.5pt solid var(--color-rule);
+  font-size: 11.5pt;
+}
+/* Reading Guide on two pages */
+#reading-guide ul { margin-top: 0.5mm; margin-bottom: 0.5mm; }
+#reading-guide li { margin-bottom: 0.3mm; font-size: 9.5pt; line-height: 1.42; }
+/* the link cards of Internet Footprints fit one page */
+#chronicle-internet .embed-link { margin: 1.5mm 0 2.5mm; }
+#chronicle-internet p { margin-bottom: 2.5mm; }
+/* Catalogue: the first table sits under the title */
+#catalogue th, #catalogue td { padding: 0.8mm 2.5mm; }
+#catalogue h2 { margin-top: 4mm; margin-bottom: 2mm; }
+#catalogue h3 { margin-top: 3mm; }
+/* the signed message of the Appendix ends on its own page */
+#appendix pre { line-height: 1.36; padding: 2.5mm; }
+#appendix pre code { font-size: 6.6pt; }
+/* a short quoted message is not cut in two */
+#evolution-twitter pre { break-inside: avoid; page-break-inside: avoid; }
+#chronicle-internet h1 { margin-bottom: 5mm; }
+/* the four name cards of the Appendix, two by two */
+.photo-row.cards { margin: 2mm 0 4mm; }
+.photo-row.cards figure { flex: 0 0 52mm; margin: 0; }
+.photo-row.cards img { width: 52mm; margin: 0; }
+/* white pages for the index, like the prints themselves */
+@page register { background: #fff; }
+#postscript { page: register; }

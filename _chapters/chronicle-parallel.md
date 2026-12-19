@@ -1,10 +1,5 @@
 # Parallel Pathways
 
-<figure class="embed-media">
-  <img data-token="195" data-arweave="https://arweave.net/g_a3kCxXvhagS4B62-glUh3IsomrXyXujClsWZKP1rI" src="/assets/photos/t0195-awalkaday-71-2022.jpg" alt="awalkaday 71-2022" loading="lazy">
-  <figcaption>awalkaday 71-2022</figcaption>
-</figure>
-
 <div class="hint hint-info">
 
 <p align="center"><em><code>awalkaday 71-2022</code></em> → <em>Two paved roads diverge from a single point somewhere in Belgium. The photograph did not intend an allegory. It became one.</em></p>

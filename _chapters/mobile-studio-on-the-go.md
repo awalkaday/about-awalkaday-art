@@ -24,8 +24,3 @@ In 2020, traveling on foot became a grounding habit following the outbreak of a 
 </figure>
 
 A **minimalist technical plan** was adopted to reduce the lingering fear of losing electronic tools — stolen, damaged, or malfunctioning — and to fuel a quest progressing at the rhythm of both frequent and abrupt moves around a terrestrial territory seen as the land of adoption and refuge.
-
-<figure class="embed-media">
-  <img data-token="196" data-arweave="https://arweave.net/LyQCpGwEuD_ED2zh3f7JT5qeVfhLDyCdadgNa9WVh84" src="/assets/photos/t0196-awalkaday-70-2022.jpg" alt="awalkaday 70-2022" loading="lazy">
-  <figcaption>awalkaday 70-2022</figcaption>
-</figure>
