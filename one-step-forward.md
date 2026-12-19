@@ -12,7 +12,7 @@ title: "One Step Forward"
 
 <p align="center"></p>
 
-<table data-card-size="large" data-view="cards"><thead><tr><th align="center"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td align="center"><strong>ARTIST STATEMENT</strong></td><td><a href="artist-statement.md">artist-statement.md</a></td></tr><tr><td align="center"><strong>READING GUIDE</strong></td><td><a href="reading-guide.md">reading-guide.md</a></td></tr></tbody></table>
+{% include part-contents.html pages="artist-statement,reading-guide" %}
 
 <p align="center">◈</p>
 
@@ -26,6 +26,6 @@ title: "One Step Forward"
 
 <h4 align="center"></h4>
 
-<table data-card-size="large" data-column-title-hidden data-view="cards"><thead><tr><th align="center"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td align="center"><strong>IMPRINT</strong></td><td><a href="imprint.md">imprint.md</a></td></tr><tr><td align="center"><strong>APPENDIX</strong></td><td><a href="appendix.md">appendix.md</a></td></tr></tbody></table>
+{% include part-contents.html pages="imprint,appendix" %}
 
 <p align="center"></p>

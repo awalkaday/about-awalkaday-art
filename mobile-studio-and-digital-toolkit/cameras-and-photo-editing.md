@@ -33,14 +33,12 @@ All photographs were edited by using Android software applications before being 
 
 Overall, the two cameras had basic features to balance highlights and shadows in photographs, and produced decent details in well-lit conditions. They assisted with scene recognition and optimization, but all cameras were obviously unprivileged by their mediocre sensors.
 
-<figure class="embed-media">
-  <img decoding="async" data-token="176" data-arweave="https://qvkqswypiambkjkycjmxs7vah6nml7rkl6gos6252pghv7f2mz5a.arweave.net/hVUJWw9AGBUlWBJZeX6gP5rF_ipfjOl7XdPMevy6Zno" src="/assets/photos/web/t0176-awalkaday-28-2022.jpg" srcset="/assets/photos/web/t0176-awalkaday-28-2022.jpg 800w, /assets/photos/t0176-awalkaday-28-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 28-2022" loading="lazy">
-  <figcaption>awalkaday 28-2022</figcaption>
-</figure>
+<figure class="embed-media labelled">
+  <img decoding="async" data-token="176" data-arweave="https://qvkqswypiambkjkycjmxs7vah6nml7rkl6gos6252pghv7f2mz5a.arweave.net/hVUJWw9AGBUlWBJZeX6gP5rF_ipfjOl7XdPMevy6Zno" src="/assets/photos/web/t0176-awalkaday-28-2022.jpg" srcset="/assets/photos/web/t0176-awalkaday-28-2022.jpg 800w, /assets/photos/t0176-awalkaday-28-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 28-2022" loading="lazy"></figure>
 
-<div class="hint hint-info">
+<div class="hint hint-info photo-note">
 
-<p align="center"><em><code>awalkaday 28-2022</code></em> → <em>A church on an island where the Moselle splits in two, Metz, France. Its metadata was stripped before reaching this page. The photo knows where it was taken. The file no longer does.</em></p>
+<p><b>awalkaday 28-2022</b> → <em>A church on an island where the Moselle splits in two, Metz, France. Its metadata was stripped before reaching this page. The photo knows where it was taken. The file no longer does.</em></p>
 
 </div>
 

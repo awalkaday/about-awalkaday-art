@@ -13,19 +13,11 @@ The monochromatic scenes document sightings of eye-catching real-life environmen
 
 These photographs were captured during walks through the streets and alleyways of [Flanders](https://www.visitflanders.com/en), [Wallonia](https://visitwallonia.be/), and [Brussels](https://www.visit.brussels/) regions. The photographic process was stretched in duration to six years, [2017](https://www.instagram.com/p/BWvILEmAPcy/)-[2018](https://www.instagram.com/p/Bd1VmXvHDSj/) and [2021](https://www.instagram.com/p/CPoPiLpAlG0/)-[2022](https://www.instagram.com/p/CkWOfX2DCPU/), tied up by a gap of two blank years in-between.
 
-<figure class="embed-media">
-  <img decoding="async" data-token="146" data-arweave="https://arweave.net/sH8zfbKAiJL2OcmQU0yiZ3Ed8crVitoIWDv_v9_VNIQ" src="/assets/photos/web/t0146-awalkaday-347-2021.jpg" srcset="/assets/photos/web/t0146-awalkaday-347-2021.jpg 800w, /assets/photos/t0146-awalkaday-347-2021.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 347-2021" loading="lazy">
-  <figcaption>awalkaday 347-2021</figcaption>
-</figure>
-
 In 2020, traveling on foot became a grounding habit following the outbreak of a global pandemic. Therefore, the artist resumed his leisure activity, and morphed it into a **therapeutic mobile quest**.
 
-<figure class="embed-media">
-  <img decoding="async" data-token="59" data-arweave="https://arweave.net/E7KVR5AgkKYVHhgRgBS6_BtIjY5U96Djkfkqpvjk52o" src="/assets/photos/web/t0059-awalkaday-206-2021.jpg" srcset="/assets/photos/web/t0059-awalkaday-206-2021.jpg 800w, /assets/photos/t0059-awalkaday-206-2021.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 206-2021" loading="lazy">
-  <figcaption>awalkaday 206-2021</figcaption>
-</figure>
-
 A **minimalist technical plan** was adopted to reduce the lingering fear of losing electronic tools — stolen, damaged, or malfunctioning — and to fuel a quest progressing at the rhythm of both frequent and abrupt moves around a terrestrial territory seen as the land of adoption and refuge.
+
+<div class="photo-row"><figure class="embed-media"><img decoding="async" data-token="146" data-arweave="https://arweave.net/sH8zfbKAiJL2OcmQU0yiZ3Ed8crVitoIWDv_v9_VNIQ" src="/assets/photos/web/t0146-awalkaday-347-2021.jpg" srcset="/assets/photos/web/t0146-awalkaday-347-2021.jpg 800w, /assets/photos/t0146-awalkaday-347-2021.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 347-2021" loading="lazy"><figcaption>awalkaday 347-2021</figcaption></figure><figure class="embed-media"><img decoding="async" data-token="59" data-arweave="https://arweave.net/E7KVR5AgkKYVHhgRgBS6_BtIjY5U96Djkfkqpvjk52o" src="/assets/photos/web/t0059-awalkaday-206-2021.jpg" srcset="/assets/photos/web/t0059-awalkaday-206-2021.jpg 800w, /assets/photos/t0059-awalkaday-206-2021.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 206-2021" loading="lazy"><figcaption>awalkaday 206-2021</figcaption></figure></div>
 
 <figure class="embed-media">
   <img decoding="async" data-token="196" data-arweave="https://arweave.net/LyQCpGwEuD_ED2zh3f7JT5qeVfhLDyCdadgNa9WVh84" src="/assets/photos/web/t0196-awalkaday-70-2022.jpg" srcset="/assets/photos/web/t0196-awalkaday-70-2022.jpg 800w, /assets/photos/t0196-awalkaday-70-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 70-2022" loading="lazy">

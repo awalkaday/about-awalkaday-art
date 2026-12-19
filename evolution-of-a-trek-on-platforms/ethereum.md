@@ -1,6 +1,7 @@
 ---
 title: "Ethereum"
 description: Since August 2022
+body_class: code-art
 ---
 
 For the final leg of a trek on digital platforms, [daqhris](https://app.ens.domains/daqhris.eth) publicly minted the set of 263 photographs, which he had miraculously recovered after another chaotic winter.

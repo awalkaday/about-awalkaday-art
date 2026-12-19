@@ -24,7 +24,8 @@ Full guide: `.github/README.md`. Read only the section you need.
 - Print: `impression.md` (order, covers) includes `_chapters/*.md`; layout in `assets/css/print.css`.
 - Photobook pages: `_includes/plate.html`, `quiet.html`, `walk.html`, `visual-index.html`, placed in `impression.md`. How-to: guide, section 3.
 - Tokens: `_data/tokens.csv` (263, settled: no clones). Both Postscripts are the visual index made from it: `photo-index.html` (web), `visual-index.html` (print). GitBook's old table is kept in `data/register.md`.
-- The button at the top of every web page opens the published PDF: `pdf:` in `_config.yml`, to raise with each release.
+- The button at the top of every web page opens `/pdf/` (`_layouts/pdf.html`), which shows the newest released PDF; `scripts/fetch-pdf.py` puts it on the site at each deployment. Never commit the PDF.
+- Web counterparts of the book's layout, in `screen.css`: `photo-row`, `photo-note`, `labelled`, `part-contents.html`, and `body_class: part` for grey part pages.
 - Web: root and sub-folder `*.md`; layout in `assets/css/screen.css`. `data/chapters-map.csv` pairs web and print.
 
 ## Do not read whole (large, little to learn)

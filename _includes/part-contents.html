@@ -1,0 +1,9 @@
+{%- comment -%} The chapters of a part, from _data/toc.yml, or the pages in include.pages ("imprint,appendix"). {%- endcomment -%}
+{%- assign here = page.url | remove_first: "/" | split: "/" | join: "/" -%}
+{%- assign wanted = include.pages | split: "," -%}
+<ul class="part-contents">
+{%- for item in site.data.toc -%}
+{%- if include.pages -%}{%- if wanted contains item.url -%}<li><a href="/{{ item.url }}/">{{ item.title }}</a></li>{%- endif -%}
+{%- elsif item.url == here -%}{%- for c in item.children -%}<li><a href="/{{ c.url }}/">{{ c.title }}</a></li>{%- endfor -%}{%- endif -%}
+{%- endfor -%}
+</ul>

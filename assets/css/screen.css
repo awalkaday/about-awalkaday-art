@@ -24,6 +24,7 @@
   --color-surface:    #FFFFFF;
   --color-board:      #E4E5E1;   /* covers, header */
   --color-tint:       #F0F0ED;   /* code, table heads, hints */
+  --color-label:      #E7E8E4;   /* notes */
   --color-text:       #131313;   /* ink */
   --color-text-muted: #4F4F4B;
   --color-border:     #D2D2CE;
@@ -137,6 +138,7 @@
     --color-surface:    #1B1B1A;
     --color-board:      #232321;
     --color-tint:       #222220;
+    --color-label:      #2B2B29;
     --color-text:       #ECECE8;
     --color-text-muted: #A5A5A0;
     --color-border:     #3A3A37;
@@ -429,11 +431,18 @@ del {
   margin: 1.5rem 0;
   padding: 0.85rem 1.1rem;
   border-left: 3px solid var(--color-rule);
-  background: var(--color-tint);
+  background: var(--color-label);
   font-size: 0.95rem;
   line-height: 1.6;
 }
+.page-content .hint p { text-align: left; }
 .hint p:last-child { margin-bottom: 0; }
+.hint code { background: none; padding: 0; }
+.photo-note b { font-family: var(--font-mono); font-size: 0.82em; }
+/* directly under its photograph, like a label in an exhibition; the name is in the note, not in a caption */
+.embed-media.labelled { margin-bottom: 0; }
+.embed-media.labelled img { display: block; margin-bottom: 0; }
+.embed-media.labelled + .hint { margin-top: 0; }
 
 .hint-info    { border-left-color: var(--color-text); }
 .hint-warning { border-left-width: 5px; }
@@ -632,3 +641,43 @@ del {
 .page-content .press figcaption { margin-top: 1rem; font-family: var(--font-mono); font-size: 0.74rem; line-height: 1.5; text-align: left; color: #B9B9B5; }
 .nobr { white-space: nowrap; }
 .grey { filter: grayscale(1); }
+
+/* ── Pictures side by side, as in the book ────────────────────── */
+.photo-row { display: flex; gap: 1rem; margin: 1.5rem 0; }
+.photo-row figure, .photo-row figure.embed-media { flex: 1 1 0; min-width: 0; margin: 0; }
+.photo-row img { display: block; width: 100%; height: auto; margin: 0; }
+.photo-row.small { max-width: 26rem; margin-left: auto; margin-right: auto; }
+.photo-row.cards { max-width: 32rem; margin-left: auto; margin-right: auto; }
+.photo-row.cards + .photo-row.cards { margin-top: -0.25rem; }
+.page-content .photo-row.cards figcaption { margin: 0.3rem 0 0; text-align: left; }
+.photo-row.cards figcaption p { margin: 0; }
+@media (max-width: 40rem) { .photo-row { gap: 0.6rem; } }
+
+/* ── Parts: the grey of the covers and the list of chapters ───── */
+.page-content.part { max-width: 56rem; background: var(--color-board); padding: clamp(1.5rem, 5vw, 3.5rem); }
+.page-content.part .embed-media { max-width: 34rem; margin-left: 0; margin-right: 0; }
+.page-content.part .hint { max-width: 34rem; background: var(--color-bg); }
+.page-content ul.part-contents { margin: 1.5rem 0 2.5rem; padding: 0; border-top: 1px solid var(--color-rule); list-style: none; }
+.page-content ul.part-contents li { margin: 0; border-bottom: 1px solid var(--color-rule); }
+.part-contents a { display: block; padding: 0.7rem 0; color: var(--color-text); text-decoration: none; }
+.part-contents a:hover { text-decoration: underline; }
+
+/* ── Small repairs after the book ─────────────────────────────── */
+.page-content li > ul { margin-left: 1.6rem; }
+.embed-link a:empty::after { content: attr(aria-label); }
+.page-content div[align] figcaption { font-family: var(--font-mono); font-size: 0.75rem; }
+.page-content:not(.code-art) pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* ── The PDF in the browser (/pdf/) ───────────────────────────── */
+.layout-pdf { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; }
+.layout-pdf main { flex: 1; display: flex; }
+.layout-pdf iframe { flex: 1; width: 100%; border: 0; background: var(--color-board); }
+.pdf-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.2rem 1.2rem; font-family: var(--font-mono); font-size: 0.75rem; }
+.pdf-links a { color: var(--color-text); text-underline-offset: 0.2em; }
+.layout-pdf .site-title { white-space: nowrap; }
+@media (max-width: 40rem) { .pdf-links .wide-only { display: none; } }
+.pdf-cover { flex: 1; padding: clamp(1.5rem, 6vw, 3.5rem); background: var(--color-board); }
+.pdf-cover .page-title { margin: 0 0 1.5rem; font-size: clamp(3rem, 12vw, 6rem); line-height: 0.92; letter-spacing: -0.035em; }
+.pdf-cover .embed-media { max-width: 26rem; margin: 0 0 1.5rem; }
+.pdf-open { display: inline-block; padding: 0.8rem 1.4rem; border: 1px solid var(--color-text); background: var(--color-bg); color: var(--color-text); font-family: var(--font-display); font-weight: 600; text-decoration: none; }
+.pdf-about { font-family: var(--font-mono); font-size: 0.75rem; }

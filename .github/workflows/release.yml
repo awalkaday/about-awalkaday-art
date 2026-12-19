@@ -97,3 +97,20 @@ jobs:
           if [ "$PRE" = "true" ]; then FLAGS+=(--prerelease); fi
           gh release create "$VERSION" "${FLAGS[@]}" \
             "walking-memories-$VERSION.pdf" "out/summary.md#summary.md" "contact-sheets-$VERSION.zip"
+
+  # The website shows the newest released PDF at /pdf/: run its last deployment again so that it picks this one up.
+  # If this step fails, do the same by hand: Actions > Build and deploy > latest run > Re-run all jobs.
+  site:
+    needs: [check, publish]
+    if: "!contains(needs.check.outputs.version, '-')"
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    permissions:
+      actions: write
+    steps:
+      - name: Deploy the website again
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RUN=$(gh api "repos/${{ github.repository }}/actions/workflows/deploy.yml/runs?branch=printlab&status=completed&per_page=1" -q '.workflow_runs[0].id')
+          gh api -X POST "repos/${{ github.repository }}/actions/runs/$RUN/rerun"

@@ -1,0 +1,44 @@
+{%- assign github = "https://github.com/awalkaday/about-awalkaday-art/releases" -%}
+{%- capture original -%}{{ github }}/download/{{ site.pdf.version }}/walking-memories-{{ site.pdf.version }}.pdf{%- endcapture -%}
+{%- assign open = site.pdf.file | default: original -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {% seo %}
+  {% unless site.data.seo.indexable %}<meta name="robots" content="noindex, follow">{% endunless %}
+  <link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
+  <meta name="theme-color" content="#E4E5E1">
+  <link rel="stylesheet" href="{{ '/assets/css/screen.css' | relative_url }}">
+</head>
+<body class="layout-pdf">
+  <header class="site-header" role="banner">
+    <a href="{{ '/' | relative_url }}" class="site-title">{{ site.title }}</a>
+    <nav class="pdf-links" aria-label="PDF">
+      <a class="wide-only" href="{{ open }}">Full window</a>
+      <a href="{{ open }}" download>Download</a>
+      <a href="{{ github }}/tag/{{ site.pdf.version }}">GitHub<span class="wide-only"> release {{ site.pdf.version }}</span></a>
+    </nav>
+  </header>
+  <main id="reader"{% if site.pdf.file %} data-pdf="{{ site.pdf.file }}"{% endif %}>
+    <div class="pdf-cover">
+      <h1 class="page-title">{{ site.title }}</h1>
+      <figure class="embed-media"><img src="/assets/photos/web/t0250-awalkaday-251-2022.jpg" width="800" height="800" alt="awalkaday 251-2022"><figcaption>awalkaday 251-2022</figcaption></figure>
+      <p><a class="pdf-open" href="{{ open }}">Read the PDF</a></p>
+      <p class="pdf-about">Draft edition {{ site.pdf.version }}, {{ site.pdf.pages }} pages, {{ site.pdf.size }}</p>
+    </div>
+  </main>
+  <script>
+    // Computers show the book on this page. Phones and tablets get the button: their own reader is better than a frame.
+    (function () {
+      var main = document.getElementById("reader"), pdf = main.dataset.pdf;
+      if (!pdf || navigator.pdfViewerEnabled === false || !matchMedia("(min-width: 60rem) and (pointer: fine)").matches) return;
+      var frame = document.createElement("iframe");
+      frame.src = pdf + "#view=Fit";
+      frame.title = "Walking Memories, PDF";
+      main.replaceChildren(frame);
+    })();
+  </script>
+</body>
+</html>

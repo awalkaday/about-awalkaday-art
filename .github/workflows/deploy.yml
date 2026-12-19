@@ -35,8 +35,17 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
 
+      # The newest released PDF goes on the site, at /pdf/. Without it the pages link to GitHub.
+      - name: Fetch the published PDF
+        run: python3 scripts/fetch-pdf.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+
       - name: Build with Jekyll
-        run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
+        run: |
+          CONFIG=_config.yml
+          if [ -f _pdf.yml ]; then CONFIG=_config.yml,_pdf.yml; fi
+          bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}" --config "$CONFIG"
         env:
           JEKYLL_ENV: production
 
