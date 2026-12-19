@@ -1332,6 +1332,7 @@ pre {
 }
 .plate-page figcaption em {
   display: block;
+  letter-spacing: normal;      /* not the spacing of the photo name: a third line would reach the page edge */
   margin-top: 0.8mm;
   font-family: var(--font-body);
   font-size: 8.6pt;

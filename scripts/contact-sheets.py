@@ -53,7 +53,7 @@ def main():
                 x0 = x + (w if (not a.single and len(cell) == 1 and cell[0][0] == 1) else 0)   # lone cover -> right half
                 for j, (num, im) in enumerate(cell):
                     sheet.paste(im, (x0 + j * w, y + label_h))
-                d.text((x, y), "–".join(str(n) for n, _ in cell), fill=(19, 19, 19))
+                d.text((x, y), "-".join(str(n) for n, _ in cell), fill=(19, 19, 19))
             path = os.path.join(a.outdir, f"contact-sheet-{s + 1:02d}.png")
             sheet.save(path, optimize=True)
             print(path)
