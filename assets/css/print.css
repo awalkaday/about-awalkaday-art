@@ -1292,3 +1292,44 @@ pre {
 /* white pages for the index, like the prints themselves */
 @page register { background: #fff; }
 #postscript { page: register; }
+
+/* a note under a full-page photograph */
+.plate-page figcaption.noted { right: 21mm; bottom: auto; top: 192.5mm; line-height: 1.35; }
+.plate-page figcaption em {
+  display: block;
+  margin-top: 0.8mm;
+  font-family: var(--font-body);
+  font-size: 8.6pt;
+  line-height: 1.28;
+  color: var(--color-text);
+}
+/* one photograph in the text, centred, at the width given with style="--w: 84mm" */
+.fx-inset .chapter figure.embed-media.sized:not(.plate) {
+  float: none;
+  clear: both;
+  width: var(--w);
+  margin: 4mm auto;
+}
+.fx-inset .chapter figure.embed-media.sized:not(.plate) img {
+  width: var(--w);
+  max-width: 100%;
+  max-height: none;
+}
+.photo-row.three { gap: 3mm; }
+.photo-row.three figure { flex: 1 1 0; margin: 0; min-width: 0; }
+.photo-row.three img { width: 100%; margin: 0; }
+
+/* Acknowledgments: heading, logo and caption keep to the same side, as in GitBook */
+#imprint div[align] figure { margin: 1mm 0 0; }
+#imprint div[align] img { max-height: 20mm; width: auto; max-width: 48mm; margin: 2mm 0; }
+#imprint div[align="right"] img { margin-left: auto; margin-right: 0; }
+#imprint div[align="center"] img { margin-left: auto; margin-right: auto; }
+#imprint div[align="right"] figcaption { text-align: right; }
+#imprint div[align="center"] figcaption { text-align: center; }
+#imprint h4 { margin-top: 5mm; }
+#imprint div[align] img[data-token] { max-height: none; max-width: none; width: 66mm; }
+#imprint div[align] img[src*="sic-logo"] { max-height: 30mm; }
+#imprint div[align] img[src*="coat-of-arms"] { max-height: 40mm; }
+#imprint div[align] figcaption { margin-top: 1mm; }
+#imprint h1 { margin-bottom: 5mm; }
+#imprint h3 { margin-top: 5mm; }

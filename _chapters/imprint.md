@@ -10,13 +10,13 @@ _Until the activation of its author's human ID._
 **Source Code License**: [EUPL 1.2](https://joinup.ec.europa.eu/sites/default/files/custom-page/attachment/2020-03/EUPL-1.2%20EN.txt)\
 **Text-only Edition:** [book.awalkaday.art/llms-full.txt](https://book.awalkaday.art/llms-full.txt)&#x20;
 
-<div data-with-frame="true"><figure class="embed-media"><img data-src-original="https://raw.githubusercontent.com/awalkaday/awalkaday-art/refs/heads/master/assets/icons/awalkaday-logo-3x2.png" src="/assets/external/awalkaday-logo-3x2-7c63500c.png" alt="awalkaday logo: a walking figure in front of city buildings, sun and cloud" width="375"><figcaption></figcaption></figure></div>
+<div data-with-frame="true"><figure class="embed-media sized" style="--w: 34mm"><img data-src-original="https://raw.githubusercontent.com/awalkaday/awalkaday-art/refs/heads/master/assets/icons/awalkaday-logo-3x2.png" src="/assets/external/awalkaday-logo-3x2-7c63500c.png" alt="awalkaday logo: a walking figure in front of city buildings, sun and cloud" width="375"><figcaption></figcaption></figure></div>
 
 <h3 align="right">Copyrights</h3>
 
 <p align="right">Author, <br>Photographer, <br> Designer, Producer, <br> Writer, Editor &#x26; Publisher: <br><strong>©</strong> <a href="https://daqhris.com/"><strong>Chris-Armel Iradukunda</strong></a> ↔ <a href="https://github.com/daqhris"><strong>daqhris</strong></a></p>
 
-<p align="right">Online publication of the first draft: <a href="https://github.com/awalkaday/about-awalkaday-art/compare/about...book">July <strong>2024</strong></a><br>Last modification of book content: <a href="https://github.com/awalkaday/about-awalkaday-art/commits/printlab/">December <strong>2026</strong></a><br>Open-sourced by <code>gitbook-bot</code> on behalf of <code>daqhris</code> </p>
+<p align="right">Online publication of the first draft: <a href="https://github.com/awalkaday/about-awalkaday-art/compare/about...book">July <strong>2024</strong></a><br>Last modification of book content: <a href="https://github.com/awalkaday/about-awalkaday-art/commits/printlab/">December <strong>2026</strong></a><br>Open-sourced by <code>gitbook-bot</code> on behalf of <code>daqhris</code><br>Typeset and coded with <a href="https://www.anthropic.com/claude"><code>claude</code></a>, Anthropic's AI, directed by <code>daqhris</code></p>
 
 <div class="hint hint-info">
 

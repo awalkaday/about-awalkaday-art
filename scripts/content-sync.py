@@ -82,7 +82,10 @@ def cmd_incoming(a):
 
 
 def cmd_drift(a):
-    differ = 0
+    differ, found = 0, set()
+    book = (ROOT / "impression.md").read_text(encoding="utf-8")
+    notes = [words(text) for token, text in re.findall(r'(?m)^"(\d+)": "(.*)"$', (ROOT / "_data" / "photo_notes.yml").read_text(encoding="utf-8"))
+             if f'plate.html token="{token}"' in book]
     for c, w in chapter_map():
         cp, wp = ROOT / "_chapters" / f"{c}.md", ROOT / w
         if c == "postscript":
@@ -92,6 +95,13 @@ def cmd_drift(a):
         if not cp.exists() or not wp.exists():
             print(f"{c:32} missing"); differ += 1; continue
         web, prt = words(wp.read_text(encoding="utf-8")), words(cp.read_text(encoding="utf-8"))
+        for note in notes:                                  # printed under a full-page photograph instead
+            size = len(note)
+            at = next((i for i in range(len(web) - size + 1) if web[i:i + size] == note), None)
+            if at is not None and not any(prt[i:i + size] == note for i in range(len(prt) - size + 1)):
+                start = next((i for i in range(at - 1, max(at - 5, -1), -1) if web[i] == "awalkaday"), at)
+                del web[start:at + size]
+                found.add(tuple(note))
         ops = [o for o in difflib.SequenceMatcher(None, web, prt, autojunk=False).get_opcodes() if o[0] != "equal"]
         if ops:
             differ += 1
@@ -99,6 +109,8 @@ def cmd_drift(a):
         if a.diff:
             for _, i, j, k, l in ops:
                 print(f"  ...{' '.join(web[max(0, i-5):i])}\n      web:   {' '.join(web[i:j]) or '-'}\n      print: {' '.join(prt[k:l]) or '-'}")
+    if not a.diff and len(found) < len(notes):
+        print("a note in _data/photo_notes.yml differs from its web page")
     print(f"\n{differ} of {1 if a.diff else len(chapter_map())} chapters differ in wording from their web page")
 
 

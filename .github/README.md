@@ -79,6 +79,10 @@ Place them in `impression.md`; names, places and dates come from `_data/tokens.c
 | A walk, eight photographs over a spread | `{% include walk.html title="…" dates="…" tokens="8 IDs" %}` |
 | Visual index of all 263 | `{% include visual-index.html %}` (in `_chapters/postscript.md`) |
 
+In the text: `<figure class="embed-media sized" style="--w: 78mm">` centres one photograph at that width (the text area is
+170 × 168 mm), `<div class="photo-row">` puts pictures side by side (`small` for badges, `three` for three). A note under a
+full-page photograph comes from `_data/photo_notes.yml`.
+
 After adding a token: `python3 scripts/plates.py` makes its picture file and warns when a photograph is shown twice.
 `make-pdf.js` lists blank pages: fill one with a `plate.html` without `side`. Keep the page count even, so that the back
 cover is a left-hand page. Two layout aids: `photo-row` (pictures side by side) and the figure class `plate` (large, in the text).
