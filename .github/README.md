@@ -83,6 +83,11 @@ In the text: `<figure class="embed-media sized" style="--w: 78mm">` centres one 
 170 × 168 mm), `<div class="photo-row">` puts pictures side by side (`small` for badges, `three` for three). A note under a
 full-page photograph comes from `_data/photo_notes.yml`.
 
+**Three tones.** White is what was seen (photographs, story). Grey, the cover's, is the structure: covers, inner covers
+(`inner-cover.html`, the figure from the contract's source code) and part pages (`class="chapter part"`). Black is one
+silence, the two `black-page` before Project Inception; keep it the only one. `still-page` is an empty page. The book has 128 pages, eight
+sections of 16; keep it a multiple of 4 when pages change.
+
 After adding a token: `python3 scripts/plates.py` makes its picture file and warns when a photograph is shown twice.
 `make-pdf.js` lists blank pages: fill one with a `plate.html` without `side`. Keep the page count even, so that the back
 cover is a left-hand page. Two layout aids: `photo-row` (pictures side by side) and the figure class `plate` (large, in the text).

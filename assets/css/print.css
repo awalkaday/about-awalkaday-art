@@ -303,7 +303,7 @@ html, body {
 }
 
 /* "Ceci n'est pas un Livre d'Artiste Sans Papier." — one line per row,
-   with n' and pas struck through in the accent colour */
+   with n' and pas erased by the paper colour */
 .book-tagline {
   position: absolute;
   left: 16mm;
@@ -320,9 +320,17 @@ html, body {
 .book-tagline span { display: block; }
 .book-tagline del {
   text-decoration: none;
-  background: linear-gradient(transparent 46%, var(--accent) 46%, var(--accent) 66%, transparent 66%);
-  padding: 0 1mm;
-  margin: 0 -1mm;
+  position: relative;
+}
+/* the words are erased, not covered: a band of the cover's own colour runs through them */
+.book-tagline del::after {
+  content: "";
+  position: absolute;
+  left: -0.5mm;
+  right: -0.5mm;
+  top: calc(50% - 0.75mm);
+  height: 1.3mm;
+  background: var(--color-board);
 }
 
 /* Framed print: shown whole, 1:1 */
@@ -1339,3 +1347,37 @@ pre {
 #imprint > p { text-indent: 0; }
 /* cover lines share one left edge: the book indent is for running text only */
 .book-cover p { text-indent: 0; }
+
+/* ── Three tones (2026-12) ──────────────────────────────────────
+   White: what was seen. Grey (the cover's): the structure, covers and parts.
+   Black: one silence, before Project Inception. Not used anywhere else. */
+@page part { background: var(--color-board); }
+.chapter.part { page: part; }
+.chapter.part .part-contents,
+.chapter.part .part-contents li { border-color: #A9AAA5; }
+
+@page still { margin: 0; background: var(--color-paper); @top-left { content: none; } @top-right { content: none; } @bottom-left { content: none; } @bottom-right { content: none; } }
+@page ink   { margin: 0; background: #131313;            @top-left { content: none; } @top-right { content: none; } @bottom-left { content: none; } @bottom-right { content: none; } }
+.inner-cover, .still-page, .black-page {
+  position: relative;
+  width: 210mm;
+  height: 209.5mm;
+  overflow: hidden;
+  break-before: page;
+  break-after: page;
+  break-inside: avoid;
+}
+.inner-cover { page: cover; background: var(--color-board); }
+.inner-cover img { width: 170mm; height: 170mm; max-width: none; margin: 20mm; }
+.still-page { page: still; }
+.black-page { page: ink; background: #131313; }
+.half-title {
+  position: absolute;
+  left: 24mm;
+  top: 17mm;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 11pt;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}

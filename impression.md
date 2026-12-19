@@ -25,6 +25,9 @@ title: "Walking Memories — Print / PDF"
 </div>
 
 
+{% include inner-cover.html %}
+<div class="still-page"><p class="half-title">Walking Memories</p></div>
+
 <section class="chapter" id="one-step-forward">
 {% capture chapter %}{% include_relative _chapters/one-step-forward.md %}{% endcapture %}
 {{ chapter | markdownify }}
@@ -67,7 +70,7 @@ title: "Walking Memories — Print / PDF"
 
 {% include plate.html token="167" side="left" %}
 
-<section class="chapter" id="mobile-studio">
+<section class="chapter part" id="mobile-studio">
 {% capture chapter %}{% include_relative _chapters/mobile-studio.md %}{% endcapture %}
 {{ chapter | markdownify }}
 <ul class="part-contents"><li><a href="#mobile-studio-on-the-go">On-the-go Photography</a> <a class="toc-page" href="#mobile-studio-on-the-go"></a></li><li><a href="#mobile-studio-cameras">Cameras and Photo Editing</a> <a class="toc-page" href="#mobile-studio-cameras"></a></li><li><a href="#mobile-studio-gaming">Gaming Laptop</a> <a class="toc-page" href="#mobile-studio-gaming"></a></li></ul>
@@ -94,7 +97,7 @@ title: "Walking Memories — Print / PDF"
 
 {% include plate.html token="67" side="left" %}
 
-<section class="chapter" id="chronicle">
+<section class="chapter part" id="chronicle">
 {% capture chapter %}{% include_relative _chapters/chronicle.md %}{% endcapture %}
 {{ chapter | markdownify }}
 <ul class="part-contents"><li><a href="#chronicle-parallel">Parallel Pathways</a> <a class="toc-page" href="#chronicle-parallel"></a></li><li><a href="#chronicle-internet">Internet Footprints</a> <a class="toc-page" href="#chronicle-internet"></a></li><li><a href="#chronicle-blockchain">Blockchain Records</a> <a class="toc-page" href="#chronicle-blockchain"></a></li></ul>
@@ -124,7 +127,7 @@ title: "Walking Memories — Print / PDF"
 
 {% include plate.html token="165" side="left" %}
 
-<section class="chapter" id="evolution">
+<section class="chapter part" id="evolution">
 {% capture chapter %}{% include_relative _chapters/evolution.md %}{% endcapture %}
 {{ chapter | markdownify }}
 <ul class="part-contents"><li><a href="#evolution-instagram">Instagram</a> <a class="toc-page" href="#evolution-instagram"></a></li><li><a href="#evolution-github">GitHub</a> <a class="toc-page" href="#evolution-github"></a></li><li><a href="#evolution-web">Web Gallery</a> <a class="toc-page" href="#evolution-web"></a></li><li><a href="#evolution-twitter">X (Twitter)</a> <a class="toc-page" href="#evolution-twitter"></a></li><li><a href="#evolution-ethereum">Ethereum</a> <a class="toc-page" href="#evolution-ethereum"></a></li></ul>
@@ -168,7 +171,7 @@ title: "Walking Memories — Print / PDF"
 
 {% include plate.html token="32" side="left" %}
 
-<section class="chapter" id="artists-proofs">
+<section class="chapter part" id="artists-proofs">
 {% capture chapter %}{% include_relative _chapters/artists-proofs.md %}{% endcapture %}
 {{ chapter | markdownify }}
 <ul class="part-contents"><li><a href="#artists-proofs-commits">Public GIT Commits</a> <a class="toc-page" href="#artists-proofs-commits"></a></li><li><a href="#artists-proofs-oss">Open Source Software</a> <a class="toc-page" href="#artists-proofs-oss"></a></li><li><a href="#artists-proofs-git">GIT Usage History</a> <a class="toc-page" href="#artists-proofs-git"></a></li></ul>
@@ -198,7 +201,7 @@ title: "Walking Memories — Print / PDF"
 
 {% include plate.html token="81" side="left" %}
 
-<section class="chapter" id="artist-profiling">
+<section class="chapter part" id="artist-profiling">
 {% capture chapter %}{% include_relative _chapters/artist-profiling.md %}{% endcapture %}
 {{ chapter | markdownify }}
 <ul class="part-contents"><li><a href="#artist-profiling-human">Human Identity</a> <a class="toc-page" href="#artist-profiling-human"></a></li><li><a href="#artist-profiling-training">Training Ground</a> <a class="toc-page" href="#artist-profiling-training"></a></li><li><a href="#artist-profiling-inception">Project Inception</a> <a class="toc-page" href="#artist-profiling-inception"></a></li></ul>
@@ -215,6 +218,9 @@ title: "Walking Memories — Print / PDF"
 {% capture chapter %}{% include_relative _chapters/artist-profiling-training.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
+
+<div class="black-page"></div>
+<div class="black-page"></div>
 
 <section class="chapter" id="artist-profiling-inception">
 {% capture chapter %}{% include_relative _chapters/artist-profiling-inception.md %}{% endcapture %}
@@ -258,6 +264,9 @@ title: "Walking Memories — Print / PDF"
 </section>
 
 {% include plate.html token="252" %}
+
+<div class="still-page"></div>
+{% include inner-cover.html %}
 
 <div class="book-back">
   <p class="back-synopsis">Open-source artbook retracing the digital footprints of an exiled wanderer’s eight-year odyssey—263 photographs, a blockchain archive, and an asylum file—told in parallel across his Belgian pixels.</p>
