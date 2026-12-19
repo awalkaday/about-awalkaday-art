@@ -558,10 +558,9 @@ html, body {
   break-before: avoid;
 }
 
-.chapter > p:first-of-type {
-  page-break-after: avoid;
-  break-after: avoid;
-}
+/* The opening paragraph may part from what follows it. Tying them together let
+   a photo that did not fit drag the text to the next page, leaving the chapter
+   title alone (GIT Usage History). Titles still keep their first paragraph. */
 
 
 /* ── Typography ───────────────────────────────────────────────── */
@@ -909,7 +908,7 @@ pre code { background: none; padding: 0; overflow-wrap: anywhere; }
   font-size: 8pt;
   color: var(--color-text);
   text-align: center;           /* beats the general figcaption left rule */
-  word-break: break-all;
+  word-break: normal;
   overflow-wrap: anywhere;
   margin-top: 1.5mm;
 }
@@ -1082,6 +1081,19 @@ p[align]         { text-indent: 0; }
 .fx-register #catalogue table {
   font-size: 8pt;
   margin: 2mm 0;
+}
+
+/* ── Photos beside text: no squeezing, no overlap (2026-12) ─────
+   Inset photos stack down the outer edge instead of stepping sideways,
+   which left a sliver of text three words wide. Boxes (link cards, code,
+   notes) make room for a photo instead of running underneath it. */
+.fx-inset .chapter figure.embed-media:not(.plate) {
+  clear: right;
+}
+.embed-link,
+.hint,
+pre {
+  display: flow-root;
 }
 
 /* ── Reading Guide: real page numbers ───────────────────────────
