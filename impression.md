@@ -274,6 +274,7 @@ title: "Walking Memories — Print / PDF"
     <p><strong>Made in the Kingdom of Belgium</strong></p>
     <p><span>An Undocumented Artistic Product Of Afro-Surrealism, By An Undocumented Artist On The Land of Surrealism.</span></p>
   </div>
+  <p class="back-years-label">Photographs by year</p>
   <div class="back-years">
     <div><b>2017</b><span>30</span></div>
     <div><b>2018</b><span>13</span></div>
