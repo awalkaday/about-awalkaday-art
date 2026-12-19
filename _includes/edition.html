@@ -1,0 +1,2 @@
+{%- comment -%} The version line of the Imprint. release.yml sets site.edition; web pages and test PDFs have none, so nothing is shown. {%- endcomment -%}
+{%- if site.edition -%}<br>{% if site.edition contains "v0." or site.edition contains "-" %}Draft edition{% else %}Edition{% endif %}: <a href="https://github.com/awalkaday/about-awalkaday-art/releases/tag/{{ site.edition }}"><strong>{{ site.edition }}</strong></a>{%- endif -%}

@@ -1,8 +1,8 @@
 name: Release
 
-# A release is a decision, not a side effect of pushing. Nothing is published unless you do one of these:
-#   1. push a version tag from printlab:   git tag v0.1.0 && git push origin v0.1.0
-#   2. Actions > Release > Run workflow, type the version (e.g. v0.1.0): the tag is created on the chosen commit
+# A release is a decision, not a side effect of pushing. Nothing is published until a version tag is pushed:
+#      git tag -a v0.3.0 <commit> -m "Walking Memories v0.3.0" && git push origin v0.3.0
+# (The "Run workflow" button appears only if this file is also on the default branch, `book`. It is not.)
 # Versions follow semver. Below 1.0.0 (and anything with a suffix such as -rc.1) is marked "pre-release".
 # The PDF is rendered by pdf.yml with --strict: a PDF that fails its checks is never released.
 
@@ -50,6 +50,8 @@ jobs:
   build:
     needs: check
     uses: ./.github/workflows/pdf.yml
+    with:
+      version: ${{ needs.check.outputs.version }}
 
   publish:
     needs: [check, build]

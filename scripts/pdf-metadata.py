@@ -139,7 +139,7 @@ def links_and_order(pdf):
     return count
 
 
-def metadata(pdf):
+def metadata(pdf, edition=""):
     now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
     producer = str(pdf.docinfo.get("/Producer", "Chromium"))
     pdf.docinfo["/License"] = f"Photographs and writings CC BY-NC-ND 4.0 ({LICENCE}); source code EUPL-1.2"
@@ -161,9 +161,13 @@ def metadata(pdf):
         m["xmp:CreateDate"] = now.isoformat()
         m["xmp:ModifyDate"] = now.isoformat()
         m["xmp:MetadataDate"] = now.isoformat()
+        if edition:
+            m["xmpMM:VersionID"] = edition
         m["xmpRights:Marked"] = "True"
         m["xmpRights:WebStatement"] = LICENCE
         m["{http://creativecommons.org/ns#}license"] = LICENCE
+    if edition:
+        pdf.docinfo["/Version"] = edition
     # some readers only know the classic fields
     stamp = now.strftime("D:%Y%m%d%H%M%S+00'00'")
     pdf.docinfo["/CreationDate"], pdf.docinfo["/ModDate"], pdf.docinfo["/Producer"] = stamp, stamp, producer
@@ -175,12 +179,13 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("pdf")
     ap.add_argument("--out")
+    ap.add_argument("--edition", default="", help="version of a release, e.g. v0.3.0")
     a = ap.parse_args()
     out = Path(a.out or a.pdf)
     tmp = out.with_suffix(".tmp.pdf")
     with pikepdf.open(a.pdf) as pdf:
         entries, chapters = make_outline(pdf)
-        metadata(pdf)
+        metadata(pdf, a.edition)
         links = links_and_order(pdf)
         repair_tags(pdf)
         decoration = mark_decoration(pdf)

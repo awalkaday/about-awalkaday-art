@@ -208,7 +208,9 @@ Biennale (`daqhris.com/venice-biennale`).
 
 A release is only made on purpose; pushing to `printlab` never makes one (it only produces a 14-day test PDF, `pdf.yml`).
 
-* **Make one:** `git tag v0.1.0 && git push origin v0.1.0` from a commit on `printlab`, or Actions > Release > Run workflow and type the version.
+* **Make one:** `git tag -a v0.3.0 <commit> -m "Walking Memories v0.3.0" && git push origin v0.3.0`, on a commit of `printlab`. The "Run workflow" button is not available, because `release.yml` is not on the default branch (`book`).
+* **Rehearse first:** a tag such as `v0.3.0-rc.1` publishes the same files as a candidate. A published version is never replaced: a correction gets the next number.
+* **Version in the PDF:** the release prints "Draft edition: v0.3.0" in the Imprint (`_includes/edition.html`) and writes it in the metadata. Test PDFs carry no version.
 * **Versions:** semver. `v0.x.y` are drafts towards the final edition and are marked pre-release; `v1.0.0` is the first final edition; `-rc.1` suffixes are also pre-release. Raise the minor number for a content change a reader would notice (a chapter, a layout, new photographs), the patch number for corrections.
 * **What it checks:** the version format, that the commit is on `printlab`, and the strict PDF build of `pdf.yml` (no remote images, every chapter on a new page).
 * **What it publishes:** `walking-memories-<version>.pdf`, `summary.md`, `contact-sheets-<version>.zip`, and notes listing the commits since the previous tag. The PDF is not committed to the repo.

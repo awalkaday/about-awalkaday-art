@@ -16,11 +16,11 @@ _Until the activation of its author's human ID._
 
 <p align="right">Author, <br>Photographer, <br> Designer, Producer, <br> Writer, Editor &#x26; Publisher: <br><strong>©</strong> <a href="https://daqhris.com/"><strong>Chris-Armel Iradukunda</strong></a> ↔ <a href="https://github.com/daqhris"><strong>daqhris</strong></a></p>
 
-<p align="right">Online publication of the first draft: <a href="https://github.com/awalkaday/about-awalkaday-art/compare/about...book">July <strong>2024</strong></a><br>Last modification of book content: <a href="https://github.com/awalkaday/about-awalkaday-art/commits/printlab/">December <strong>2026</strong></a><br>Open-sourced by <code>gitbook-bot</code> on behalf of <code>daqhris</code><br>Typeset and coded with <code>claude</code>, directed by <code>daqhris</code></p>
+<p align="right">Online publication of the first draft: <a href="https://github.com/awalkaday/about-awalkaday-art/compare/about...book">July <strong>2024</strong></a><br>Last modification of book content: <a href="https://github.com/awalkaday/about-awalkaday-art/commits/printlab/">December <strong>2026</strong></a>{% include edition.html %}<br>Open-sourced by <code>gitbook-bot</code> on behalf of <code>daqhris</code><br>Typeset and coded with <code>claude</code>, directed by <code>daqhris</code></p>
 
 <div class="hint hint-info">
 
-<p>A draft PDF edition can be made from <a href="https://printlab.awalkaday.art/impression/">printlab.awalkaday.art/impression</a>. There is no print, e-book or tokenized version available yet. No part of this online book may be reproduced or transmitted in any form or by any means, electronic or mechanical, including photocopying, recording, or any other information storage and retrieval system, for commercial purposes, without the prior permission and consent in writing of the publisher.</p>
+<p>Draft PDF editions are published on <a href="https://github.com/awalkaday/about-awalkaday-art/releases">GitHub</a>. There is no print, e-book or tokenized version available yet. No part of this online book may be reproduced or transmitted in any form or by any means, electronic or mechanical, including photocopying, recording, or any other information storage and retrieval system, for commercial purposes, without the prior permission and consent in writing of the publisher.</p>
 
 <p>If you remix, transform or build upon the material, you may not distribute the modified material. You must give appropriate credit to the author, provide copies of the CC BY-NC-ND 4.0 and EUPL-1.2 licenses, and indicate whether any modifications have been made. You are free to share, copy, download and redistribute the material in its original medium or format.</p>
 
