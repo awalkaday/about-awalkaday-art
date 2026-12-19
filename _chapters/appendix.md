@@ -4,7 +4,7 @@
 
 ### The Cover Photo's Secret
 
-The photograph on the [cover](./), **`awalkaday 251-2022`**, was shot, edited and published online before a sculpture was later installed on the same site inside a public park in Namur (Wallonia, Belgium).
+The photograph on the [cover](#cover), **`awalkaday 251-2022`**, was shot, edited and published online before a sculpture was later installed on the same site inside a public park in Namur (Wallonia, Belgium).
 
 <figure class="embed-media"><img data-token="250" data-arweave="https://d72mm3yw6jhz7lrwgqqtnebzznwlcz27mbhyh4rvmcpirgouwwoa.arweave.net/H_TGbxbyT5-uNjQhNpA5y2yxZ19gT4PyNWCeiJnUtZw" src="/assets/photos/t0250-awalkaday-251-2022.jpg" alt="awalkaday 251-2022" width="188" loading="lazy"><figcaption>awalkaday 251-2022</figcaption></figure>
 

@@ -74,6 +74,8 @@ GitBook editor ⇄ branch book ──(PR / merge)──▶ web pages ──(one-
 |---|---|---|
 | Wording of a page | **GitBook** (then import, below) | GitBook is the writing tool; its history stays complete |
 | Page layout, fonts, covers, page breaks | `printlab` (`print.css`, `impression.md`, `screen.css`) | GitBook has no notion of it |
+| Links between chapters, in print | `_chapters/<name>.md`, as `[text](#section-id)` with the id from `impression.md` | A web path such as `ethereum.md` breaks in the PDF; the PDF workflow fails on it |
+| Page numbers in the Reading Guide | Nowhere: `<a class="toc-page" href="#section-id"></a>` | Paged.js fills them in from the layout |
 | Print-only wording (notes, shortened titles) | `_chapters/<name>.md` on `printlab` | The print copy may differ on purpose |
 | Photos | `data/photo-overrides.csv`, then `fetch-photos.py` | Keeps the chain ledger honest |
 
@@ -117,6 +119,7 @@ sentence over. A chapter can be added to the map but must not be regenerated who
 |---|---|---|
 | Serve the web book | `bundle exec jekyll serve --livereload` (print view at `/impression/`) | Ruby 3.x, Bundler, `github-pages` gem |
 | Make a PDF | `node scripts/make-pdf.js http://localhost:4000/impression/ out.pdf --strict` | Node 20+, Playwright + Chromium |
+| Check links in a PDF | `python3 scripts/check-pdf-links.py out.pdf` | Python 3, pypdf |
 | Contact sheets | `python3 scripts/contact-sheets.py out.pdf sheets/` | Python 3, Pillow, poppler (`pdftoppm`) |
 | Mirror / refresh photos | `python3 scripts/fetch-photos.py --max-px 1600 --external --rewrite` | Python 3, Pillow, internet (Arweave, an Ethereum RPC) |
 | Shrink `.gitbook` images | `python3 scripts/shrink-assets.py --apply` | Python 3, Pillow |

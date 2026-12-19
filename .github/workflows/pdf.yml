@@ -76,6 +76,10 @@ jobs:
         if: always() && hashFiles('out/walking-memories.pdf') != ''
         run: python3 scripts/pdf-metadata.py out/walking-memories.pdf
 
+      - name: Check links in the PDF
+        if: always() && hashFiles('out/walking-memories.pdf') != ''
+        run: python3 scripts/check-pdf-links.py out/walking-memories.pdf --summary out/summary.md
+
       - name: Contact sheets
         if: always() && hashFiles('out/walking-memories.pdf') != ''
         run: python3 scripts/contact-sheets.py out/walking-memories.pdf out/sheets

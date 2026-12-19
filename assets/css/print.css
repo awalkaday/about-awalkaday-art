@@ -120,6 +120,20 @@
   src: url('/assets/fonts/Newsreader-500-italic.woff2') format('woff2');
 }
 @font-face {
+  font-family: "Newsreader";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/assets/fonts/Newsreader-700-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: "Newsreader";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/assets/fonts/Newsreader-700-italic.woff2') format('woff2');
+}
+@font-face {
   font-family: "Fira Mono";
   font-style: normal;
   font-weight: 400;
@@ -544,10 +558,9 @@ html, body {
   break-before: avoid;
 }
 
-.chapter > p:first-of-type {
-  page-break-after: avoid;
-  break-after: avoid;
-}
+/* The opening paragraph may part from what follows it. Tying them together let
+   a photo that did not fit drag the text to the next page, leaving the chapter
+   title alone (GIT Usage History). Titles still keep their first paragraph. */
 
 
 /* ── Typography ───────────────────────────────────────────────── */
@@ -895,7 +908,7 @@ pre code { background: none; padding: 0; overflow-wrap: anywhere; }
   font-size: 8pt;
   color: var(--color-text);
   text-align: center;           /* beats the general figcaption left rule */
-  word-break: break-all;
+  word-break: normal;
   overflow-wrap: anywhere;
   margin-top: 1.5mm;
 }
@@ -1068,4 +1081,56 @@ p[align]         { text-indent: 0; }
 .fx-register #catalogue table {
   font-size: 8pt;
   margin: 2mm 0;
+}
+
+/* ── Photos beside text: no squeezing, no overlap (2026-12) ─────
+   Inset photos stack down the outer edge instead of stepping sideways,
+   which left a sliver of text three words wide. Boxes (link cards, code,
+   notes) make room for a photo instead of running underneath it. */
+.fx-inset .chapter figure.embed-media:not(.plate) {
+  clear: right;
+}
+.embed-link,
+.hint,
+pre {
+  display: flow-root;
+}
+
+/* ── Reading Guide: real page numbers ───────────────────────────
+   Paged.js looks the number up from the link's target while it lays the
+   book out, so the list can never disagree with the folios.
+     <a class="toc-page" href="#chapter-id"></a>                 → 13
+     <a class="toc-page" href="#chapter-id"><code>FRONT-1</code> · </a> → FRONT-1 · 3
+   Keep the selector this plain: with `:has()` on it Paged.js never finishes. */
+.toc-page::after {
+  content: target-counter(attr(href), page);
+  font-family: var(--font-mono);
+  font-size: 8pt;
+}
+
+/* ── Pictures side by side ──────────────────────────────────────
+     <div class="photo-row"> two figures </div>         half the text width each
+     <div class="photo-row small"> two figures </div>   56mm each, for badges */
+.photo-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 6mm;
+  clear: both;
+  margin: 5mm 0;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+.fx-inset .chapter .photo-row figure.embed-media:not(.plate) {
+  float: none;
+  flex: 1 1 0;
+  width: auto;
+  min-width: 0;
+  margin: 0;
+}
+.fx-inset .chapter .photo-row figure.embed-media:not(.plate) img {
+  max-height: 85mm;
+}
+.fx-inset .chapter .photo-row.small figure.embed-media:not(.plate) {
+  flex: 0 0 56mm;
 }

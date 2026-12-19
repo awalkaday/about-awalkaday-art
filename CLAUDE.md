@@ -1,0 +1,38 @@
+# Walking Memories (printlab)
+
+Open-source artist's book by Chris-Armel Iradukunda (daqhris): a web book and a 210 mm square PDF from one Jekyll repo.
+Full guide: `.github/README.md`. Read only the section you need.
+
+## Direction
+- The edition is a **screen-first PDF**. A printed book comes later.
+- `book` (GitBook) is the master for wording. `printlab` is ahead of it for now, and its changes may be fed back by hand.
+  Print-only wording is experimental until the final edition.
+- Roadmap, one small pull request per step: repairs (v0.1.0), text (v0.2.0), photobook layout (v0.3.0), web pages (v0.4.0), final (v1.0.0).
+- All 263 photographs should eventually appear: full pages, between chapters, or in a visual index.
+
+## Rules
+- Branch from `printlab`; never push to it. A merge publishes the live site at once. The artist merges.
+- The text is autobiographical. Do not reword it without being asked; propose changes instead.
+- Photographs are shown whole: never cropped, retouched or enlarged beyond their size. Token ID is the key, not the photo name.
+- `README.md` and `SUMMARY.md` belong to GitBook. Do not edit them here.
+- Never re-run `scripts/archive/` or `scripts/remigrate-from-book.py`.
+
+## Where things are
+- Print: `impression.md` (order, covers) includes `_chapters/*.md`; layout in `assets/css/print.css`.
+- Web: root and sub-folder `*.md`; layout in `assets/css/screen.css`. `data/chapters-map.csv` pairs web and print.
+
+## Do not read whole (large, little to learn)
+`postscript.md`, `_chapters/postscript.md`, `photographs.json`, `data/photos.csv`, `assets/js/paged.polyfill.js`. Use grep or a script.
+
+## Build and check
+```bash
+bundle exec jekyll build --baseurl "" && python3 -m http.server 4000 --directory _site &
+node scripts/make-pdf.js http://localhost:4000/impression/ /tmp/out.pdf --placeholder --strict
+python3 scripts/check-pdf-links.py /tmp/out.pdf
+python3 scripts/contact-sheets.py /tmp/out.pdf /tmp/sheets     # look at the pages before and after
+```
+
+## Paged.js traps
+- Keep selectors with `target-counter()` plain: with `:has()` the render never finishes.
+- Do not scope forced page breaks to `<body>` classes; they are dropped silently.
+- Chained `break-*: avoid` rules push whole blocks to the next page. After any change, compare page counts and sheets.
