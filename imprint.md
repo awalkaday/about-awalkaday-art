@@ -22,7 +22,7 @@ _Until the activation of its author's human ID._
 
 <div class="hint hint-info">
 
-<p>A draft PDF edition can be made from <a href="https://printlab.awalkaday.art/impression/">printlab.awalkaday.art/impression</a>. There is no print, e-book or tokenized version available yet. No part of this online book may be reproduced or transmitted in any form or by any means, electronic or mechanical, including photocopying, recording, or any other information storage and retrieval system, for commercial purposes, without the prior permission and consent in writing of the publisher.</p>
+<p>Draft PDF editions are published on <a href="https://github.com/awalkaday/about-awalkaday-art/releases">GitHub</a>. There is no print, e-book or tokenized version available yet. No part of this online book may be reproduced or transmitted in any form or by any means, electronic or mechanical, including photocopying, recording, or any other information storage and retrieval system, for commercial purposes, without the prior permission and consent in writing of the publisher.</p>
 
 <p>If you remix, transform or build upon the material, you may not distribute the modified material. You must give appropriate credit to the author, provide copies of the CC BY-NC-ND 4.0 and EUPL-1.2 licenses, and indicate whether any modifications have been made. You are free to share, copy, download and redistribute the material in its original medium or format.</p>
 

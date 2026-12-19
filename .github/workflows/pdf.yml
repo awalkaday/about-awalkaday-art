@@ -12,6 +12,10 @@ on:
         type: string
         required: false
         default: ''
+      version:            # printed in the Imprint and written into the file; empty for test renders
+        type: string
+        required: false
+        default: ''
   push:
     branches: [printlab]
   pull_request:
@@ -43,9 +47,13 @@ jobs:
           bundler-cache: true
 
       - name: Build the site with Jekyll
-        run: bundle exec jekyll build --baseurl ""
+        run: |
+          CONFIG=_config.yml
+          if [ -n "$VERSION" ]; then echo "edition: \"$VERSION\"" > /tmp/edition.yml; CONFIG=_config.yml,/tmp/edition.yml; fi
+          bundle exec jekyll build --baseurl "" --config "$CONFIG"
         env:
           JEKYLL_ENV: production
+          VERSION: ${{ inputs.version }}
 
       - uses: actions/setup-node@v4
         with:
@@ -74,7 +82,9 @@ jobs:
 
       - name: PDF metadata
         if: always() && hashFiles('out/walking-memories.pdf') != ''
-        run: python3 scripts/pdf-metadata.py out/walking-memories.pdf
+        run: python3 scripts/pdf-metadata.py out/walking-memories.pdf --edition "$VERSION"
+        env:
+          VERSION: ${{ inputs.version }}
 
       - name: Check links in the PDF
         if: always() && hashFiles('out/walking-memories.pdf') != ''
