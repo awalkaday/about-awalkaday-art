@@ -88,9 +88,14 @@ photograph add `photo-note` and write `<p><b>name</b> → <em>text</em></p>`; le
 name is printed once. To place the label under a `sized` photograph, add `labelled` to the figure and give both the same `--w`.
 Print should stay recognisable next to the web pages.
 
+**Everything is black and white.** Badges, logos, screenshots and snapshots are printed from grey copies in `assets/mono/`,
+made by `scripts/mono.py` from the colour originals, which stay unchanged. The 263 photographs are never converted.
+`python3 scripts/mono.py --pdf out.pdf` lists pages that still show colour; `pdf.yml` reports it.
+
 **Three tones.** White is what was seen (photographs, story). Grey, the cover's, is the structure: covers, inner covers
 (`inner-cover.html`, the figure from the contract's source code) and part pages (`class="chapter part"`). Black is one
-silence, the two `black-page` before Project Inception; keep it the only one. `still-page` is an empty page. The book has 128 pages, eight
+the moment when life is interrupted, in two places only: the message from the squat with the burned room (page 60, class
+`press`) and the two silent `black-page` before Project Inception. `still-page` is an empty page. The book has 128 pages, eight
 sections of 16; keep it a multiple of 4 when pages change.
 
 After adding a token: `python3 scripts/plates.py` makes its picture file and warns when a photograph is shown twice.

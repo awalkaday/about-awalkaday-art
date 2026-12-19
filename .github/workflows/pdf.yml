@@ -90,6 +90,10 @@ jobs:
         if: always() && hashFiles('out/walking-memories.pdf') != ''
         run: python3 scripts/check-pdf-links.py out/walking-memories.pdf --summary out/summary.md
 
+      - name: Look for colour (the book is black and white)
+        if: always() && hashFiles('out/walking-memories.pdf') != ''
+        run: python3 scripts/mono.py --pdf out/walking-memories.pdf --summary out/summary.md
+
       # Advisory: how close the PDF is to PDF/UA-1, the accessibility standard (ISO 14289-1). Never fails the build.
       - name: Accessibility report (veraPDF)
         if: always() && hashFiles('out/walking-memories.pdf') != ''

@@ -67,7 +67,7 @@ _A token of gratitude goes to:_&#x20;
 
 <h4 align="right">Internet Registry</h4>
 
-<div align="right"><figure><img src="/assets/external/Dot_Art_logo.svg" alt=".ART domains logo" width="188"><figcaption><a href="https://x.com/Art_Domains/status/1755917791658418315">Praised online by .ART domains</a> <em>('24)</em></figcaption></figure></div>
+<div align="right"><figure><img src="/assets/mono/logo-art.svg" alt=".ART domains logo" width="188"><figcaption><a href="https://x.com/Art_Domains/status/1755917791658418315">Praised online by .ART domains</a> <em>('24)</em></figcaption></figure></div>
 
 #### Artwork Publication
 
@@ -79,7 +79,7 @@ _A token of gratitude goes to:_&#x20;
 
 #### Blockchain Network
 
-<div align="left"><figure><img src="/assets/external/eth-logo-landscape-purple.png" alt="Ethereum logo" width="188"><figcaption><a href="https://etherscan.io/token/0xe31801c2e58b151c3ded2cb29da56147b7f27eb1">263 photos minted as WALK tokens</a> <em>('23)</em></figcaption></figure></div>
+<div align="left"><figure><img src="/assets/mono/logo-ethereum.png" alt="Ethereum logo" width="188"><figcaption><a href="https://etherscan.io/token/0xe31801c2e58b151c3ded2cb29da56147b7f27eb1">263 photos minted as WALK tokens</a> <em>('23)</em></figcaption></figure></div>
 
 <h4 align="right">Brussels Public Library</h4>
 
@@ -97,10 +97,10 @@ _A token of gratitude goes to:_&#x20;
 
 #### Political Asylum Overseers
 
-<div align="left"><figure><img data-src-original="https://www.cgra.be/sites/default/files/logo_cgvs-cgra.png" src="/assets/external/logo-cgvs-cgra-f2c3827d.png" alt="Logo of the CGRS, Belgian Commissioner General for Refugees and Stateless Persons (CGVS/CGRA)" width="188"><figcaption>Queries by <a href="https://www.cgrs.be/en">Belgian Federal Agents</a> <em>('17/'18/'19)</em></figcaption></figure></div>
+<div align="left"><figure><img data-src-original="https://www.cgra.be/sites/default/files/logo_cgvs-cgra.png" src="/assets/mono/logo-cgra.png" alt="Logo of the CGRS, Belgian Commissioner General for Refugees and Stateless Persons (CGVS/CGRA)" width="188"><figcaption>Queries by <a href="https://www.cgrs.be/en">Belgian Federal Agents</a> <em>('17/'18/'19)</em></figcaption></figure></div>
 
-<div align="left"><figure><img data-src-original="https://www.rvv-cce.be/sites/default/files/wlogo-fr.png" src="/assets/external/wlogo-fr-3c1607fa.png" alt="Logo of the Conseil du Contentieux des Étrangers, Belgian Council for Alien Law Litigation" width="188"><figcaption>Appeals to the court of <a href="https://www.rvv-cce.be/fr">Judge R.V.</a> <em>('18/'19)</em></figcaption></figure></div>
+<div align="left"><figure><img data-src-original="https://www.rvv-cce.be/sites/default/files/wlogo-fr.png" src="/assets/mono/logo-cce.png" alt="Logo of the Conseil du Contentieux des Étrangers, Belgian Council for Alien Law Litigation" width="188"><figcaption>Appeals to the court of <a href="https://www.rvv-cce.be/fr">Judge R.V.</a> <em>('18/'19)</em></figcaption></figure></div>
 
 <h4 align="center">Terrestrial Land Ruler</h4>
 
-<div align="center"><figure><img data-src-original="https://upload.wikimedia.org/wikipedia/commons/d/d4/Coat_of_Arms_of_the_King_of_the_Belgians.svg" src="/assets/external/coat-of-arms-of-the-king-of-the-belgians-ffa89a5b.svg" alt="Coat of arms of the King of the Belgians" width="188"><figcaption>His Majesty <a href="https://www.monarchie.be/en/royal-family/the-king">King Philippe</a> of the Belgians</figcaption></figure></div>
+<div align="center"><figure><img data-src-original="https://upload.wikimedia.org/wikipedia/commons/d/d4/Coat_of_Arms_of_the_King_of_the_Belgians.svg" src="/assets/mono/royal-arms.svg" alt="Coat of arms of the King of the Belgians" width="188"><figcaption>His Majesty <a href="https://www.monarchie.be/en/royal-family/the-king">King Philippe</a> of the Belgians</figcaption></figure></div>

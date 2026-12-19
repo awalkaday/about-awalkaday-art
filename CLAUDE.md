@@ -13,8 +13,9 @@ Full guide: `.github/README.md`. Read only the section you need.
 ## Rules
 - Branch from `printlab`; never push to it. A merge publishes the live site at once. The artist merges.
 - The text is autobiographical. Do not reword it without being asked; propose changes instead.
-- Three tones, each with a meaning: white (photographs, story), cover grey (covers, parts), black (only the pause before Project Inception).
+- Three tones, each with a meaning: white (photographs, story), cover grey (covers, parts), black (life interrupted: page 60 and the pause before Project Inception, nowhere else).
 - Print must stay recognisable next to the web version. Notes: black line, "→", grey label (a lighter grey than the covers), photo name in bold and printed once.
+- No colour in print: pictures outside the series use grey copies from `assets/mono/` (`scripts/mono.py`). Never convert the 263.
 - Photographs are shown whole: never cropped, retouched or enlarged beyond their size. Token ID is the key, not the photo name.
 - `README.md` and `SUMMARY.md` belong to GitBook. Do not edit them here.
 - Never re-run `scripts/archive/` or `scripts/remigrate-from-book.py`.
