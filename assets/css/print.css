@@ -1333,3 +1333,9 @@ pre {
 #imprint div[align] figcaption { margin-top: 1mm; }
 #imprint h1 { margin-bottom: 5mm; }
 #imprint h3 { margin-top: 5mm; }
+#imprint div[align] img[data-token] { width: 48mm; }
+#imprint div[align] img[src*="sic-logo"] { max-height: 23mm; }
+#imprint div[align] img[src*="hectolitre"] { max-height: 26mm; }
+#imprint > p { text-indent: 0; }
+/* cover lines share one left edge: the book indent is for running text only */
+.book-cover p { text-indent: 0; }
