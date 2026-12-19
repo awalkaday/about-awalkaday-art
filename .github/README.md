@@ -83,6 +83,11 @@ In the text: `<figure class="embed-media sized" style="--w: 78mm">` centres one 
 170 × 168 mm), `<div class="photo-row">` puts pictures side by side (`small` for badges, `three` for three). A note under a
 full-page photograph comes from `_data/photo_notes.yml`.
 
+**Notes.** `<div class="hint hint-info">` prints as on the web, a black line, on a plain grey exhibition label. For a note about a
+photograph add `photo-note` and write `<p><b>name</b> → <em>text</em></p>`; leave out the photograph's own caption, so the
+name is printed once. To place the label under a `sized` photograph, add `labelled` to the figure and give both the same `--w`.
+Print should stay recognisable next to the web pages.
+
 **Three tones.** White is what was seen (photographs, story). Grey, the cover's, is the structure: covers, inner covers
 (`inner-cover.html`, the figure from the contract's source code) and part pages (`class="chapter part"`). Black is one
 silence, the two `black-page` before Project Inception; keep it the only one. `still-page` is an empty page. The book has 128 pages, eight
