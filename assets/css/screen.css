@@ -681,3 +681,16 @@ del {
 .pdf-cover .embed-media { max-width: 26rem; margin: 0 0 1.5rem; }
 .pdf-open { display: inline-block; padding: 0.8rem 1.4rem; border: 1px solid var(--color-text); background: var(--color-bg); color: var(--color-text); font-family: var(--font-display); font-weight: 600; text-decoration: none; }
 .pdf-about { font-family: var(--font-mono); font-size: 0.75rem; }
+
+/* ── Chapters on a phone ──────────────────────────────────────── */
+.site-nav { display: flex; align-items: center; gap: 0.6rem; }
+.chapters-menu { display: none; }
+@media (max-width: 768px) {
+  .chapters-menu { display: block; }
+  .chapters-menu summary { padding: 0.3rem 0.65rem; border: 1px solid var(--color-text); font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.02em; cursor: pointer; list-style: none; }
+  .chapters-menu summary::-webkit-details-marker { display: none; }
+  .chapters-menu[open] summary { background: var(--color-bg); font-weight: 600; }
+  .chapters-panel { position: fixed; inset: var(--header-h) 0 0 0; overflow-y: auto; overscroll-behavior: contain; padding: 0.75rem 0 3rem; background: var(--color-bg); }
+  .chapters-panel .nav-link { padding: 0.6rem 1rem; font-size: 1rem; }
+  .chapters-panel .nav-list .nav-list { margin-left: 1rem; }
+}

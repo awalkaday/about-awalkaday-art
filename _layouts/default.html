@@ -32,6 +32,11 @@
   <header class="site-header" role="banner">
     <a href="{{ '/' | relative_url }}" class="site-title">{{ site.title }}</a>
     <nav class="site-nav" aria-label="Main navigation">
+      <!-- phones and small tablets: the chapter list, which stands at the side on larger screens -->
+      <details class="chapters-menu">
+        <summary>Chapters</summary>
+        <div class="chapters-panel">{% include nav.html items=site.data.toc %}</div>
+      </details>
       <a href="{{ '/pdf/' | relative_url }}" class="nav-print-link" title="Read the draft edition {{ site.pdf.version }}: {{ site.pdf.pages }} pages, {{ site.pdf.size }}">
         PDF {{ site.pdf.version }}
       </a>
