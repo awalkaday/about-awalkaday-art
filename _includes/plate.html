@@ -1,0 +1,9 @@
+{%- comment -%}
+  One photograph filling a page. The square print, with its own white mat, becomes the page.
+    {% include plate.html token="195" side="left" %}
+  side: left or right = start on that side of the spread (a blank page is added if needed); leave out = next page.
+  quiet="yes": no caption under the print; use it opposite {% include quiet.html %}.
+  Name, place and date come from _data/tokens.csv.
+{%- endcomment -%}
+{%- assign p = site.data.tokens | where: "token_id", include.token | first -%}
+<figure class="plate-page{% if include.side %} on-{{ include.side }}{% endif %}" data-token="{{ include.token }}"><img src="{% include photo-src.html token=include.token %}" alt="{{ p.name }}">{% unless include.quiet %}<figcaption><b>{{ p.name | replace: "-", "–" }}</b> {{ p.location | remove: ", Belgium" }}, {{ p.date | date: "%-d %B %Y" }}</figcaption>{% endunless %}</figure>

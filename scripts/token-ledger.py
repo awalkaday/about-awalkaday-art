@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Read every WALK token from Ethereum and Arweave into data/tokens.csv, and check the register against it.
+"""Read every WALK token from Ethereum and Arweave (Instagram links from the web register) into _data/tokens.csv, and check the register against it.
 
-    python3 scripts/token-ledger.py            # rebuild data/tokens.csv, then check
+    python3 scripts/token-ledger.py            # rebuild _data/tokens.csv, then check
     python3 scripts/token-ledger.py --check    # only check the register against the saved file
 
 The check reports: how many tokens exist, pictures used twice (same SHA-256), names used twice,
@@ -16,12 +16,12 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "data" / "tokens.csv"
+OUT = ROOT / "_data" / "tokens.csv"
 CONTRACT = "0xE31801C2E58b151C3deD2cB29dA56147b7f27eB1"
 RPC = "https://ethereum-rpc.publicnode.com"
 TOKEN_URI = "c87b56dd"                     # tokenURI(uint256)
 MONTHS = "January February March April May June July August September October November December".split()
-FIELDS = ["token_id", "name", "date", "location", "season", "gallery_file", "image_txid", "image_sha256", "width"]
+FIELDS = ["token_id", "name", "date", "location", "season", "instagram", "gallery_file", "image_txid", "image_sha256", "width"]
 
 
 def fetch(url, data=None):
@@ -57,6 +57,13 @@ def token(number):
             "image_sha256": meta["image_details"]["sha256"], "width": meta["image_details"]["width"]}
 
 
+def register():
+    """Rows of the web register (postscript.md): name, Instagram link or "", date, token ID."""
+    page = (ROOT / "postscript.md").read_text(encoding="utf-8")
+    return re.findall(r'<a href="[^"]+/\d+"[^>]*>([^<]+)</a></td><td align="center">(?:<a href="([^"]+)">)?([\d-]+)(?:</a>)?</td>'
+                      r'<td align="center">(\d+)</td>', page)
+
+
 def rebuild():
     rows, start = [], 1
     with ThreadPoolExecutor(4) as pool:
@@ -66,10 +73,12 @@ def rebuild():
             if not batch:
                 break
             start += 50
+    posts = {number: post for _, post, _, number in register()}      # the only field that is not on the blockchain
+    rows.sort(key=lambda r: (r["date"][:4], float(r["name"].split()[1].rsplit("-", 1)[0]), r["token_id"]))
     with OUT.open("w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, FIELDS, lineterminator="\n")
         writer.writeheader()
-        writer.writerows(rows)
+        writer.writerows({**r, "instagram": posts.get(str(r["token_id"]), "")} for r in rows)
 
 
 def posted(url):
@@ -82,20 +91,21 @@ def posted(url):
 
 def check():
     tokens = {r["token_id"]: r for r in csv.DictReader(OUT.open(encoding="utf-8"))}
-    page = (ROOT / "_chapters" / "postscript.md").read_text(encoding="utf-8")
-    register = re.findall(r'<a href="[^"]+/\d+"[^>]*>([^<]+)</a></td><td align="center"><a href="([^"]+)">([\d-]+)</a></td>'
-                          r'<td align="center">(\d+)</td>', page)
-    print(f"{len(tokens)} tokens, {len({t['image_sha256'] for t in tokens.values()})} different pictures, {len(register)} register rows")
+    rows = register()
+    print(f"{len(tokens)} tokens, {len({t['image_sha256'] for t in tokens.values()})} different pictures, {len(rows)} register rows")
     names, posts, problems = defaultdict(list), defaultdict(list), []
     for number, t in tokens.items():
         names[t["name"]].append(number)
-    for name, post, date, number in register:
+    for name, post, date, number in rows:
         t = tokens.get(number)
         if not t:
             problems.append(f"register row {number} has no token"); continue
         if name != t["name"] or date != t["date"]:
             problems.append(f"token {number}: register says {name}, {date}; token says {t['name']}, {t['date']}")
-        posts[post].append((number, name, date))
+        if post:
+            posts[post].append((number, name, date))
+        if post != t["instagram"]:
+            problems.append(f"token {number}: Instagram link differs from the saved file; rebuild it")
     for post, users in posts.items():
         if len({u[2] for u in users}) > 1:
             problems.append(f"one post for photographs of different days: {post} (posted {posted(post)}) <- "

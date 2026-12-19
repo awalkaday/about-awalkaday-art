@@ -10,7 +10,8 @@ Keep the three copies of the text honest:  GitBook (branch `book`)  ->  web page
     python3 scripts/content-sync.py drift [--diff CHAPTER]
         Wording differences between each print chapter (_chapters/*.md) and its web page.
         Only the words a reader sees are compared: markup, links, photos, page labels
-        (FRONT-1, 12 ...) and where the title is stored do not count.  --diff shows the words.
+        (FRONT-1, 12 ...), photo names and where the title is stored do not count. The Postscript
+        is skipped: in print it is the visual index, made from _data/tokens.csv.  --diff shows the words.
 
     python3 scripts/content-sync.py toc
         Cross-checks SUMMARY.md (GitBook's table of contents), _data/toc.yml (the web menu),
@@ -45,6 +46,7 @@ def words(text):
         found = {k: v.strip().strip('"') for k, v in re.findall(r"(?m)^(title|description):\s*(.*)$", m[1])}
         head = f"{found.get('title', '')} {found.get('description', '')} "
     text = re.sub(r"\{%.*?%\}", "", text)
+    text = re.sub(r"<figcaption>\s*awalkaday [\d.]+-\d+\s*</figcaption>", "", text)      # print places photographs differently
     text = re.sub(r"(?m)^\[[\w-]+\.md\]\([^)]*\)$", "", text)                       # web navigation stubs
     text = re.sub(r"(?m)^(<p[^>]*>)?(<strong>)?<code>[\w-]+</code>(</strong>)?(</p>)?$",
                   lambda m: "" if LABEL.search(re.sub("<[^>]+>", "", m[0])) else m[0], text)   # page label at the foot
@@ -83,6 +85,8 @@ def cmd_drift(a):
     differ = 0
     for c, w in chapter_map():
         cp, wp = ROOT / "_chapters" / f"{c}.md", ROOT / w
+        if c == "postscript":
+            continue
         if a.diff and a.diff != c:
             continue
         if not cp.exists() or not wp.exists():

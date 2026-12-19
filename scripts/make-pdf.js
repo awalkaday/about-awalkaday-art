@@ -107,7 +107,8 @@ const out = args[1] || 'walking-memories.pdf';
       const area = pg.querySelector('.pagedjs_page_content');
       if (sec.getBoundingClientRect().top - area.getBoundingClientRect().top >= 6) notAtTop.push(id + ' (p' + (i + 1) + ')');
     }));
-    return { bodyClass: document.body.className, starts, notAtTop };
+    const blank = pages.map((pg, i) => pg.classList.contains('pagedjs_blank_page') ? i + 1 : 0).filter(Boolean);
+    return { bodyClass: document.body.className, starts, notAtTop, blank };
   });
 
   // tagged = accessible structure for screen readers; outline = bookmarks built from the headings
@@ -120,10 +121,12 @@ const out = args[1] || 'walking-memories.pdf';
   const remote = [...new Set(replaced)];
   console.log(`size: ${mb.toFixed(1)} MB | chapters not at top of a page: ${info.notAtTop.length}` + (remote.length ? ` | remote images replaced: ${remote.length}` : ''));
   if (info.notAtTop.length) console.log('  ' + info.notAtTop.join('\n  '));
+  console.log('blank pages: ' + (info.blank.length ? info.blank.join(', ') : 'none') + (last % 2 ? ' | odd page count: the back cover falls on a right-hand page' : ''));
   if (summaryPath) {
     const lines = [`### PDF render`, `- **${last} pages**, ${mb.toFixed(1)} MB${mb > 100 ? ' ⚠️ over 100 MB: are the photos still full size?' : ''}`,
       `- body classes: \`${info.bodyClass}\``,
       `- chapters not starting a page: ${info.notAtTop.length ? info.notAtTop.map(x => '`' + x + '`').join(', ') : 'none'}`,
+      `- blank pages: ${info.blank.length ? info.blank.join(', ') + ' (put a plate there, see _includes/plate.html)' : 'none'}`,
       `- remote images still referenced: ${remote.length ? '\n' + remote.map(u => '  - ' + u).join('\n') : 'none'}`,
       '', '<details><summary>Chapter start pages</summary>', '', ...info.starts.map(x => '- ' + x), '', '</details>'];
     require('fs').writeFileSync(summaryPath, lines.join('\n') + '\n');
