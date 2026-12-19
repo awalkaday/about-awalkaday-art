@@ -15,7 +15,7 @@ rewrite the chapters to embed the local copies.
 Keys and names
   * The token ID is the key. Photo names are NOT unique (5 repeat, 30 are ".5"
     variants), so a name is only used to look a token up in the register
-    (_chapters/postscript.md), and only when it matches exactly one row.
+    (postscript.md), and only when it matches exactly one row.
   * Anything ambiguous goes to data/photos-needs-review.csv. Settle it once in
     data/photo-overrides.csv  (columns: arweave_txid,token_id).
 
@@ -54,7 +54,7 @@ def read_register(path=None):
     The link behind the title may be Foundation, Manifold or anything else; the token ID is read from the
     last cell, the contract from a Foundation-style link when there is one (else the default contract).
     """
-    text = (Path(path) if path else ROOT / "_chapters" / "postscript.md").read_text(encoding="utf-8")
+    text = (Path(path) if path else ROOT / "postscript.md").read_text(encoding="utf-8")
     out = {}
     for row in re.findall(r"<tr>(.*?)</tr>", text, flags=re.S)[1:]:
         cells = re.findall(r"<td[^>]*>(.*?)</td>", row, flags=re.S)
@@ -66,9 +66,9 @@ def read_register(path=None):
             continue
         link, title = m.group(1), m.group(2).strip()
         c = re.search(r"/(0x[0-9a-fA-F]{40})/", link)
-        d = re.search(r'href="([^"]*instagram[^"]*)">(\d{4}-\d\d-\d\d)<', cells[1])
+        d = re.search(r'(?:href="([^"]*instagram[^"]*)">)?(\d{4}-\d\d-\d\d)', cells[1])
         out[tid] = dict(contract=c.group(1) if c else CONTRACT_DEFAULT, title=title, foundation_url=link,
-                        instagram_url=d.group(1) if d else "", date=d.group(2) if d else "")
+                        instagram_url=(d.group(1) or "") if d else "", date=d.group(2) if d else "")
     return out
 
 

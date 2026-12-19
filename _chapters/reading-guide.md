@@ -47,8 +47,3 @@
   * The Cover Photo's Secret
   * Four Ethereal Domains
 * POSTSCRIPT                                         → <a class="toc-page" href="#postscript"><code>BACK-2</code> · </a>&#x20;
-
-<figure class="embed-media">
-  <img data-token="226" data-arweave="https://7n5x6ki3xr2zlkzlhcpukbprymt3dhxl2kju2haif2y3xqajshpa.arweave.net/-3t_KRu8dZWrKzifRQXxwyexnuvSk00cCC6xu8AJkd4" src="/assets/photos/t0226-awalkaday-129-2022.jpg" alt="awalkaday 129-2022" loading="lazy">
-  <figcaption>awalkaday 129-2022</figcaption>
-</figure>

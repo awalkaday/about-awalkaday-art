@@ -1,16 +1,5 @@
 # Parallel Pathways
 
-<figure class="embed-media">
-  <img data-token="195" data-arweave="https://arweave.net/g_a3kCxXvhagS4B62-glUh3IsomrXyXujClsWZKP1rI" src="/assets/photos/t0195-awalkaday-71-2022.jpg" alt="awalkaday 71-2022" loading="lazy">
-  <figcaption>awalkaday 71-2022</figcaption>
-</figure>
-
-<div class="hint hint-info">
-
-<p align="center"><em><code>awalkaday 71-2022</code></em> → <em>Two paved roads diverge from a single point somewhere in Belgium. The photograph did not intend an allegory. It became one.</em></p>
-
-</div>
-
 The `awalkaday` photo collection evolved since its launch along two pathways that the photographer rarely named as such, because naming them would have required seeing them both at once — and survival, as a daily practice, does not permit that kind of distance.
 
 The first pathway was artistic: walks taken, photographs made, code committed, tokens minted, galleries built. The second pathway was legal: forms filed, interviews endured, appeals submitted, decisions absorbed, silences waited through. Both pathways demanded proofs of documentation — pieces of evidence about a life genuinely immersed in Belgian landscapes. The art practice produced that evidence without knowing it was needed. The asylum procedure consumed it without knowing it existed.

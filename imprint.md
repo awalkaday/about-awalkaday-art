@@ -18,7 +18,7 @@ _Until the activation of its author's human ID._
 
 <p align="right">Author, <br>Photographer, <br> Designer, Producer, <br> Writer, Editor &#x26; Publisher: <br><strong>©</strong> <a href="https://daqhris.com/"><strong>Chris-Armel Iradukunda</strong></a> ↔ <a href="https://github.com/daqhris"><strong>daqhris</strong></a></p>
 
-<p align="right">Online publication of the first draft: <a href="https://github.com/awalkaday/about-awalkaday-art/compare/about...book">July <strong>2024</strong></a><br>Last modification of book content: <a href="https://github.com/awalkaday/about-awalkaday-art/commits/printlab/">December <strong>2026</strong></a><br>Open-sourced by <code>gitbook-bot</code> on behalf of <code>daqhris</code> </p>
+<p align="right">Online publication of the first draft: <a href="https://github.com/awalkaday/about-awalkaday-art/compare/about...book">July <strong>2024</strong></a><br>Last modification of book content: <a href="https://github.com/awalkaday/about-awalkaday-art/commits/printlab/">December <strong>2026</strong></a><br>Open-sourced by <code>gitbook-bot</code> on behalf of <code>daqhris</code><br>Typeset and coded with <code>claude</code>, directed by <code>daqhris</code></p>
 
 <div class="hint hint-info">
 
@@ -93,11 +93,15 @@ _A token of gratitude goes to:_&#x20;
 
 <div align="left"><figure><img data-src-original="https://soundimageculture.org/wp-content/uploads/2023/05/sic_logo_white_circle_text_vec.svg" decoding="async" loading="lazy" src="/assets/external/sic-logo-white-circle-text-vec-8f1544a8.svg" alt="Sound Image Culture Laboratory logo" width="188"><figcaption>Observer: <a href="https://soundimageculture.org/laboratory/#sic-regular-text-block_cd5d0fa1e38b295170f402ac3a73b7d6">SIC Collective Sessions</a> <em>('23-'24)</em></figcaption></figure></div>
 
-<h4 align="right">Political Asylum Overseers</h4>
+<h4 align="right">Artist Residency</h4>
 
-<div align="right"><figure><img data-src-original="https://www.cgra.be/sites/default/files/logo_cgvs-cgra.png" decoding="async" loading="lazy" src="/assets/external/logo-cgvs-cgra-f2c3827d.png" alt="Logo of the CGRS, Belgian Commissioner General for Refugees and Stateless Persons (CGVS/CGRA)" width="188"><figcaption>Queries by <a href="https://www.cgrs.be/en">Belgian Federal Agents</a> <em>('17/'18/'19)</em></figcaption></figure></div>
+<div align="right"><figure><img src="/assets/external/hectolitre-logo-black.png" alt="Hectolitre logo" width="120"><figcaption>Artist-in-residence at <a href="https://hectolitre.space/">Hectolitre</a> while editing this book <em>('25-'26)</em></figcaption></figure></div>
 
-<div align="right"><figure><img data-src-original="https://www.rvv-cce.be/sites/default/files/wlogo-fr.png" decoding="async" loading="lazy" src="/assets/external/wlogo-fr-3c1607fa.png" alt="Logo of the Conseil du Contentieux des Étrangers, Belgian Council for Alien Law Litigation" width="188"><figcaption>Appeals to the court of <a href="https://www.rvv-cce.be/fr">Judge R.V.</a> <em>('18/'19)</em></figcaption></figure></div>
+#### Political Asylum Overseers
+
+<div align="left"><figure><img data-src-original="https://www.cgra.be/sites/default/files/logo_cgvs-cgra.png" decoding="async" loading="lazy" src="/assets/external/logo-cgvs-cgra-f2c3827d.png" alt="Logo of the CGRS, Belgian Commissioner General for Refugees and Stateless Persons (CGVS/CGRA)" width="188"><figcaption>Queries by <a href="https://www.cgrs.be/en">Belgian Federal Agents</a> <em>('17/'18/'19)</em></figcaption></figure></div>
+
+<div align="left"><figure><img data-src-original="https://www.rvv-cce.be/sites/default/files/wlogo-fr.png" decoding="async" loading="lazy" src="/assets/external/wlogo-fr-3c1607fa.png" alt="Logo of the Conseil du Contentieux des Étrangers, Belgian Council for Alien Law Litigation" width="188"><figcaption>Appeals to the court of <a href="https://www.rvv-cce.be/fr">Judge R.V.</a> <em>('18/'19)</em></figcaption></figure></div>
 
 <h4 align="center">Terrestrial Land Ruler</h4>
 

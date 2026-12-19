@@ -56,7 +56,7 @@ jobs:
           npm i --no-save playwright
           npx playwright install --with-deps chromium
           sudo apt-get install -y poppler-utils
-          pip install pillow pypdf
+          pip install pillow pypdf pikepdf
 
       - name: Serve the built site
         run: |
@@ -79,6 +79,14 @@ jobs:
       - name: Check links in the PDF
         if: always() && hashFiles('out/walking-memories.pdf') != ''
         run: python3 scripts/check-pdf-links.py out/walking-memories.pdf --summary out/summary.md
+
+      # Advisory: how close the PDF is to PDF/UA-1, the accessibility standard (ISO 14289-1). Never fails the build.
+      - name: Accessibility report (veraPDF)
+        if: always() && hashFiles('out/walking-memories.pdf') != ''
+        continue-on-error: true
+        run: |
+          docker run --rm -v "$PWD/out:/data" verapdf/cli --flavour ua1 --format json /data/walking-memories.pdf > out/pdf-ua-report.json || true
+          python3 scripts/pdf-ua-summary.py out/pdf-ua-report.json --summary out/summary.md
 
       - name: Contact sheets
         if: always() && hashFiles('out/walking-memories.pdf') != ''

@@ -63,8 +63,34 @@ Re-render: `mmdc -i docs/flow.mmd -o docs/flow.svg`.</sub>
 * Result: the print book and the web book load only local files. 55 images are mirrored.
 
 * **How many?** 263, checked on 2026-12-19 against Ethereum and Arweave: 263 tokens, 263 different pictures, no clones.
-  Five names are used by two *different* photographs each, so write the token ID when it matters. `data/tokens.csv` holds
+  Five names are used by two *different* photographs each, so write the token ID when it matters. `_data/tokens.csv` holds
   every token's name, date, place, season, gallery file and SHA-256; rebuild it with `scripts/token-ledger.py`.
+
+### Photobook pages (print)
+
+The photographs are square prints with their own white mat, and the page is square: a full page simply *is* the print.
+Place them in `impression.md`; names, places and dates come from `_data/tokens.csv`.
+
+| Page | Markup |
+|---|---|
+| Chapter opening: plate on the left, chapter on the right | `{% include plate.html token="195" side="left" %}` before the `<section>` |
+| Facing pair | two `plate.html`, the first with `side="left"` |
+| One plate opposite a quiet page | `{% include quiet.html token="133" %}` then `plate.html` with `quiet="yes"` |
+| A walk, eight photographs over a spread | `{% include walk.html title="…" dates="…" tokens="8 IDs" %}` |
+| Visual index of all 263 | `{% include visual-index.html %}` (in `_chapters/postscript.md`) |
+
+In the text: `<figure class="embed-media sized" style="--w: 78mm">` centres one photograph at that width (the text area is
+170 × 168 mm), `<div class="photo-row">` puts pictures side by side (`small` for badges, `three` for three). A note under a
+full-page photograph comes from `_data/photo_notes.yml`.
+
+**Three tones.** White is what was seen (photographs, story). Grey, the cover's, is the structure: covers, inner covers
+(`inner-cover.html`, the figure from the contract's source code) and part pages (`class="chapter part"`). Black is one
+silence, the two `black-page` before Project Inception; keep it the only one. `still-page` is an empty page. The book has 128 pages, eight
+sections of 16; keep it a multiple of 4 when pages change.
+
+After adding a token: `python3 scripts/plates.py` makes its picture file and warns when a photograph is shown twice.
+`make-pdf.js` lists blank pages: fill one with a `plate.html` without `side`. Keep the page count even, so that the back
+cover is a left-hand page. Two layout aids: `photo-row` (pictures side by side) and the figure class `plate` (large, in the text).
 
 ## 4. How text moves
 
@@ -126,6 +152,7 @@ sentence over. A chapter can be added to the map but must not be regenerated who
 | Check links in a PDF | `python3 scripts/check-pdf-links.py out.pdf` | Python 3, pypdf |
 | Contact sheets | `python3 scripts/contact-sheets.py out.pdf sheets/` | Python 3, Pillow, poppler (`pdftoppm`) |
 | Mirror / refresh photos | `python3 scripts/fetch-photos.py --max-px 1600 --external --rewrite` | Python 3, Pillow, internet (Arweave, an Ethereum RPC) |
+| Make the pictures for plates, walks and the index | `python3 scripts/plates.py` (`--check` only reports) | Python 3, Pillow, internet for originals not yet cached |
 | Count the tokens, check the register | `python3 scripts/token-ledger.py` (`--check` works offline) | Python 3, internet (Arweave, an Ethereum RPC) |
 | Shrink `.gitbook` images | `python3 scripts/shrink-assets.py --apply` | Python 3, Pillow |
 | Compare GitBook, web, print | `python3 scripts/content-sync.py {incoming,drift,toc}` | Python 3, git |
@@ -169,7 +196,7 @@ Biennale (`daqhris.com/venice-biennale`).
 * **Sitemap and robots.** `jekyll-sitemap` writes `/sitemap.xml`; `robots.txt` is a template: it disallows `/impression/` (the print page is not a reading page) and names the sitemap only when `indexable` is true. `llms.txt` is a plain summary for language-model crawlers.
 * **Register as data.** `photographs.json` (all 263 photographs) is built from the register by `python3 scripts/build-jsonld.py`; re-run after the Postscript table changes.
 * **Icons and share image.** `python3 scripts/make-icons.py` and `python3 scripts/make-share-image.py` regenerate `assets/icons/*` and `assets/social/share-1200x630.png` (needs Pillow).
-* **PDF.** `make-pdf.js` writes a tagged PDF with bookmarks; `scripts/pdf-metadata.py` (run in `pdf.yml`) sets title, author, subject, keywords and licence.
+* **PDF.** `make-pdf.js` writes a tagged PDF. `scripts/pdf-metadata.py` then gives it chapter bookmarks, facing pages with the cover alone, Info and XMP metadata (Dublin Core, rights, licence), page labels, the register as an attached CSV, and fast web view. `pdf.yml` adds a PDF/UA-1 report by veraPDF to the summary; it informs and never fails the build.
 * **Not built locally.** Jekyll could not be installed where this was written, so the rendered `<head>` has not been seen. Open the live page's source after the first deploy.
 
 ## Releases

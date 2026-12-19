@@ -8,7 +8,7 @@ title: "Walking Memories — Print / PDF"
 <div class="book-cover" id="cover">
   <h1 class="book-title">Walking<br>Memories</h1>
   <p class="book-subtitle">An open-source artist's book tracing the digital footprints of an exiled wanderer and his Belgian pixels during an eight-year odyssey</p>
-  <p class="book-tagline">
+  <p class="book-tagline" lang="fr">
     <span>Ceci <del>n’</del></span>
     <span>est <del>pas</del></span>
     <span>un Livre</span>
@@ -25,6 +25,9 @@ title: "Walking Memories — Print / PDF"
 </div>
 
 
+{% include inner-cover.html %}
+<div class="still-page"><p class="half-title">Walking Memories</p></div>
+
 <section class="chapter" id="one-step-forward">
 {% capture chapter %}{% include_relative _chapters/one-step-forward.md %}{% endcapture %}
 {{ chapter | markdownify }}
@@ -40,25 +43,45 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
+{% include quiet.html token="133" %}
+{% include plate.html token="133" quiet="yes" %}
+
+{% include plate.html token="36" side="left" %}
+
 <section class="chapter" id="introduction-to-the-photo-series">
 {% capture chapter %}{% include_relative _chapters/introduction-to-the-photo-series.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
+
+{% include walk.html title="Six days in Namur" dates="15–20 June 2021" tokens="29,28,26,27,25,24,23,22" %}
+
+{% include plate.html token="54" side="left" %}
 
 <section class="chapter" id="beyond-pixels">
 {% capture chapter %}{% include_relative _chapters/beyond-pixels.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
-<section class="chapter" id="mobile-studio">
+{% include plate.html token="238" side="left" %}
+{% include plate.html token="259" %}
+
+{% include plate.html token="61" side="left" %}
+{% include plate.html token="58" %}
+
+{% include plate.html token="167" side="left" %}
+
+<section class="chapter part" id="mobile-studio">
 {% capture chapter %}{% include_relative _chapters/mobile-studio.md %}{% endcapture %}
 {{ chapter | markdownify }}
+<ul class="part-contents"><li><a href="#mobile-studio-on-the-go">On-the-go Photography</a> <a class="toc-page" href="#mobile-studio-on-the-go"></a></li><li><a href="#mobile-studio-cameras">Cameras and Photo Editing</a> <a class="toc-page" href="#mobile-studio-cameras"></a></li><li><a href="#mobile-studio-gaming">Gaming Laptop</a> <a class="toc-page" href="#mobile-studio-gaming"></a></li></ul>
 </section>
 
 <section class="chapter" id="mobile-studio-on-the-go">
 {% capture chapter %}{% include_relative _chapters/mobile-studio-on-the-go.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
+
+{% include plate.html token="196" %}
 
 <section class="chapter" id="mobile-studio-cameras">
 {% capture chapter %}{% include_relative _chapters/mobile-studio-cameras.md %}{% endcapture %}
@@ -70,10 +93,17 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
-<section class="chapter" id="chronicle">
+{% include walk.html title="Bastogne" dates="1–10 July 2021" tokens="53,52,50,49,47,46,45,44" %}
+
+{% include plate.html token="67" side="left" %}
+
+<section class="chapter part" id="chronicle">
 {% capture chapter %}{% include_relative _chapters/chronicle.md %}{% endcapture %}
 {{ chapter | markdownify }}
+<ul class="part-contents"><li><a href="#chronicle-parallel">Parallel Pathways</a> <a class="toc-page" href="#chronicle-parallel"></a></li><li><a href="#chronicle-internet">Internet Footprints</a> <a class="toc-page" href="#chronicle-internet"></a></li><li><a href="#chronicle-blockchain">Blockchain Records</a> <a class="toc-page" href="#chronicle-blockchain"></a></li></ul>
 </section>
+
+{% include plate.html token="195" side="left" %}
 
 <section class="chapter" id="chronicle-parallel">
 {% capture chapter %}{% include_relative _chapters/chronicle-parallel.md %}{% endcapture %}
@@ -85,14 +115,22 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
+{% include plate.html token="18" %}
+
 <section class="chapter" id="chronicle-blockchain">
 {% capture chapter %}{% include_relative _chapters/chronicle-blockchain.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
-<section class="chapter" id="evolution">
+{% include plate.html token="55" side="left" %}
+{% include plate.html token="173" %}
+
+{% include plate.html token="165" side="left" %}
+
+<section class="chapter part" id="evolution">
 {% capture chapter %}{% include_relative _chapters/evolution.md %}{% endcapture %}
 {{ chapter | markdownify }}
+<ul class="part-contents"><li><a href="#evolution-instagram">Instagram</a> <a class="toc-page" href="#evolution-instagram"></a></li><li><a href="#evolution-github">GitHub</a> <a class="toc-page" href="#evolution-github"></a></li><li><a href="#evolution-web">Web Gallery</a> <a class="toc-page" href="#evolution-web"></a></li><li><a href="#evolution-twitter">X (Twitter)</a> <a class="toc-page" href="#evolution-twitter"></a></li><li><a href="#evolution-ethereum">Ethereum</a> <a class="toc-page" href="#evolution-ethereum"></a></li></ul>
 </section>
 
 <section class="chapter" id="evolution-instagram">
@@ -105,10 +143,16 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
+{% include plate.html token="95" %}
+
 <section class="chapter" id="evolution-web">
 {% capture chapter %}{% include_relative _chapters/evolution-web.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
+
+{% include plate.html token="105" %}
+
+{% include plate.html token="253" side="left" %}
 
 <section class="chapter" id="evolution-twitter">
 {% capture chapter %}{% include_relative _chapters/evolution-twitter.md %}{% endcapture %}
@@ -120,15 +164,25 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
-<section class="chapter" id="artists-proofs">
+{% include plate.html token="156" side="left" %}
+{% include plate.html token="255" %}
+
+{% include walk.html title="Nights in Namur" dates="4–10 January 2018" tokens="88,87,86,85,84,83,80,79" %}
+
+{% include plate.html token="32" side="left" %}
+
+<section class="chapter part" id="artists-proofs">
 {% capture chapter %}{% include_relative _chapters/artists-proofs.md %}{% endcapture %}
 {{ chapter | markdownify }}
+<ul class="part-contents"><li><a href="#artists-proofs-commits">Public GIT Commits</a> <a class="toc-page" href="#artists-proofs-commits"></a></li><li><a href="#artists-proofs-oss">Open Source Software</a> <a class="toc-page" href="#artists-proofs-oss"></a></li><li><a href="#artists-proofs-git">GIT Usage History</a> <a class="toc-page" href="#artists-proofs-git"></a></li></ul>
 </section>
 
 <section class="chapter" id="artists-proofs-commits">
 {% capture chapter %}{% include_relative _chapters/artists-proofs-commits.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
+
+{% include plate.html token="246" %}
 
 <section class="chapter" id="artists-proofs-oss">
 {% capture chapter %}{% include_relative _chapters/artists-proofs-oss.md %}{% endcapture %}
@@ -140,10 +194,20 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
-<section class="chapter" id="artist-profiling">
+{% include plate.html token="144" %}
+
+{% include plate.html token="193" side="left" %}
+{% include plate.html token="225" %}
+
+{% include plate.html token="81" side="left" %}
+
+<section class="chapter part" id="artist-profiling">
 {% capture chapter %}{% include_relative _chapters/artist-profiling.md %}{% endcapture %}
 {{ chapter | markdownify }}
+<ul class="part-contents"><li><a href="#artist-profiling-human">Human Identity</a> <a class="toc-page" href="#artist-profiling-human"></a></li><li><a href="#artist-profiling-training">Training Ground</a> <a class="toc-page" href="#artist-profiling-training"></a></li><li><a href="#artist-profiling-inception">Project Inception</a> <a class="toc-page" href="#artist-profiling-inception"></a></li></ul>
 </section>
+
+{% include plate.html token="63" side="left" %}
 
 <section class="chapter" id="artist-profiling-human">
 {% capture chapter %}{% include_relative _chapters/artist-profiling-human.md %}{% endcapture %}
@@ -155,10 +219,19 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
+<div class="black-page"></div>
+<div class="black-page"></div>
+
 <section class="chapter" id="artist-profiling-inception">
 {% capture chapter %}{% include_relative _chapters/artist-profiling-inception.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
+
+{% include plate.html token="251" %}
+
+{% include walk.html title="Antwerp" dates="16–30 June 2022" tokens="235,237,240,244,242,241,245,263" %}
+
+{% include plate.html token="223" side="left" %}
 
 <section class="chapter" id="contact">
 {% capture chapter %}{% include_relative _chapters/contact.md %}{% endcapture %}
@@ -180,10 +253,20 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
+{% include plate.html token="226" %}
+
+{% include plate.html token="117" side="left" %}
+{% include plate.html token="247" %}
+
 <section class="chapter" id="postscript">
 {% capture chapter %}{% include_relative _chapters/postscript.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
+
+{% include plate.html token="252" %}
+
+<div class="still-page"></div>
+{% include inner-cover.html %}
 
 <div class="book-back">
   <p class="back-synopsis">Open-source artbook retracing the digital footprints of an exiled wanderer’s eight-year odyssey—263 photographs, a blockchain archive, and an asylum file—told in parallel across his Belgian pixels.</p>
@@ -191,6 +274,7 @@ title: "Walking Memories — Print / PDF"
     <p><strong>Made in the Kingdom of Belgium</strong></p>
     <p><span>An Undocumented Artistic Product Of Afro-Surrealism, By An Undocumented Artist On The Land of Surrealism.</span></p>
   </div>
+  <p class="back-years-label">Photographs by year</p>
   <div class="back-years">
     <div><b>2017</b><span>30</span></div>
     <div><b>2018</b><span>13</span></div>

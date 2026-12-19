@@ -8,11 +8,6 @@
 
 News and viewpoints related to the photo collection have been broadcast on X, where the artist posting via [@awalkadayart](https://twitter.com/awalkadayart), connects with a diverse audience, announces key milestones, and builds relationships with artists, researchers, supporters, and collectors.
 
-<figure class="embed-media">
-  <img data-token="253" data-arweave="https://arweave.net/Xe2BxPvNy1dKj92ZOtfLH1NWynZ1w8uudpZJbxvnNdk" src="/assets/photos/t0253-awalkaday-220-2022.jpg" alt="awalkaday 220-2022" loading="lazy">
-  <figcaption>awalkaday 220-2022</figcaption>
-</figure>
-
 When his body no longer laid down on a soft bed in the snowy year-end of 2022, his Twitter account became a speakerphone broadcasting a near-bankruptcy effort to sell valuable assets amassed in the ethereal world of a blockchain. Back then, the [live-tweeted](https://x.com/awalkadayart/status/1621189034201567233) photo of a popular newspaper played the role of a spokesperson relaying his inhumane misfortune on February 2, 2023.&#x20;
 
 Going forward, in synchronized motion with his teary eyes, his smartphone camera turned a blind eye to interior tearings and exterior walkways in favor of preserving only a digital façade connected to peers through networking.  &#x20;
@@ -29,4 +24,4 @@ Since December 2022, I'm stuck trying to be productive and creative while living
 (https://www.bruzz.be/tag/palais-des-droits)
 ```
 
-<div data-with-frame="true"><figure class="embed-media"><img data-src-original="https://pbs.twimg.com/media/Fn-e1ZGWAAQHvnA?format=jpg&#x26;name=4096x4096" src="/assets/external/fn-e1zgwaaqhvna-b340bb54.jpg" alt="BRUZZ Newspaper, Jan. 2023, P. 10-11" width="563"><figcaption>Photo of the BRUZZ weekly newspaper, Edition of 18 January 2023, Pages 10-11</figcaption></figure></div>
+<div data-with-frame="true"><figure class="embed-media plate"><img data-src-original="https://pbs.twimg.com/media/Fn-e1ZGWAAQHvnA?format=jpg&#x26;name=4096x4096" src="/assets/external/fn-e1zgwaaqhvna-b340bb54.jpg" alt="BRUZZ Newspaper, Jan. 2023, P. 10-11" width="563"><figcaption>Photo of the BRUZZ weekly newspaper, Edition of 18 January 2023, Pages 10-11</figcaption></figure></div>

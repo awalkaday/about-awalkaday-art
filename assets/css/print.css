@@ -303,7 +303,7 @@ html, body {
 }
 
 /* "Ceci n'est pas un Livre d'Artiste Sans Papier." — one line per row,
-   with n' and pas struck through in the accent colour */
+   with n' and pas erased by the paper colour */
 .book-tagline {
   position: absolute;
   left: 16mm;
@@ -320,9 +320,17 @@ html, body {
 .book-tagline span { display: block; }
 .book-tagline del {
   text-decoration: none;
-  background: linear-gradient(transparent 46%, var(--accent) 46%, var(--accent) 66%, transparent 66%);
-  padding: 0 1mm;
-  margin: 0 -1mm;
+  position: relative;
+}
+/* the words are erased, not covered: a band of the cover's own colour runs through them */
+.book-tagline del::after {
+  content: "";
+  position: absolute;
+  left: -0.5mm;
+  right: -0.5mm;
+  top: calc(50% - 0.75mm);
+  height: 1.3mm;
+  background: var(--color-board);
 }
 
 /* Framed print: shown whole, 1:1 */
@@ -436,6 +444,14 @@ html, body {
   font-family: var(--font-mono);
   font-size: 8pt;
   line-height: 1.3;
+}
+.book-back .back-years-label {
+  position: absolute;
+  left: 16mm;
+  top: 98.5mm;
+  font-family: var(--font-mono);
+  font-size: 8pt;
+  color: var(--color-muted);
 }
 .book-back .back-years div { flex: 1; border-top: 1pt solid var(--color-text); padding-top: 2mm; }
 .book-back .back-years b { display: block; font-weight: 500; }
@@ -1133,4 +1149,243 @@ pre {
 }
 .fx-inset .chapter .photo-row.small figure.embed-media:not(.plate) {
   flex: 0 0 56mm;
+}
+
+/* ================================================================
+   PHOTOBOOK PAGES (2026-12)
+   The photographs are square prints with their own white mat, and the
+   page is square: a full page simply is the print, whole, never cropped.
+   Markup: _includes/plate.html, quiet.html, walk.html, visual-index.html
+   ================================================================ */
+@page plate {
+  margin: 0;
+  background: #fff;
+  @top-left      { content: none; }
+  @top-right     { content: none; }
+  @bottom-left   { content: none; }
+  @bottom-right  { content: none; }
+  @bottom-center { content: none; }
+}
+.plate-page,
+.walk-page,
+.quiet-page {
+  page: plate;
+  position: relative;
+  width: 210mm;
+  height: 209.5mm;              /* a hair under the page, like the cover */
+  margin: 0;
+  overflow: hidden;
+  background: #fff;
+  break-before: page;
+  break-after: page;
+  break-inside: avoid;
+}
+.plate-page.on-left,
+.walk-page.on-left,
+.quiet-page { break-before: left; }
+.plate-page.on-right { break-before: right; }
+
+.plate-page img {
+  width: 210mm;
+  height: 210mm;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+}
+.plate-page figcaption,
+.quiet-page p,
+.walk-page figcaption,
+.walk-page .walk-title {
+  font-family: var(--font-mono);
+  color: var(--color-muted);
+  text-align: left;
+  text-indent: 0;
+  margin: 0;
+}
+.plate-page b, .quiet-page b, .walk-page b { font-weight: 500; color: var(--color-text); }
+.plate-page figcaption {
+  position: absolute;
+  left: 21mm;                   /* the edge of the print */
+  bottom: 9mm;
+  font-size: 7.5pt;
+}
+.plate-page figcaption b { margin-right: 3mm; }
+.quiet-page p {
+  position: absolute;
+  left: 16mm;
+  bottom: 42mm;
+  font-size: 8pt;
+  line-height: 1.6;
+}
+.walk-page figure {
+  position: absolute;
+  width: 105mm;
+  height: 105mm;
+  margin: 0;
+}
+.walk-page .q2, .walk-page .q4 { left: 105mm; }
+.walk-page .q1, .walk-page .q3 { left: 0; }
+.walk-page .q1, .walk-page .q2 { top: 0; }
+.walk-page .q3, .walk-page .q4 { top: 104.7mm; }
+.walk-page img { width: 105mm; height: 105mm; max-width: none; margin: 0; }
+.walk-page figcaption {
+  position: absolute;
+  left: 10.5mm;
+  bottom: 2.6mm;
+  font-size: 6.5pt;
+}
+.walk-page .walk-title {
+  position: absolute;
+  left: 10.5mm;
+  top: 3mm;
+  font-size: 6.5pt;
+  z-index: 1;
+}
+.walk-page .walk-title b { margin-right: 2mm; }
+
+/* Visual index: 6 across, 24 on the title page and 30 on the others */
+.index-page { break-after: page; break-inside: avoid; height: 167mm; overflow: hidden; }
+.index-page.first { height: 134.5mm; }
+.index-page figure {
+  float: left;
+  width: 28.3mm;
+  height: 33.4mm;
+  margin: 0;
+}
+.index-page img { width: 28.3mm; height: 28.3mm; max-width: none; margin: 0; }
+.index-page figcaption {
+  position: relative;
+  margin: -2mm 0 0 2.8mm;
+  width: 23.4mm;
+  font-size: 5.6pt;
+  line-height: 1.22;
+  letter-spacing: 0;
+  color: var(--color-muted);
+  white-space: nowrap;
+}
+.index-page figcaption span { display: flex; justify-content: space-between; }
+.index-page figcaption b { font-weight: 500; color: var(--color-text); }
+.index-page figcaption i { font-style: normal; }
+.index-page figcaption a { color: inherit; }
+.index-page figcaption a::after { content: none !important; }
+#postscript h1 { margin-bottom: 3mm; }
+#postscript > p { margin-bottom: 2mm; }
+
+/* Part-title pages: the subchapters and their page numbers */
+.part-contents {
+  list-style: none;
+  margin: 10mm 0 0 0;
+  border-top: 0.5pt solid var(--color-rule);
+}
+.part-contents li {
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  padding: 2.2mm 0;
+  border-bottom: 0.5pt solid var(--color-rule);
+  font-size: 11.5pt;
+}
+/* Reading Guide on two pages */
+#reading-guide ul { margin-top: 0.5mm; margin-bottom: 0.5mm; }
+#reading-guide li { margin-bottom: 0.3mm; font-size: 9.5pt; line-height: 1.42; }
+/* the link cards of Internet Footprints fit one page */
+#chronicle-internet .embed-link { margin: 1.5mm 0 2.5mm; }
+#chronicle-internet p { margin-bottom: 2.5mm; }
+/* Catalogue: the first table sits under the title */
+#catalogue th, #catalogue td { padding: 0.8mm 2.5mm; }
+#catalogue h2 { margin-top: 4mm; margin-bottom: 2mm; }
+#catalogue h3 { margin-top: 3mm; }
+/* the signed message of the Appendix ends on its own page */
+#appendix pre { line-height: 1.36; padding: 2.5mm; }
+#appendix pre code { font-size: 6.6pt; }
+/* a short quoted message is not cut in two */
+#evolution-twitter pre { break-inside: avoid; page-break-inside: avoid; }
+#chronicle-internet h1 { margin-bottom: 5mm; }
+/* the four name cards of the Appendix, two by two */
+.photo-row.cards { margin: 2mm 0 4mm; }
+.photo-row.cards figure { flex: 0 0 52mm; margin: 0; }
+.photo-row.cards img { width: 52mm; margin: 0; }
+/* white pages for the index, like the prints themselves */
+@page register { background: #fff; }
+#postscript { page: register; }
+
+/* a note under a full-page photograph */
+.plate-page figcaption.noted { right: 21mm; bottom: auto; top: 192.5mm; line-height: 1.35; }
+.plate-page figcaption em {
+  display: block;
+  margin-top: 0.8mm;
+  font-family: var(--font-body);
+  font-size: 8.6pt;
+  line-height: 1.28;
+  color: var(--color-text);
+}
+/* one photograph in the text, centred, at the width given with style="--w: 84mm" */
+.fx-inset .chapter figure.embed-media.sized:not(.plate) {
+  float: none;
+  clear: both;
+  width: var(--w);
+  margin: 4mm auto;
+}
+.fx-inset .chapter figure.embed-media.sized:not(.plate) img {
+  width: var(--w);
+  max-width: 100%;
+  max-height: none;
+}
+.photo-row.three { gap: 3mm; }
+.photo-row.three figure { flex: 1 1 0; margin: 0; min-width: 0; }
+.photo-row.three img { width: 100%; margin: 0; }
+
+/* Acknowledgments: heading, logo and caption keep to the same side, as in GitBook */
+#imprint div[align] figure { margin: 1mm 0 0; }
+#imprint div[align] img { max-height: 20mm; width: auto; max-width: 48mm; margin: 2mm 0; }
+#imprint div[align="right"] img { margin-left: auto; margin-right: 0; }
+#imprint div[align="center"] img { margin-left: auto; margin-right: auto; }
+#imprint div[align="right"] figcaption { text-align: right; }
+#imprint div[align="center"] figcaption { text-align: center; }
+#imprint h4 { margin-top: 5mm; }
+#imprint div[align] img[data-token] { max-height: none; max-width: none; width: 66mm; }
+#imprint div[align] img[src*="sic-logo"] { max-height: 30mm; }
+#imprint div[align] img[src*="coat-of-arms"] { max-height: 40mm; }
+#imprint div[align] figcaption { margin-top: 1mm; }
+#imprint h1 { margin-bottom: 5mm; }
+#imprint h3 { margin-top: 5mm; }
+#imprint div[align] img[data-token] { width: 48mm; }
+#imprint div[align] img[src*="sic-logo"] { max-height: 23mm; }
+#imprint div[align] img[src*="hectolitre"] { max-height: 26mm; }
+#imprint > p { text-indent: 0; }
+/* cover lines share one left edge: the book indent is for running text only */
+.book-cover p { text-indent: 0; }
+
+/* ── Three tones (2026-12) ──────────────────────────────────────
+   White: what was seen. Grey (the cover's): the structure, covers and parts.
+   Black: one silence, before Project Inception. Not used anywhere else. */
+@page part { background: var(--color-board); }
+.chapter.part { page: part; }
+.chapter.part .part-contents,
+.chapter.part .part-contents li { border-color: #A9AAA5; }
+
+@page still { margin: 0; background: var(--color-paper); @top-left { content: none; } @top-right { content: none; } @bottom-left { content: none; } @bottom-right { content: none; } }
+@page ink   { margin: 0; background: #131313;            @top-left { content: none; } @top-right { content: none; } @bottom-left { content: none; } @bottom-right { content: none; } }
+.inner-cover, .still-page, .black-page {
+  position: relative;
+  width: 210mm;
+  height: 209.5mm;
+  overflow: hidden;
+  break-before: page;
+  break-after: page;
+  break-inside: avoid;
+}
+.inner-cover { page: cover; background: var(--color-board); }
+.inner-cover img { width: 170mm; height: 170mm; max-width: none; margin: 20mm; }
+.still-page { page: still; }
+.black-page { page: ink; background: #131313; }
+.half-title {
+  position: absolute;
+  left: 24mm;
+  top: 17mm;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 11pt;
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }

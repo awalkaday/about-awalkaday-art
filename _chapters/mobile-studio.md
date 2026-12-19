@@ -10,13 +10,3 @@
 
 <p align="center"></p>
 
-<figure class="embed-media">
-  <img data-token="167" data-arweave="https://xkvvewkoca4dqnjxmcm43heqtbd7l3dppc66mj2cbq7bev52m47q.arweave.net/uqtSWU4QODg1N2CZzZyQmEf17G94veYnQgw-Ele6Zz8" src="/assets/photos/t0167-awalkaday-23-2022.jpg" alt="awalkaday 23-2022" loading="lazy">
-  <figcaption>awalkaday 23-2022</figcaption>
-</figure>
-
-<div class="hint hint-info">
-
-<p align="center"><em><code>awalkaday 23-2022</code></em> → <em>Railway tracks converge toward the horizon; a highway bridge crosses above them. The image was made through a window — its reflections still visible, a layer between lens and landscape. All the tools described here traveled this way.</em></p>
-
-</div>

@@ -80,8 +80,3 @@ Once released into a sovereign financial ecosystem, the fear of losing the `awal
 After landing on a blockchain terrain in a batch series, each photo began to carry a name, similar to the title of a page in a logbook, for example: [`awalkaday 185-2022`](https://app.zerion.io/0xb5ee030c71e76c3e03b2a8d425dbb9b395037c82/nfts?collections=85657215).
 
 Each name is a string of words and numbers that begins with the artistic theme `awalkaday`, then ends with a computer-calculated [day of the year](https://asd.gsfc.nasa.gov/Craig.Markwardt/doy2025.html), linked by a hyphen to the year of when the photo was first dropped online without a parachute, and crossed the radar of [cyberwarfare forces](https://en.m.wikipedia.org/wiki/List_of_cyber_warfare_forces) without a travel visa.
-
-<figure class="embed-media">
-  <img data-token="156" data-arweave="https://arweave.net/QuZy3p6WDONJOwwHuqP9VyMCgTqMOJjm-m6fDVE-86Q" src="/assets/photos/t0156-awalkaday-3-2022.jpg" alt="awalkaday 3-2022" loading="lazy">
-  <figcaption>awalkaday 3-2022</figcaption>
-</figure>
