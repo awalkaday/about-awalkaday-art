@@ -16,7 +16,7 @@
 
 <h3 align="center"><mark style="color:$info;">book.</mark>awalkaday.art</h3>
 
-<p align="center"><strong>Made in the Kingdom of Belgium</strong><br><em>An Undocumented Artistic Product Of Afro-Surrealism,</em><br><em>By An Undocumented Artist On The Land of Surrealism.</em></p>
+<p align="center"><strong>Made in the Kingdom of Belgium</strong><br><em>An Undocumented Artistic Product Of Afro-Surrealism,</em><br><em>By An Undocumented Artist On The Land Of Surrealism.</em></p>
 
 <h4 align="center"><code>32</code> Pages — ENGLISH — Black &#x26; White Digital Photography</h4>
 
