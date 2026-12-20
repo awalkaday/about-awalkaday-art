@@ -7,7 +7,7 @@ Full guide: `.github/README.md`. Read only the section you need.
 - The edition is a **screen-first PDF**. A printed book comes later.
 - `book` (GitBook) is the master for wording. `printlab` is ahead of it for now, and its changes may be fed back by hand.
   Print-only wording is experimental until the final edition.
-- Roadmap, one small pull request per step: repairs (v0.1.0), text (v0.2.0), photobook layout (v0.3.0), web pages (v0.4.0), descriptions and notes (v0.5.0), corrections (v0.5.1), final (v1.0.0).
+- Roadmap, one small pull request per step: repairs (v0.1.0), text (v0.2.0), photobook layout (v0.3.0), web pages (v0.4.0), descriptions and notes (v0.5.0), corrections (v0.5.1), story first and new selection of photographs (v0.6.0), final (v1.0.0).
 - All 263 photographs should eventually appear: full pages, between chapters, or in a visual index.
 
 ## Rules
@@ -21,7 +21,7 @@ Full guide: `.github/README.md`. Read only the section you need.
 - Names and dates of photographs are those of publication, not of the moment they were taken (bare trees in June are no mistake). Do not date memories.
 - Settled by the artist: the cover keeps "2017–2024" (the first draft, the hackathon and the end of the journey, not the last photograph), "Draft edition" until he gives the green light, and the ISBN sentence as it is. Do not propose changes to these.
 - Keep the PDF at 128 pages: a new page takes the place of another one.
-- Photographs are shown whole: never cropped, retouched or enlarged beyond their size. Token ID is the key, not the photo name.
+- Photographs are shown whole: never cropped, retouched or enlarged beyond their size. The white margin around them is part of the photograph: never cut it, not even to show the picture larger. Token ID is the key, not the photo name.
 - `README.md` and `SUMMARY.md` belong to GitBook. Do not edit them here.
 - Never re-run `scripts/archive/` or `scripts/remigrate-from-book.py`.
 

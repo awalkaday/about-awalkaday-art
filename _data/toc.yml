@@ -1,6 +1,9 @@
 - title: "Walking Memories"
   url: /
 
+- title: "Parallel Pathways"
+  url: chronicle-of-milestones-navigation/parallel-pathways
+
 - title: "One Step Forward"
   url: one-step-forward
 
@@ -16,6 +19,9 @@
 - title: "Beyond Pixels: A Stroll Into Nature"
   url: beyond-pixels-a-stroll-into-nature
 
+- title: "Project Inception"
+  url: artist-profiling/project-inception
+
 - title: "Mobile Studio and Digital Toolkit"
   url: mobile-studio-and-digital-toolkit
   children:
@@ -29,8 +35,6 @@
 - title: "Chronicle of Milestones Navigation"
   url: chronicle-of-milestones-navigation
   children:
-    - title: "Parallel Pathways"
-      url: chronicle-of-milestones-navigation/parallel-pathways
     - title: "Internet Footprints"
       url: chronicle-of-milestones-navigation/internet-footprints
     - title: "Blockchain Records"
@@ -67,8 +71,8 @@
       url: artist-profiling/human-identity
     - title: "Training Ground"
       url: artist-profiling/training-ground
-    - title: "Project Inception"
-      url: artist-profiling/project-inception
+    - title: "Loss, Silence, Rebirth"
+      url: artist-profiling/loss-silence-rebirth
 
 - title: "Contact"
   url: contact

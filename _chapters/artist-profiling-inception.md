@@ -58,37 +58,3 @@ Using rudimentary photographic equipment and online public platforms, coupled wi
 In the absence of photographic evidence of the surreal story — made in and imported from China — a portion of those ingredients ended up being recycled against his appetite during the first course of Belgian legal asylum procedures (2016-2018) served to his volunteering female lawyer.&#x20;
 
 Until the day his exhausted mind and hypervigilant body gave an incorrect location—his father was in Rwanda, he told the male judge, though this was untrue. Then life spiraled: from the courtroom question «[Il est où ton papa?](https://genius.com/1828413)» ('Where is your father?') to spinning like a «[toupie](https://en.wiktionary.org/wiki/toupie)» ('spinning top')—untethered, directionless, out of control.
-
-<figure class="embed-media"><img data-token="187" data-arweave="https://rodfztakuygtmhqfbszvgxfobnojd47isei6lmuh52ngxpcs72ca.arweave.net/i4ZczAqmDTYeBQyzU1yuC1yR8-iREeWyh-6aa7xS_oQ" src="/assets/photos/t0187-awalkaday-47-2022.jpg" alt="Wind turbines stand small on a black horizon. Above them, a blurred white sun shines through thin clouds." loading="lazy"><figcaption>awalkaday 47-2022</figcaption></figure>
-
-### Loss, Silence, Rebirth
-
-After half a year of posting on [Instagram](#evolution-instagram) and coding on [GitHub](#evolution-github) — from the second continent he had discovered in his lifetime — the mission was abruptly halted. His laptop crashed; his smartphone was stolen. Both losses occurred within the refugee camp enclosure in Francophone Belgium, at the start of 2018.
-
-Three years later, during the season of blooming lush gardens in 2021, the photographic odyssey relaunched. Funded by earnings from a painting job, the lonely photo walks were run from an attic room in Bastogne — near the Belgian-Luxembourg border — until the season of dry skin shivering in 2022.&#x20;
-
-<figure class="embed-media">
-  <img data-token="181" data-arweave="https://arweave.net/HZUJofLsOWTGYRYAOMzbtKN7Ad0jMmtDlg4HDgT5Vp8" src="/assets/photos/t0181-awalkaday-40-2022.jpg" alt="A single stone house on a steep wooded hill, in the fog. The house catches a little light; the trees around it are almost black." loading="lazy">
-  <figcaption>awalkaday 40-2022</figcaption>
-</figure>
-
-### The Long Endurance
-
-Since day one, the photographer lacked rights to knock on doors of medical care and health insurance buildings. Step by step, he grew accustomed to refusal of humanitarian aid and expulsion from banking services. His social status and life as an immigrant remained uncertain, hopeless, angst-inducing and precarious.&#x20;
-
-He faced recurring unemployment despite numerous skills. He walked — burning organic calories instead of emitting gas pollutants — and killed two birds with one stone: environmental virtue and economic necessity. In stark contrast with modern European cultural conventions, `awalkaday.art` stuck around neither as a state-sponsored artistic endeavor, nor as a brick-and-mortar art gallery.
-
-<figure class="embed-media">
-  <img data-token="51" data-arweave="https://arweave.net/WB8akAD3XwwJ-5QCWgH9k-4eaDNRctqmTzBH4hwLwyo" src="/assets/photos/t0051-awalkaday-184-2021.jpg" alt="A damaged stone sculpture of soldiers, shoulder to shoulder, against a church wall. The face of one is broken away; helmets lie at their feet." loading="lazy">
-  <figcaption>awalkaday 184-2021</figcaption>
-</figure>
-
-One question strolled through his mind, circling the nervous pathways during every walk: “_What if these walks, these photographs, these commits... what if none of it yields positive results as by-products? What if the State still says no?_”&#x20;
-
-A question answered intuitively by Chronos, the Greco-Roman God of Time: “_Fear not. Time will tell._” And then, quieter, the Catholic God whispered telepathically one word — a Hebrew loanword naturalized through Greek to Latin — to his inner ear: “_Amen._” \
-\
-In the spring of 2024, the photographic tool rang like some years ago, as if it were imitating a Church bell, to notify of the State's final, unappealable, and negative decision. His handheld computer sounded as ding-dong memories from past years of remote intrusions. Weeks later, phone calls rushed in, then were unanswered intuitively. However, the pace of outdoor walks was increased to donate to the Red Cross his body's lifesaving liquids one year later — in the spring of 2025.&#x20;
-
-The Englishmen's adage “_a walk a day keeps the doctor away_” ceased to be true for the photographer, eight years post-conception of the project, by the grace of a Belgian network of caring women: a doctor, an ex-girlfriend, an anthropologist, a retired nurse, a public agent, a filmmaker, scientists, artists, etc.&#x20;
-
-These walks became his penance, his pilgrimage, his enterprise for clinging to life. Not winking at courts — they had already judged — but at Time itself.

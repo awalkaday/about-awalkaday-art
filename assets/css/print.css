@@ -1460,3 +1460,8 @@ pre {
 .pair-page .p2 figcaption { right: 96.3mm; top: 10.7mm; width: 92mm; }
 .pair-page b { margin-right: 3mm; font-weight: 500; color: var(--color-text); }
 .pair-page em { display: block; margin-top: 0.8mm; font-family: var(--font-body); font-size: 8.6pt; line-height: 1.35; letter-spacing: normal; text-wrap: pretty; color: var(--color-text); }
+
+/* "Loss, Silence, Rebirth" keeps to two pages */
+.fx-inset #artist-profiling-rebirth figure.embed-media:not(.plate) { width: 50mm; margin-bottom: 1mm; }
+#artist-profiling-rebirth h1 { margin-bottom: 4mm; }
+#artist-profiling-rebirth p { margin-bottom: 2mm; }
