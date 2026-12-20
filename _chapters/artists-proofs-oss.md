@@ -2,7 +2,7 @@
 
 An open source ethos which embodies principles such as transparency, collaboration, and community-driven development was embraced with open arms.
 
-To gain exposure to software-powered innovation, `daqhris` was an active contributor to the [Free and Open Source Software Developer Conference](https://fosdem.org/) in Brussels every year since 2020. The annual conference enabled him to stay connected with the European software developer community, despite being legally barred from university enrollment and professional employment.
+To gain exposure to software-powered innovation, `daqhris` has been an active contributor to the [Free and Open Source Software Developers' European Meeting](https://fosdem.org/) in Brussels every year since 2020. The annual conference enabled him to stay connected with the European software developer community, despite being legally barred from university enrollment and professional employment.
 
 <div class="embed-link">
   <a href="https://fosdem.org/" rel="noopener" target="_blank">fosdem.org</a>
@@ -10,7 +10,7 @@ To gain exposure to software-powered innovation, `daqhris` was an active contrib
 
 <figure class="embed-media sized" style="--w: 76mm"><img data-token="217" data-arweave="https://arweave.net/cygGvgGjhJ90lTr9DU38tJVP4LM3IuSyICrzCtvjtus" src="/assets/photos/t0217-awalkaday-79-2022.jpg" alt="A strongly tilted view of a tall corner house. A lifting platform on wheels reaches up to its roof; people walk by at the left." loading="lazy"><figcaption>awalkaday 79-2022</figcaption></figure>
 
-As a volunteer, one of his most memorable acts was standing onstage, in front of a packed amphitheater in February 2023 while homeless in Brussels, to introduce a scientific talk on ['Open Source Software at NASA'](https://archive.fosdem.org/2023/schedule/event/nasa/), presented by an [American astronomer](https://crawfordsm.github.io/about/), when celebrating [25 years of open-source](https://archive.fosdem.org/2023/schedule/track/keynotes/) next to volunteering and attending peers.
+As a volunteer, one of his most memorable acts was standing onstage, in front of a packed amphitheater in February 2023 while homeless in Brussels, to introduce a scientific talk on ['Open Source Software at NASA'](https://archive.fosdem.org/2023/schedule/event/nasa/), presented by an [American astronomer](https://crawfordsm.github.io/about/), when celebrating [25 years of open source](https://archive.fosdem.org/2023/schedule/track/keynotes/) next to volunteering and attending peers.
 
 <div class="embed-link">
   <a href="https://archive.fosdem.org/2023/schedule/event/nasa/" rel="noopener" target="_blank">archive.fosdem.org/2023</a>

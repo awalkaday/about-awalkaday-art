@@ -15,7 +15,7 @@ description: "A list of 15 chapters and 17 subchapters showing on which numbered
   * Writing Oneself, Third Person
 * READING GUIDE                                      → [`FRONT-2`](reading-guide.md)
 * Introduction to the Photo Series                   → [`1`](introduction-to-the-photo-series.md)
-* Beyond Pixels: A Stroll into Nature                → [`2`](beyond-pixels-a-stroll-into-nature.md)
+* Beyond Pixels: A Stroll Into Nature                → [`2`](beyond-pixels-a-stroll-into-nature.md)
 * Mobile Studio and Digital Toolkit                  → [`3`](/mobile-studio-and-digital-toolkit/) &#x20;
   * On-the-go Photography                              → [`4`](mobile-studio-and-digital-toolkit/on-the-go-photography.md)&#x20;
   * Cameras and Photo Editing                          → [`5`](mobile-studio-and-digital-toolkit/cameras-and-photo-editing.md)&#x20;
@@ -42,12 +42,13 @@ description: "A list of 15 chapters and 17 subchapters showing on which numbered
 * IMPRINT                                            → [`ANNEX-1`](imprint.md)&#x20;
   * Public Licensing
   * Copyrights
-  * Online Photo Store
+  * Online Shop
   * Acknowledgments
 * CATALOGUE                                          → [`ANNEX-2`](catalogue.md)&#x20;
 * APPENDIX                                           → [`BACK-1`](appendix.md)&#x20;
   * The Cover Photo's Secret
   * Four Ethereal Domains
+  * Unbanked Ether Underfoot
 * POSTSCRIPT                                         → [`BACK-2`](postscript.md)&#x20;
 
 <figure class="embed-media">

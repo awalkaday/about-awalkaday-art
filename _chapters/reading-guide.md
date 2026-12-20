@@ -13,7 +13,7 @@
   * Writing Oneself, Third Person
 * READING GUIDE                                      → <a class="toc-page" href="#reading-guide"><code>FRONT-2</code> · </a>
 * Introduction to the Photo Series                   → <a class="toc-page" href="#introduction-to-the-photo-series"></a>
-* Beyond Pixels: A Stroll into Nature                → <a class="toc-page" href="#beyond-pixels"></a>
+* Beyond Pixels: A Stroll Into Nature                → <a class="toc-page" href="#beyond-pixels"></a>
 * Mobile Studio and Digital Toolkit                  → <a class="toc-page" href="#mobile-studio"></a> &#x20;
   * On-the-go Photography                              → <a class="toc-page" href="#mobile-studio-on-the-go"></a>&#x20;
   * Cameras and Photo Editing                          → <a class="toc-page" href="#mobile-studio-cameras"></a>&#x20;
@@ -40,10 +40,11 @@
 * IMPRINT                                            → <a class="toc-page" href="#imprint"><code>ANNEX-1</code> · </a>&#x20;
   * Public Licensing
   * Copyrights
-  * Online Photo Store
+  * Online Shop
   * Acknowledgments
 * CATALOGUE                                          → <a class="toc-page" href="#catalogue"><code>ANNEX-2</code> · </a>&#x20;
 * APPENDIX                                           → <a class="toc-page" href="#appendix"><code>BACK-1</code> · </a>&#x20;
   * The Cover Photo's Secret
   * Four Ethereal Domains
+  * Unbanked Ether Underfoot
 * POSTSCRIPT                                         → <a class="toc-page" href="#postscript"><code>BACK-2</code> · </a>&#x20;

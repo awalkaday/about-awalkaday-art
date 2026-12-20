@@ -18,7 +18,7 @@ The low-cost computing machine, manufactured by a supply chain for a Finnish cor
   <figcaption>awalkaday 73-2022</figcaption>
 </figure>
 
-The [Nokia](https://www.hmd.com/en_int/nokia-2-3)'s longevity and endurance earned it the merit of being compared to a cheap handheld [Air Force One](https://en.m.wikipedia.org/wiki/Air_Force_One_\(disambiguation\)) in the hands of a moving target of celestial attention and protection.
+The [Nokia](https://www.hmd.com/en_int/nokia-2-3)'s longevity and endurance earned it the merit of being compared to a cheap handheld [Air Force One](https://en.m.wikipedia.org/wiki/Air_Force_One_%28disambiguation%29) in the hands of a moving target of celestial attention and protection.
 
 The smart device was cryptographically identified and verified as his by him on a [cyberspace board](https://keybase.io/daqhris/devices) in the summer of 2022. In a stunning turn of events, a few weeks later, the handheld computer was attacked by more than a single cyber-roaming intrusion, deniably sponsored by weaponized powers, as strong as a nation-state's.&#x20;
 
@@ -29,7 +29,7 @@ The **Android One**'s circuits were penetrated by an illogical force in the last
   <figcaption>awalkaday 253-2022</figcaption>
 </figure>
 
-All photographs were edited by using Android software applications before being sent off to cyberspace, namely [**Snapseed**](https://play.google.com/store/apps/details?id=com.niksoftware.snapseed) (uncolouring into greyscale), [**White Border**](https://play.google.com/store/apps/details?id=com.vector123.whiteborder) (wide white framing), and [**Scrambled Exif**](https://play.google.com/store/apps/details?id=com.jarsilio.android.scrambledeggsif) (removal of native metadata). All of them were manually processed, in a sequential manner, to attempt escaping from global mass surveillance and third-party sabotage of equipment.
+All photographs were edited by using Android software applications before being sent off to cyberspace, namely [**Snapseed**](https://play.google.com/store/apps/details?id=com.niksoftware.snapseed) (uncolouring into greyscale), [**White Border**](https://play.google.com/store/apps/details?id=com.vector123.whiteborder) (wide white framing), and [**Scrambled Exif**](https://play.google.com/store/apps/details?id=com.jarsilio.android.scrambledeggsif) (removal of native metadata). All of them were manually processed, in a sequential manner, in an attempt to escape from global mass surveillance and third-party sabotage of equipment.
 
 Overall, the two cameras had basic features to balance highlights and shadows in photographs, and produced decent details in well-lit conditions. They assisted with scene recognition and optimization, but all cameras were obviously unprivileged by their mediocre sensors.
 

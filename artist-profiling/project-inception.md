@@ -19,11 +19,11 @@ Leading up to exile from China and Burundi, his original sin was attributed by C
 
 #### The Fifteen Ingredients
 
-On the torturous path to confining the multilingual man for five, then stretched into twenty-one, nights and days of brainwashed captivity, not all decisionmakers were aware that the ingredients were:&#x20;
+On the torturous path to confining the multilingual man for five, then stretched into twenty-one, nights and days of brainwashed captivity, not all decision-makers were aware that the ingredients were:&#x20;
 
 1. the photographic portrayal of human faces at a foreign students' cultural celebration&#x20;
 2. activism on campus as a tuition-free, government-sponsored, foreign student&#x20;
-3. his inherited _Tutsi_ ethnicity associated to his father's four-star ranking military career&#x20;
+3. his inherited _Tutsi_ ethnicity associated with his father's four-star ranking military career&#x20;
 4. a snitch call voiced by a friendly countrymate from the dormitory to higher-ups&#x20;
 5. a _crime de lèse-majesté_ due to the embassy's presidential portrait, photographed on the floor&#x20;
 6. chemical traces of an organic drug, found in his pee by the secret police of the tech hub district&#x20;
@@ -31,9 +31,9 @@ On the torturous path to confining the multilingual man for five, then stretched
 8. an hours-long _invitation to tea_ in the company of, and paid for by, Chinese state security agents&#x20;
 9. printed letters carried to Beijing, warning of terror from him, stamped by his fatherland's diplomats&#x20;
 10. his photos in military attire captured while shooting movies about Chinese heroes warring overseas
-11. an overdose of suspicion for bowing to Muslim religion, evidenced by logs of past travels to Egypt&#x20;
+11. an overdose of suspicion for bowing to the Muslim religion, evidenced by logs of past travels to Egypt&#x20;
 12. a record of raising digital money relieving like-minded _Sindumuja_ protesters in Bujumbura's streets&#x20;
-13. the forceful mid-air rerouting to Uzbekistan of an [Egyptair airplane](https://www.theguardian.com/world/2016/jun/08/hoax-bomb-threat-egyptair-emergency-landing-uzbekistan) carrying his father to his rescue
+13. the forceful mid-air rerouting to Uzbekistan of an [EgyptAir airplane](https://www.theguardian.com/world/2016/jun/08/hoax-bomb-threat-egyptair-emergency-landing-uzbekistan) carrying his father to his rescue
 14. the shutdown of airspace traffic atop the powerful city of the second-in-line terrestrial nation-state&#x20;
 15. ...and other accusations, documented or imagined.
 
@@ -59,7 +59,7 @@ To combat prolonged boredom and physical inactivity, an idea sparkled in his min
 
 </div>
 
-Using rudimentary photographic equipment and online public platforms, coupled with an open-source digital toolbox, he has visually documented a years-long journey that artfully depicts outdoor walks in exile, and logs publicly footprints around a non-native land.
+Using rudimentary photographic equipment and online public platforms, coupled with an open-source digital toolbox, he has visually documented a years-long journey that artfully depicts outdoor walks in exile, and publicly logs footprints around a non-native land.
 
 ### A Belgian Questions, An African Answers
 

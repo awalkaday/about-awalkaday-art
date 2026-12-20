@@ -4,7 +4,7 @@
 
 ### The Cover Photo's Secret
 
-The photograph on the [cover](#cover), **`awalkaday 251-2022`**, was shot, edited and published online before a sculpture was later installed on the same site inside a public park in Namur (Wallonia, Belgium).
+The photograph on the [cover](#cover), **`awalkaday 251-2022`**, was shot, edited and published online before a sculpture was installed on the same site inside a public park in Namur (Wallonia, Belgium).
 
 <figure class="embed-media"><img data-token="250" data-arweave="https://d72mm3yw6jhz7lrwgqqtnebzznwlcz27mbhyh4rvmcpirgouwwoa.arweave.net/H_TGbxbyT5-uNjQhNpA5y2yxZ19gT4PyNWCeiJnUtZw" src="/assets/photos/t0250-awalkaday-251-2022.jpg" alt="A wide tree with bright, glowing leaves in a park. Two people sit close together on the grass in its shade; old stone arches stand behind." width="188" loading="lazy"><figcaption>awalkaday 251-2022</figcaption></figure>
 
@@ -14,11 +14,11 @@ This black-and-white photo captured a fleeting moment. It preserves for ages a r
   <a href="https://thehug.xyz/artists/daqhris/portfolio/item/6e2d07d3-3f4a-438c-b0e7-1224f7dcecfa" rel="noopener" target="_blank">Check out the onchain photo on The Hug.</a>
 </div>
 
-Sculpted in bronze by Belgian artist [Nat Neujean](https://www.natneujean.com/), [**The Daughters of Water**](https://statues.vanderkrogt.net/object.php?webpage=ST\&record=bena030) **(1951)** depicts two intertwined nymphs, symbolizing two European rivers: [Meuse](https://en.wikipedia.org/wiki/Meuse) and [Sambre](https://en.wikipedia.org/wiki/Sambre). The photographs of the sculpture were taken on the **8th day of May 2024**, a day that commemorates the Second World War-ending victory of democracy over fascist ideologies across Europe in the mid-20th century.
+Sculpted in bronze by Belgian artist [Nat Neujean](https://www.natneujean.com/), [**The Daughters of Water**](https://statues.vanderkrogt.net/object.php?webpage=ST&record=bena030) **(1951)** depicts two intertwined nymphs, symbolizing two European rivers: [Meuse](https://en.wikipedia.org/wiki/Meuse) and [Sambre](https://en.wikipedia.org/wiki/Sambre). The photographs of the sculpture were taken on the **8th day of May 2024**, a day that commemorates the Second World War-ending victory of democracy over fascist ideologies across Europe in the mid-20th century.
 
 <div class="photo-row three"><figure><img src="/assets/mono/sculpture-1.jpg" alt="Stone sculpture of two seated, embracing figures on a boat-shaped plinth, beside a tree with bright foliage in a park" width="188"><figcaption></figcaption></figure> <figure><img src="/assets/mono/sculpture-2.jpg" alt="Close view of the sculpture: two figures leaning into each other, heads touching, an arched stone bridge behind them" width="188"><figcaption></figcaption></figure> <figure><img src="/assets/mono/sculpture-3.jpg" alt="The sculpture seen from the side on its boat-shaped plinth, surrounded by lawn and trees" width="188"><figcaption></figcaption></figure></div>
 
-The two artworks share roots in a **19th century park** named after the first Queen of the Belgians, Louise-Marie. Zoom in to notice a pair of beings, humans or deities, photographed in the shade of one slowly aging tree, observed on the linear timeline of Mother Nature. The secret is: **Tree of Life**.&#x20;
+The two artworks share roots in a **19th-century park** named after the first Queen of the Belgians, Louise-Marie. Zoom in to notice a pair of beings, humans or deities, photographed in the shade of one slowly aging tree, observed on the linear timeline of Mother Nature. The secret is: **Tree of Life**.&#x20;
 
 <div class="hint hint-info photo-note">
 
@@ -28,7 +28,7 @@ The two artworks share roots in a **19th century park** named after the first Qu
 
 ### Four Ethereal Domains
 
-Beyond physical locations, digital naming also celebrated Belgian places. Four [ENS domains](https://ens.domains/) owned by [`daqhris.eth`](https://app.ens.domains/daqhris.eth) since the summer of 2022, named after **towns and rivers**, have been decorated with [`awalkaday`](https://app.zerion.io/0xb5ee030c71e76c3e03b2a8d425dbb9b395037c82/nfts?collections=85657215) photographs. The local landscape was mapped and displayed on an **Ethereum blockchain naming protocol** to celebrate a rare week of international conferences: [EthCC \[7\]](https://ethcc.io/archive?page=1\&event=EthCC%5B7%5D) & [ETHGlobal Brussels](https://ethglobal.com/events/brussels) in the summer of 2024.
+Beyond physical locations, digital naming also celebrated Belgian places. Four [ENS domains](https://ens.domains/) owned by [`daqhris.eth`](https://app.ens.domains/daqhris.eth) since the summer of 2022, named after **towns and rivers**, have been decorated with [`awalkaday`](https://app.zerion.io/0xb5ee030c71e76c3e03b2a8d425dbb9b395037c82/nfts?collections=85657215) photographs. The local landscape was mapped and displayed on an **Ethereum blockchain naming protocol** to celebrate a rare week of international conferences: [EthCC \[7\]](https://ethcc.io/archive?page=1&event=EthCC%5B7%5D) & [ETHGlobal Brussels](https://ethglobal.com/events/brussels) in the summer of 2024.
 
 <div class="photo-row cards"><figure><img src="/.gitbook/assets/meuse.eth.png" alt="ENS name card for meuse.eth with a photograph of the river below a wooded cliff" width="256"><figcaption><p><a href="https://app.zerion.io/nfts/ethereum/0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85:97365202193083432748976546813491271006919194810609036242907411146017330782368?address=0xb5ee030c71e76c3e03b2a8d425dbb9b395037c82"><strong>meuse</strong>.eth</a></p></figcaption></figure> <figure><img src="/.gitbook/assets/sambre.eth.png" alt="ENS name card for sambre.eth with a photograph of a river running through a town seen from above" width="256"><figcaption><p><a href="https://app.zerion.io/nfts/ethereum/0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85:98656978081170204584090953328403136752112004695015963955947111110569277154361"><strong>sambre</strong>.eth</a></p></figcaption></figure></div>
 
@@ -36,7 +36,7 @@ Beyond physical locations, digital naming also celebrated Belgian places. Four [
 
 ### Unbanked Ether Underfoot
 
-Established in July 2021, and signed with a cryptographic algorithm, a personal story inspired the founding of `daqhris.eth` **Cryptoassets Growth Fund,** which later enabled all financial steps. The fund's formal and financial structure (table of contents, definitions, disclaimers) was documented and lives online at [daqhris.com/cryptoassets-growth-fund](https://daqhris.com/cryptoassets-growth-fund/).&#x20;
+Established in July 2021, and signed with a cryptographic algorithm, a personal story inspired the founding of the `daqhris.eth` **Cryptoassets Growth Fund,** which later enabled all financial steps. The fund's formal and financial structure (table of contents, definitions, disclaimers) was documented and lives online at [daqhris.com/cryptoassets-growth-fund](https://daqhris.com/cryptoassets-growth-fund/).&#x20;
 
 ```
 -----BEGIN PGP SIGNED MESSAGE-----
@@ -81,7 +81,9 @@ In case I earn or receive more paper money than the amount
 that is necessary for basic needs (i.e: food, transport, accommodation), 
 then I will purchase some cryptocurrencies and add them to 
 the self-custodial wallets of the fund.
+```
 
+```
 -----BEGIN PGP SIGNATURE-----
 
 iQIzBAEBCAAdFiEEhxUjsxFFwjNUNY2UEcav5WsnH4gFAmENOhIACgkQEcav5Wsn
