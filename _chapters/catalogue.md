@@ -14,7 +14,7 @@
 
 ### Weather Season
 
-<table data-full-width="false"><thead><tr><th align="center">SEASON</th><th align="center">Number of Photos</th></tr></thead><tbody><tr><td align="center">Autumn</td><td align="center"><code>29</code></td></tr><tr><td align="center">Winter</td><td align="center"><code>93</code></td></tr><tr><td align="center">Spring</td><td align="center"><code>39</code></td></tr><tr><td align="center">Summer</td><td align="center"><code>102</code></td></tr></tbody></table>
+<table data-full-width="false"><thead><tr><th align="center">SEASON</th><th align="center">Number of Photos</th></tr></thead><tbody><tr><td align="center">Autumn</td><td align="center"><code>28</code></td></tr><tr><td align="center">Winter</td><td align="center"><code>92</code></td></tr><tr><td align="center">Spring</td><td align="center"><code>39</code></td></tr><tr><td align="center">Summer</td><td align="center"><code>104</code></td></tr></tbody></table>
 
 <div class="hint hint-info">
 

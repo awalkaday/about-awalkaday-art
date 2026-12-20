@@ -39,7 +39,7 @@ On the torturous path to confining the multilingual man for five, then stretched
 
 <div class="hint hint-info photo-note" style="--w: 84mm">
 
-<p><b>awalkaday 59-2022</b> → <em>From inside a tunnel, a pedestrian underpass in Namur, everything points toward the opening at the far end. One figure near the light, barely visible. Looked at closely, it is a lamp post. The list above has just ended. The geometry here has only one direction.</em></p>
+<p><b>awalkaday 59-2022</b> → <em>From inside a tunnel, a pedestrian underpass in Namur, everything points toward the opening at the far end. One figure near the light, barely visible. Looked at closely, it is a lamp post. The list has just ended. The geometry here has only one direction.</em></p>
 
 </div>
 
@@ -91,4 +91,4 @@ In the spring of 2024, the photographic tool rang like some years ago, as if it 
 
 The Englishmen's adage “_a walk a day keeps the doctor away_” ceased to be true for the photographer, eight years post-conception of the project, by the grace of a Belgian network of caring women: a doctor, an ex-girlfriend, an anthropologist, a retired nurse, a public agent, a filmmaker, scientists, artists, etc.&#x20;
 
-These walks became his penance, his pilgrimage, his enterprise for clinging to life. Not winking at courts — they had already judged — but to Time itself.
+These walks became his penance, his pilgrimage, his enterprise for clinging to life. Not winking at courts — they had already judged — but at Time itself.
