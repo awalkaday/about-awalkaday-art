@@ -272,7 +272,7 @@ title: "Walking Memories — Print / PDF"
   <p class="back-synopsis">Open-source artbook retracing the digital footprints of an exiled wanderer’s eight-year odyssey—263 photographs, a blockchain archive, and an asylum file—told in parallel across his Belgian pixels.</p>
   <div class="back-origin">
     <p><strong>Made in the Kingdom of Belgium</strong></p>
-    <p><span>An Undocumented Artistic Product Of Afro-Surrealism,<br>By An Undocumented Artist On The Land of Surrealism.</span></p>
+    <p><span>An Undocumented Artistic Product Of Afro-Surrealism,<br>By An Undocumented Artist On The Land Of Surrealism.</span></p>
   </div>
   <p class="back-years-label">Photographs by year</p>
   <div class="back-years">
