@@ -214,7 +214,7 @@ Biennale (`daqhris.com/venice-biennale`).
   * Every GitBook page address exists here too, so chapter links keep working. `/llms-full.txt` must exist as well: PDFs print it.
   * A GitHub Pages site has one custom domain. printlab therefore needs its own small site on the day it stops being this one: published PDFs carry that address on their covers.
   * In the book, the addresses stand on the covers, in One Step Forward, Open Source Software and the Imprint.
-  * The custom domain at GitBook depends on its sponsored plan, which was not approved as of December 2026. If `book.awalkaday.art` ever stops answering, forward it to `https://printlab.awalkaday.art` at the domain's DNS provider first; then follow the checklist calmly.
+  * The custom domain at GitBook depends on its sponsored plan, which was not approved as of December 2026. Steps for the move, and what to do if the address stops earlier: [MOVING-DAY.md](MOVING-DAY.md).
 * **Sitemap and robots.** `jekyll-sitemap` writes `/sitemap.xml`; `robots.txt` is a template: it disallows `/impression/` (the print page is not a reading page) and names the sitemap only when `indexable` is true. `llms.txt` is a plain summary for language-model crawlers. `llms-full.txt` is the text-only edition of the whole book, with the photographs described: `scripts/text-edition.py` writes it from the built pages at each deployment.
 * **Register as data.** `photographs.json` (all 263 photographs) is built from the register by `python3 scripts/build-jsonld.py`; re-run after the Postscript table changes.
 * **Icons and share image.** `python3 scripts/make-icons.py` and `python3 scripts/make-share-image.py` regenerate `assets/icons/*` and `assets/social/share-1200x630.png` (needs Pillow).
