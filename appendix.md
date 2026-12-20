@@ -8,7 +8,7 @@ description: >-
 
 ### The Cover Photo's Secret
 
-The photograph on the [cover](./), **`awalkaday 251-2022`**, was shot, edited and published online before a sculpture was later installed on the same site inside a public park in Namur (Wallonia, Belgium).
+The photograph on the [cover](./), **`awalkaday 251-2022`**, was shot, edited and published online before a sculpture was installed on the same site inside a public park in Namur (Wallonia, Belgium).
 
 <figure><img src="https://d72mm3yw6jhz7lrwgqqtnebzznwlcz27mbhyh4rvmcpirgouwwoa.arweave.net/H_TGbxbyT5-uNjQhNpA5y2yxZ19gT4PyNWCeiJnUtZw" alt="" width="188"><figcaption><p><strong>awalkaday 251-2022</strong></p></figcaption></figure>
 
@@ -22,7 +22,7 @@ Sculpted in bronze by Belgian artist [Nat Neujean](https://www.natneujean.com/),
 
 <div><figure><img src=".gitbook/assets/IMG_20240508_162733_3-01.jpeg" alt="" width="188"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/IMG_20240508_162755_1-01.jpeg" alt="" width="188"><figcaption></figcaption></figure> <figure><img src=".gitbook/assets/IMG_20240508_162716_4.jpg" alt="" width="188"><figcaption></figcaption></figure></div>
 
-The two artworks share roots in a **19th century park** named after the first Queen of the Belgians, Louise-Marie. Zoom in to notice a pair of beings, humans or deities, photographed in the shade of one slowly aging tree, observed on the linear timeline of Mother Nature. The secret is: **Tree of Life**.&#x20;
+The two artworks share roots in a **19th-century park** named after the first Queen of the Belgians, Louise-Marie. Zoom in to notice a pair of beings, humans or deities, photographed in the shade of one slowly aging tree, observed on the linear timeline of Mother Nature. The secret is: **Tree of Life**.&#x20;
 
 {% hint style="info" icon="image-stack" %}
 <p align="center"><em><code>awalkaday 251-2022</code></em> → <em>The tree fills two-thirds of the frame, its foliage nearly white in monochrome. The couple in its shade are small enough to miss on first look. The sculpture installed here later shares the same grammar of scale: figures beneath something much larger than themselves.</em></p>
@@ -38,7 +38,7 @@ Beyond physical locations, digital naming also celebrated Belgian places. Four [
 
 ### Unbanked Ether Underfoot
 
-Established in July 2021, and signed with a cryptographic algorithm, a personal story inspired the founding of `daqhris.eth` **Cryptoassets Growth Fund,** which later enabled all financial steps. The fund's formal and financial structure (table of contents, definitions, disclaimers) was documented and lives online at [daqhris.com/cryptoassets-growth-fund](https://daqhris.com/cryptoassets-growth-fund/).&#x20;
+Established in July 2021, and signed with a cryptographic algorithm, a personal story inspired the founding of the `daqhris.eth` **Cryptoassets Growth Fund,** which later enabled all financial steps. The fund's formal and financial structure (table of contents, definitions, disclaimers) was documented and lives online at [daqhris.com/cryptoassets-growth-fund](https://daqhris.com/cryptoassets-growth-fund/).&#x20;
 
 ```
 -----BEGIN PGP SIGNED MESSAGE-----
