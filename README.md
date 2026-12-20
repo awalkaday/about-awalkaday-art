@@ -12,3 +12,5 @@ For a new version of the book: add it at the top of `src/versions.json`, then ru
 `python3 compare.py old.pdf new.pdf v0.0.0` (needs Pillow, numpy and poppler-utils). It writes the picture of its 128 pages and says which pages changed or moved.
 
 Photographs and writings: CC BY-NC-ND 4.0. Code: EUPL-1.2.
+
+Words per month in "How the book grew": `python3 src/words.py > src/words.json`, run in a full clone of the book's repository.

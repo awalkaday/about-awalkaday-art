@@ -3,7 +3,7 @@
 @font-face{font-family:"Newsreader";font-weight:400;src:url(fonts/Newsreader-400-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Newsreader";font-weight:400;font-style:italic;src:url(fonts/Newsreader-400-italic.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Fira Mono";font-weight:400;src:url(fonts/FiraMono-Regular.woff2) format("woff2");font-display:swap}
-:root{--paper:#FBFBF9;--board:#E4E5E1;--ink:#131313;--soft:#4F4F4B;--line:#BDBDB8;--in:clamp(1.1rem,4vw,3.5rem)}
+:root{--paper:#FBFBF9;--board:#E4E5E1;--ink:#131313;--soft:#4F4F4B;--line:#CBCBC6;--mid:#8A8A86;--in:clamp(1.1rem,4vw,3.5rem)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 1.1875rem/1.5 Newsreader,Georgia,serif}
@@ -49,8 +49,25 @@ h3{font-size:1.0625rem;font-weight:600;line-height:1.3}
 
 .wide{padding:clamp(2.5rem,6vw,4.5rem) var(--in) 0}
 .intro{max-width:38rem;margin-top:.6rem}
-.dates{display:flex;flex-wrap:wrap;gap:1rem 3.5rem;margin:1.4rem 0 0}
-.dates dt{font-size:1.0625rem;color:var(--soft)}.dates dd{margin:0;font:600 1.0625rem/1.4 "Libre Franklin",sans-serif}
+.history{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.6rem 2rem}
+.history .d{display:block;color:var(--soft);font-size:1.0625rem}
+.history p{margin-top:.25rem;font-size:1.0625rem}
+.history h3 a{text-decoration-color:var(--line)}
+.growth{margin:2.8rem 0 0}
+.growth figcaption{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;align-items:center;margin:0 0 1rem;font:400 1rem/1.4 "Libre Franklin",sans-serif}
+.growth strong{font-weight:600;margin-right:auto}
+.key{display:inline-flex;align-items:center;gap:.45rem}.key i{width:.8rem;height:.8rem}.k1{background:var(--mid)}.k2{background:var(--ink)}
+.plot{--h:15rem;position:relative;height:calc(var(--h) + 1.7rem);display:flex;align-items:flex-end;padding:0 0 1.7rem 3rem}
+.plot .g{position:absolute;left:0;right:0;border-top:1px solid var(--line);font:400 .8125rem/1.9 "Fira Mono",monospace;color:var(--soft);height:0}
+.plot .m{flex:1 1 0;height:var(--h);display:flex;align-items:flex-end;position:relative;padding-right:min(2px,.14vw)}
+.plot .m b{display:block;width:100%;border-radius:2px 2px 0 0}
+.plot .w-page b{background:var(--mid)}.plot .w-book b{background:var(--ink)}
+.plot .m.on::before{content:"";position:absolute;inset:0;background:var(--ink);opacity:.1}
+.plot .y{position:absolute;left:0;top:calc(var(--h) + .45rem);font:400 .8125rem/1 "Fira Mono",monospace;color:var(--soft)}
+.read{font-size:1.0625rem;min-height:1.5em;margin-top:.6rem}
+details{margin-top:.6rem;font-size:1.0625rem}summary{cursor:pointer;width:max-content}
+.scroll{max-height:17rem;overflow:auto;margin-top:.6rem;max-width:20rem}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:.2rem 1rem .2rem 0;border-bottom:1px solid var(--line)}td+td,th+th{text-align:right;font-variant-numeric:tabular-nums}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(.8rem,3vw,2.5rem);max-width:68rem;margin-top:1.5rem}
 .pair figure{margin:0}.pair img{display:block;width:100%;height:auto}
 figcaption{font:400 .9375rem/1.4 "Fira Mono",monospace;margin-top:.6rem}
@@ -76,7 +93,7 @@ footer{margin-top:clamp(3rem,7vw,5rem);padding:1.5rem var(--in) 2.5rem;border-to
 footer p:last-child a+a{margin-left:1.2rem}
 @media(max-width:860px){#sheet{grid-template-columns:repeat(4,1fr)}.top{grid-template-columns:1fr}.two{grid-template-columns:1fr}.bar h2{width:100%}
  .versions li{grid-template-columns:5rem minmax(0,1fr)}.versions .d,.versions .l{grid-column:2}}
-@media(max-width:560px){#picker{display:grid;grid-template-columns:repeat(3,1fr);width:100%}#picker span{text-align:center}.picker{width:100%}
+@media(max-width:560px){.y.odd{display:none}#picker{display:grid;grid-template-columns:repeat(3,1fr);width:100%}#picker span{text-align:center}.picker{width:100%}
  #sheet{grid-template-columns:repeat(3,1fr);gap:.6rem}.tone{padding:.8rem;min-height:8rem}}
-@media(prefers-color-scheme:dark){.name img{filter:invert(1)}:root{--paper:#141413;--board:#2B2B29;--ink:#ECECE8;--soft:#B4B4AE;--line:#4A4A46}}
+@media(prefers-color-scheme:dark){.name img{filter:invert(1)}:root{--paper:#141413;--board:#2B2B29;--ink:#ECECE8;--soft:#B4B4AE;--line:#4A4A46;--mid:#85857F}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}

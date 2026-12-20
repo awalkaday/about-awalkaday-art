@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>printlab, the workshop of Walking Memories</title>
+<meta name="robots" content="noindex">
 <meta name="description" content="How the artist's book Walking Memories is made: every version side by side, the steps from photograph to page, and the rules of the workshop.">
 <link rel="icon" href="assets/favicon.ico">
 <link rel="stylesheet" href="style.css">
@@ -32,14 +33,20 @@
 
 <section class="wide" aria-labelledby="t-versions">
   <h2 id="t-versions">Versions</h2>
-  <p class="intro">A published version is never replaced: a correction becomes a new version. All of them are drafts until v1.0.0.</p>
-  <dl class="dates">
-    <div><dt>First photograph online</dt><dd>19 July 2017</dd></div>
-    <div><dt>The book begins</dt><dd>2024</dd></div>
-    <div><dt>printlab begins</dt><dd>March 2026</dd></div>
-    <div><dt>This page was updated</dt><dd>{{UPDATED}}</dd></div>
-  </dl>
+  <p class="intro">A published version is never replaced: a correction becomes a new version. All of them are drafts until v1.0.0. This page was updated on {{UPDATED}}.</p>
   <ul class="versions">{{VERSIONS}}</ul>
+</section>
+
+<section class="wide" aria-labelledby="t-grew">
+  <h2 id="t-grew">How the book grew</h2>
+  <p class="intro">The first photograph went online on 19 July 2017. Four months later, a web page explained the walks. That page became this book, and the git history kept each step.</p>
+  <ol class="history">{{HISTORY}}</ol>
+  <figure class="growth">
+    <figcaption><strong>Words in the text, at the end of each month</strong> <span class="key"><i class="k1"></i>Web page</span> <span class="key"><i class="k2"></i>Book</span></figcaption>
+    <div class="plot" id="plot" tabindex="0" role="img" aria-label="Column chart. 312 words in November 2017, 609 in April 2022, 2,869 in June 2024, 6,321 in December 2026.">{{BARS}}</div>
+    <p id="read" class="read">Between 2017 and 2022 there is no copy of the page in this repository.</p>
+    <details><summary>Show the numbers</summary><div class="scroll"><table><thead><tr><th>Month</th><th>Words</th></tr></thead><tbody>{{TABLE}}</tbody></table></div></details>
+  </figure>
 </section>
 
 <section class="wide" aria-labelledby="t-made">

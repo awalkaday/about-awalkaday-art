@@ -71,3 +71,12 @@
   only.addEventListener('change', function () { sheet.classList.toggle('only', only.checked); });
   show(order[order.length - 1].v, true);
 })();
+
+// Words per month: point at a column, or use the arrow keys, to read it.
+(function () {
+  var plot = document.getElementById('plot'), read = document.getElementById('read'), rest = read.textContent, m = [].slice.call(plot.querySelectorAll('.m')), at = -1;
+  function set(i) { if (m[at]) m[at].classList.remove('on'); at = i; if (m[i]) { m[i].classList.add('on'); read.textContent = m[i].dataset.t + '.'; } else read.textContent = rest; }
+  plot.addEventListener('pointermove', function (e) { var i = m.findIndex(function (x) { var r = x.getBoundingClientRect(); return e.clientX >= r.left && e.clientX < r.right; }); if (i !== at) set(i); });
+  plot.addEventListener('pointerleave', function () { set(-1); }); plot.addEventListener('blur', function () { set(-1); });
+  plot.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { e.preventDefault(); set(at < 0 ? m.length - 1 : Math.max(0, Math.min(m.length - 1, at + d))); } });
+})();

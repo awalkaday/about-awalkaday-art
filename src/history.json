@@ -1,0 +1,44 @@
+[
+ {
+  "date": "17 November 2017",
+  "title": "A page of questions and answers",
+  "text": "A walk a day: what, when, why, how. The page is made in Belgrade, Namur, at 17:17, and has 312 words. The book prints it on pages 8 and 9.",
+  "link": "https://github.com/daqhris/daqhris.github.io/commit/80a18e2a08c1413ea8b4a26d1a86129624b8809f"
+ },
+ {
+  "date": "9 April 2022",
+  "title": "An About page for the gallery",
+  "text": "The page gets a repository of its own, in English, French and Chinese.",
+  "link": "https://github.com/awalkaday/about-awalkaday-art/commit/7660a21a32aa6c6b539beaf4b20c12c11fa4f148"
+ },
+ {
+  "date": "March 2024",
+  "title": "Answers become chapters",
+  "text": "The About page gains chapters, among them one on cameras and places and one on platforms and tools.",
+  "link": "https://github.com/awalkaday/about-awalkaday-art/commits/about/?since=2024-03-11&until=2024-03-18"
+ },
+ {
+  "date": "21 July 2024",
+  "title": "The page becomes a book",
+  "text": "The text moves from one web page to the chapters of an online book, written in GitBook. More than 880 edits follow there.",
+  "link": "https://github.com/awalkaday/about-awalkaday-art/commit/e61ca792b3c456fcd97d02c8a6a0af9574b71897"
+ },
+ {
+  "date": "18 November 2025",
+  "title": "The book gets its name",
+  "text": "Walking Memories.",
+  "link": "https://github.com/awalkaday/about-awalkaday-art/commit/7c2cc670205438f0ff60fba290e4bd61ee7043c7"
+ },
+ {
+  "date": "18 March 2026",
+  "title": "printlab opens",
+  "text": "The same text is laid out on square pages, to become a photobook.",
+  "link": "https://github.com/awalkaday/about-awalkaday-art/commit/a53052b66a9b835b00566ddcbff5b830658db60e"
+ },
+ {
+  "date": "19 December 2026",
+  "title": "The first PDF",
+  "text": "128 pages and all 263 photographs.",
+  "link": "https://github.com/awalkaday/about-awalkaday-art/releases/tag/v0.3.0"
+ }
+]

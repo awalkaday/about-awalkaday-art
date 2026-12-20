@@ -18,9 +18,19 @@ items = "".join(f'<li><span class="n">{x["v"]}</span><div><h3>{html.escape(x["ti
                 f'<a href="{REPO}/tag/{x["v"]}" aria-label="Notes of {x["v"]}">Notes</a></span></li>' for x in versions)
 when = subprocess.run(["git", "log", "-1", "--format=%cs"], cwd=R, capture_output=True, text=True).stdout.strip() or str(datetime.date.today())
 d = datetime.date.fromisoformat(when); updated = f"{d.day} {d:%B %Y}"          # the date of the last change, from git
+story = json.loads((S / "history.json").read_text("utf-8")); count = json.loads((S / "words.json").read_text("utf-8"))
+steps = "".join(f'<li><span class="d">{x["date"]}</span><h3><a href="{html.escape(x["link"])}">{html.escape(x["title"])}</a></h3><p>{html.escape(x["text"])}</p></li>' for x in story)
+def month(m): return f"{datetime.date(int(m[:4]), int(m[5:]), 1):%B %Y}"
+by = {m: (n, k) for m, n, k in count}; TOP = 7000
+bars = "".join(f'<span class="g" style="bottom:calc(1.7rem + var(--h) * {v / TOP:.4f})">{v:,}</span>' for v in (2000, 4000, 6000))
+for i in range(2017 * 12 + 10, int(count[-1][0][:4]) * 12 + int(count[-1][0][5:])):
+    m = f"{i // 12}-{i % 12 + 1:02d}"; n, k = by.get(m, (0, "none"))
+    year = f'<span class="y{" odd" if i // 12 % 2 else ""}">{i // 12}</span>' if i % 12 == 0 else ""
+    bars += f'<span class="m w-{k}" data-t="{month(m)}: {f"{n:,} words" if n else "no copy of the page in this repository"}">{year}' + (f'<b style="height:{n / TOP * 100:.2f}%"></b>' if n else "") + "</span>"
+table = "".join(f"<tr><td>{month(m)}</td><td>{n:,}</td></tr>" for m, n, k in count)
 def page(images):
     data = json.dumps({"versions": versions, "changes": changes, "images": images}, ensure_ascii=False).replace("</", "<\\/")
-    return (S / "index.html").read_text("utf-8").replace("{{VERSIONS}}", items).replace("{{UPDATED}}", updated).replace("{{DATA}}", data)
+    return (S / "index.html").read_text("utf-8").replace("{{VERSIONS}}", items).replace("{{UPDATED}}", updated).replace("{{HISTORY}}", steps).replace("{{BARS}}", bars).replace("{{TABLE}}", table).replace("{{DATA}}", data)
 
 shutil.rmtree(OUT, ignore_errors=True); OUT.mkdir()
 for d in ("assets", "fonts"): shutil.copytree(R / d, OUT / d)
