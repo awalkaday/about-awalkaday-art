@@ -5,7 +5,7 @@ title: "Cameras and Photo Editing"
 At the beginning of the travelogue on Western soil, between 2017 and 2018, a [**Xiaomi**](https://www.mi.com/global/about/) smartphone, acquired in Beijing around 2015, was the tool of choice for capturing and editing still images.
 
 <figure class="embed-media">
-  <img decoding="async" data-token="89" data-arweave="https://arweave.net/lt_hFp1beJB2ZMQBJa-r4c8R0kpEWgwmcX-lDePzUoE" src="/assets/photos/web/t0089-awalkaday-4-2018.jpg" srcset="/assets/photos/web/t0089-awalkaday-4-2018.jpg 800w, /assets/photos/t0089-awalkaday-4-2018.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 4-2018" loading="lazy">
+  <img decoding="async" data-token="89" data-arweave="https://arweave.net/lt_hFp1beJB2ZMQBJa-r4c8R0kpEWgwmcX-lDePzUoE" src="/assets/photos/web/t0089-awalkaday-4-2018.jpg" srcset="/assets/photos/web/t0089-awalkaday-4-2018.jpg 800w, /assets/photos/t0089-awalkaday-4-2018.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="A footbridge at night. Its wet surface shines under the lamps at the far end, between two curved railings." loading="lazy">
   <figcaption>awalkaday 4-2018</figcaption>
 </figure>
 
