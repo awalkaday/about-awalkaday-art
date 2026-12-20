@@ -79,7 +79,7 @@ Since day one, the photographer lacked rights to knock on doors of medical care 
 He faced recurring unemployment despite numerous skills. He walked — burning organic calories instead of emitting gas pollutants — and killed two birds with one stone: environmental virtue and economic necessity. In stark contrast with modern European cultural conventions, `awalkaday.art` stuck around neither as a state-sponsored artistic endeavor, nor as a brick-and-mortar art gallery.
 
 <figure class="embed-media">
-  <img data-token="51" data-arweave="https://arweave.net/WB8akAD3XwwJ-5QCWgH9k-4eaDNRctqmTzBH4hwLwyo" src="/assets/photos/t0051-awalkaday-184-2021.jpg" alt="awalkaday 184-2021" loading="lazy">
+  <img data-token="51" data-arweave="https://arweave.net/WB8akAD3XwwJ-5QCWgH9k-4eaDNRctqmTzBH4hwLwyo" src="/assets/photos/t0051-awalkaday-184-2021.jpg" alt="A damaged stone sculpture of soldiers, shoulder to shoulder, against a church wall. The face of one is broken away; helmets lie at their feet." loading="lazy">
   <figcaption>awalkaday 184-2021</figcaption>
 </figure>
 
