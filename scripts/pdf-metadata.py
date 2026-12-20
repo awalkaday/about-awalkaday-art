@@ -14,7 +14,7 @@ Finish the PDF Chromium produced: navigation, metadata and reading comfort.
   * PDF 1.7, compressed and linearised ("fast web view": the first page shows before the download ends).
 
 Tags (headings, figures with alternative text) come from make-pdf.js; pdf_structure.py repairs them.
-The file does not declare itself PDF/UA: the alternative texts are still names ("awalkaday 91-2022"), not descriptions.
+The file declares PDF/UA-1 (accessibility) only while every photograph has a description in _data/photo_alt.yml.
 Needs pikepdf (pip install pikepdf).
 """
 import argparse, csv, datetime as dt, html, io, re
@@ -34,6 +34,17 @@ KEYWORDS = ["artist's book", "photography", "walking", "Belgium", "exile", "Ethe
             "awalkaday", "daqhris", "Walking Memories"]
 INDEX_FIRST, INDEX_PAGE = 24, 30                       # photographs per page, as in _includes/visual-index.html
 QUIET = {"one-step-forward", "reading-guide"}           # their headings are layout, not chapters to jump to
+
+
+def photos_described():
+    """True when _data/photo_alt.yml describes every token of _data/tokens.csv."""
+    root = Path(__file__).resolve().parent.parent
+    texts = root / "_data" / "photo_alt.yml"
+    if not texts.exists():
+        return False
+    told = set(re.findall(r'(?m)^"(\d+)": "[^"]', texts.read_text(encoding="utf-8")))
+    with (root / "_data" / "tokens.csv").open(encoding="utf-8") as f:
+        return {row["token_id"] for row in csv.DictReader(f)} <= told
 
 
 def title_of(chapter):
@@ -163,6 +174,9 @@ def metadata(pdf, edition=""):
         m["xmp:MetadataDate"] = now.isoformat()
         if edition:
             m["xmpMM:VersionID"] = edition
+        if photos_described():
+            m.register_xml_namespace("http://www.aiim.org/pdfua/ns/id/", "pdfuaid")
+            m["pdfuaid:part"] = "1"
         m["xmpRights:Marked"] = "True"
         m["xmpRights:WebStatement"] = LICENCE
         m["{http://creativecommons.org/ns#}license"] = LICENCE

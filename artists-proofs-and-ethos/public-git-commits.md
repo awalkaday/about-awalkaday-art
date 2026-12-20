@@ -20,7 +20,7 @@ The creative process was treated as a series of iterative steps that rely on pub
 By improving upon the way that creators of works of art used to refine their [artist's proofs](https://en.wikipedia.org/wiki/Artist's_proof), the `awalkaday` project evolved incrementally by leaving behind an intact, public and historical trail of its development. This incremental [evolution](https://evolution.berkeley.edu/evolution-101/the-history-of-life-looking-at-the-patterns/trees-not-ladders/), documented by public `git` commits, mirrors evolutionary biology's principle about change occurring gradually to result in a traceable lineage and a fossil record.
 
 <figure class="embed-media">
-  <img decoding="async" data-token="246" data-arweave="https://arweave.net/FScX2aEcLOJZM2Rv0y_RJ75a_vR57qYMXY9FOYOiD58" src="/assets/photos/web/t0246-awalkaday-179-2022.jpg" srcset="/assets/photos/web/t0246-awalkaday-179-2022.jpg 800w, /assets/photos/t0246-awalkaday-179-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 179-2022" loading="lazy">
+  <img decoding="async" data-token="246" data-arweave="https://arweave.net/FScX2aEcLOJZM2Rv0y_RJ75a_vR57qYMXY9FOYOiD58" src="/assets/photos/web/t0246-awalkaday-179-2022.jpg" srcset="/assets/photos/web/t0246-awalkaday-179-2022.jpg 800w, /assets/photos/t0246-awalkaday-179-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="The front of a large Gothic church, seen through the gap between an ice cream van and its trailer. Two people cross the gap." loading="lazy">
 <figcaption>awalkaday 179-2022</figcaption></figure>
 
 <p align="center"></p>

@@ -213,7 +213,7 @@ Biennale (`daqhris.com/venice-biennale`).
 * **Sitemap and robots.** `jekyll-sitemap` writes `/sitemap.xml`; `robots.txt` is a template: it disallows `/impression/` (the print page is not a reading page) and names the sitemap only when `indexable` is true. `llms.txt` is a plain summary for language-model crawlers.
 * **Register as data.** `photographs.json` (all 263 photographs) is built from the register by `python3 scripts/build-jsonld.py`; re-run after the Postscript table changes.
 * **Icons and share image.** `python3 scripts/make-icons.py` and `python3 scripts/make-share-image.py` regenerate `assets/icons/*` and `assets/social/share-1200x630.png` (needs Pillow).
-* **PDF.** `make-pdf.js` writes a tagged PDF. `scripts/pdf-metadata.py` then gives it chapter bookmarks, facing pages with the cover alone, Info and XMP metadata (Dublin Core, rights, licence), page labels, the register as an attached CSV, and fast web view. `pdf.yml` adds a PDF/UA-1 report by veraPDF to the summary; it informs and never fails the build.
+* **PDF.** `make-pdf.js` writes a tagged PDF. `scripts/pdf-metadata.py` then gives it chapter bookmarks, facing pages with the cover alone, Info and XMP metadata (Dublin Core, rights, licence), page labels, the register as an attached CSV, and fast web view. `pdf.yml` adds a PDF/UA-1 report by veraPDF to the summary; it informs and never fails the build. The file declares PDF/UA-1 only while all photographs are described in `_data/photo_alt.yml`; a tool can check the structure, only people can judge the words.
 * **Not built locally.** Jekyll could not be installed where this was written, so the rendered `<head>` has not been seen. Open the live page's source after the first deploy.
 
 ## Releases
