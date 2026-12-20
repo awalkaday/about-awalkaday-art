@@ -12,7 +12,7 @@ Throughout months of unemployment, little to no free time was wasted away from e
 
 <div class="hint hint-info photo-note">
 
-<p><b>awalkaday 173-2021</b> → <em>An old cobbled road in Bastogne, shot from near ground level looking up toward sunlight breaking through clouds. The angle refuses to survey the territory. From down here, the road and the light are the same thing.</em></p>
+<p><b>awalkaday 173-2021</b> → <em>An old cobbled road in Namur, shot from near ground level looking up toward sunlight breaking through clouds. The angle refuses to survey the territory. From down here, the road and the light are the same thing.</em></p>
 
 </div>
 
