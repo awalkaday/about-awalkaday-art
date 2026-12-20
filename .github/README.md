@@ -93,6 +93,11 @@ Print should stay recognisable next to the web pages.
 made by `scripts/mono.py` from the colour originals, which stay unchanged. The 263 photographs are never converted.
 `python3 scripts/mono.py --pdf out.pdf` lists pages that still show colour; `pdf.yml` reports it.
 
+**Two voices.** *Descriptions* are heard by people who do not see the photograph and stay invisible on the page: `_data/photo_alt.yml`,
+by token, put in place by `scripts/photo-alt.py`. *Notes* are printed, carry what the artist remembers, and are agreed with him word by word. To set a note beside the
+text, wrap the photograph and the note in `<div class="inset-note">` (see `_chapters/artist-profiling-inception.md`);
+where the page has no room under the picture, leave out the caption and put the note right after the figure (see `_chapters/mobile-studio-gaming.md`).
+
 **Three tones.** White is what was seen (photographs, story). Grey, the cover's, is the structure: covers, inner covers
 (`inner-cover.html`, the figure from the contract's source code) and part pages (`class="chapter part"`). Black is one
 the moment when life is interrupted, in two places only: the message from the squat with the burned room (page 60, class

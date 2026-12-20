@@ -1429,3 +1429,9 @@ pre {
   margin: 4mm 0 0 4mm;
   font-family: var(--font-mono); font-size: 7.5pt; line-height: 1.5; text-align: left; color: var(--color-rule);
 }
+
+/* A photograph with its note, beside the text like the other insets. */
+.inset-note { float: right; clear: right; width: 64mm; margin: 1mm 0 4mm 6mm; break-inside: avoid; }
+.inset-note figure { margin: 0; }
+.inset-note figure img { display: block; width: 100%; max-width: none; max-height: none; margin: 0; }
+.inset-note .hint { margin: 0; }

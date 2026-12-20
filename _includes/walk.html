@@ -8,6 +8,6 @@
 <div class="walk-page{% if page == 0 %} on-left{% endif %}">{% if page == 0 %}<p class="walk-title"><b>{{ include.title }}</b> {{ include.dates }}</p>{% endif %}
 {%- for t in list offset: from limit: 4 -%}
 {%- assign p = site.data.tokens | where: "token_id", t | first -%}
-<figure class="q{{ forloop.index }}" data-token="{{ t }}"><img src="{% include photo-src.html token=t %}" alt="{{ p.name }}"><figcaption>{{ p.name | remove: "awalkaday " | replace: "-", "–" }}</figcaption></figure>
+<figure class="q{{ forloop.index }}" data-token="{{ t }}"><img src="{% include photo-src.html token=t %}" alt="{{ site.data.photo_alt[t] | default: p.name | escape }}"><figcaption>{{ p.name | remove: "awalkaday " | replace: "-", "–" }}</figcaption></figure>
 {%- endfor -%}</div>
 {% endfor -%}

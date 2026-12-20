@@ -16,6 +16,8 @@ Full guide: `.github/README.md`. Read only the section you need.
 - Three tones, each with a meaning: white (photographs, story), cover grey (covers, parts), black (life interrupted: page 60 and the pause before Project Inception, nowhere else).
 - Print must stay recognisable next to the web version. Notes: black line, "→", grey label (a lighter grey than the covers), photo name in bold and printed once.
 - No colour, in print and on the web: pictures outside the series use grey copies from `assets/mono/` (`scripts/mono.py`). Never convert the 263.
+- Spoken descriptions (alt text) live in `_data/photo_alt.yml`, by token; after a change run `python3 scripts/photo-alt.py`. Describe what can be seen, plainly, without comment. Never invent a memory or a feeling; name a place only when the artist names it. For a photograph placed in a chapter, read the sentence beside it first: the placement is deliberate.
+- Printed notes (`photo-note`) are written together with the artist: propose the text, and print it only after he agrees.
 - Photographs are shown whole: never cropped, retouched or enlarged beyond their size. Token ID is the key, not the photo name.
 - `README.md` and `SUMMARY.md` belong to GitBook. Do not edit them here.
 - Never re-run `scripts/archive/` or `scripts/remigrate-from-book.py`.

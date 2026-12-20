@@ -330,6 +330,8 @@ def main():
         row = manifest.get(tx, {"arweave_txid": tx})
         row["arweave_url"] = info["url"]
         tid = overrides.get(tx)
+        if tid is None and row.get("token_id"):      # settled before; the alt text may now be a description, not the name
+            tid = type(next(iter(register)))(row["token_id"])
         if tid is None:
             cands = {t for alt in info["alts"] for t in by_title.get(alt, [])}
             if len(cands) == 1:

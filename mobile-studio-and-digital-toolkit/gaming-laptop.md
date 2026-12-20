@@ -24,9 +24,12 @@ A second-hand lightweight laptop — made by an American enterprise esteemed for
 
 The gamer friend of African origin had been hosting a first birthday party on Belgian soil, gathering `daqhris` and other fresh off the boat friends, when `A WALK≡A DAY` commits and intentions were initially encoded on a public webpage, from a corner of a dorm room party, in the cold days of [November 2017](https://github.com/daqhris/daqhris.github.io/commit/80a18e2a08c1413ea8b4a26d1a86129624b8809f#diff-4f167c64a65a03a4e373ec9069f3899d550708ddb9e77a3908246068cde7ac70).
 
-<figure class="embed-media">
-  <img decoding="async" data-token="108" data-arweave="https://arweave.net/8FU-mhjYjLfvf3eWMYiJIx60YeKUbtx7x8Qf2O4bRL0" src="/assets/photos/web/t0108-awalkaday-328-2017.jpg" srcset="/assets/photos/web/t0108-awalkaday-328-2017.jpg 800w, /assets/photos/t0108-awalkaday-328-2017.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 328-2017" loading="lazy">
-  <figcaption>awalkaday 328-2017</figcaption>
-</figure>
+<figure class="embed-media labelled"><img decoding="async" data-token="108" data-arweave="https://arweave.net/8FU-mhjYjLfvf3eWMYiJIx60YeKUbtx7x8Qf2O4bRL0" src="/assets/photos/web/t0108-awalkaday-328-2017.jpg" srcset="/assets/photos/web/t0108-awalkaday-328-2017.jpg 800w, /assets/photos/t0108-awalkaday-328-2017.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="A house in pale plaster and brick on a sloping street, with a dark box-shaped room jutting from its roof. A car is parked in front." loading="lazy"></figure>
+
+<div class="hint hint-info photo-note">
+
+<p><b>awalkaday 328-2017</b> → <em>A house on the uphill road out of Namur. They passed it on foot at night, from the city centre back to the camp: small shared rooms, in the former offices of a barracks. The party was there, not here.</em></p>
+
+</div>
 
 It's worth pointing out that most of the creative tools and works were more than once rescued, recovered or revived thanks to pieces of computer software, **`linux`** & **`git`**, brought to life by a Finnish-born American [inventor](https://github.com/torvalds) who walks when working.

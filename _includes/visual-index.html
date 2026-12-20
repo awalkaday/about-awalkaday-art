@@ -9,6 +9,7 @@
 {%- assign place_in_page = n | minus: 25 | modulo: 30 -%}
 {%- if n == 1 -%}<div class="index-page first">{%- endif -%}
 {%- if n > 24 and place_in_page == 0 -%}</div><div class="index-page">{%- endif -%}
+{%- assign id = p.token_id | append: "" -%}
 {%- capture token_url -%}https://manifold.xyz/@daqhris/contract/1785897200/{{ p.token_id }}{%- endcapture -%}
-<figure><a href="{{ token_url }}"><img src="/assets/photos/index/{{ p.token_id }}.jpg" alt="{{ p.name }}"></a><figcaption><span><a href="{{ token_url }}"><b>{{ p.name | remove: "awalkaday " | replace: "-", "–" }}</b></a> <i>{{ p.token_id }}</i></span>{% if p.instagram %}<a href="{{ p.instagram }}">{{ p.date | date: "%-d %b %Y" }}</a>{% else %}{{ p.date | date: "%-d %b %Y" }}{% endif %}<br>{{ p.location | remove: ", Belgium" }}</figcaption></figure>
+<figure><a href="{{ token_url }}"><img src="/assets/photos/index/{{ p.token_id }}.jpg" alt="{{ site.data.photo_alt[id] | default: p.name | escape }}"></a><figcaption><span><a href="{{ token_url }}"><b>{{ p.name | remove: "awalkaday " | replace: "-", "–" }}</b></a> <i>{{ p.token_id }}</i></span>{% if p.instagram %}<a href="{{ p.instagram }}">{{ p.date | date: "%-d %b %Y" }}</a>{% else %}{{ p.date | date: "%-d %b %Y" }}{% endif %}<br>{{ p.location | remove: ", Belgium" }}</figcaption></figure>
 {%- endfor -%}</div>
