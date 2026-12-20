@@ -26,13 +26,13 @@ _Until the activation of its author's human ID._
 
 <p>If you remix, transform or build upon the material, you may not distribute the modified material. You must give appropriate credit to the author, provide copies of the CC BY-NC-ND 4.0 and EUPL-1.2 licenses, and indicate whether any modifications have been made. You are free to share, copy, download and redistribute the material in its original medium or format.</p>
 
-<p>Its legal rights shall be governed by <a href="https://www.wipo.int/wipolex/en/text/125254">Belgian law</a>, as the licensor has no affiliation with another Member State of the European Union. The 'right of the soil' (&#x69;n latin, jus soli) applies to this book, without prejudice to the ethical virtues of <a href="#public-licensing">public licensing</a>. The moral right of the author has been asserted.</p>
+<p>Its legal rights shall be governed by <a href="https://www.wipo.int/wipolex/en/text/125254">Belgian law</a>, as the licensor has no affiliation with another Member State of the European Union. The 'right of the soil' (&#x69;n Latin, jus soli) applies to this book, without prejudice to the ethical virtues of <a href="#public-licensing">public licensing</a>. The moral right of the author has been asserted.</p>
 
 </div>
 
 ### Online Shop
 
-If this book has moved you, the photographs that sparked it are available as collectible tokens. Each token preserves a visual proof that someone walked, observed, and documented a human life that did not vanish in our collective memory. Your collection supports the artist and keeps his artworks alive.
+If this book has moved you, the photographs that sparked it are available as collectible tokens. Each token preserves a visual proof that someone walked, observed, and documented a human life that did not vanish from our collective memory. Your collection supports the artist and keeps his artworks alive.
 
 <div class="embed-link">
   <a href="https://collect.awalkaday.art" rel="noopener" target="_blank">collect.awalkaday.art

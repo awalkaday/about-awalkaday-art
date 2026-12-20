@@ -9,7 +9,7 @@ The visual art practice, reinforced by web surfing, began in [July 2017](https:/
 The first and last photographs, preserved in the collection on the blockchain, appeared online respectively in [November 2017](https://www.instagram.com/p/BbXjDXsH22K) and [September 2022](https://www.instagram.com/p/CidZs2BDRMz).
 
 <div class="embed-link">
-  <a href="https://www.instagram.com/p/BbXjDXsH22K/" rel="noopener" target="_blank">The oldest photo in the blockchain series was posted on Instagram during his birthday in Nov 2017. Its original version was lost; but a copy was recovered, named and minted in the first quarter of 2023. Same recovery story for all tokenized photos of the first two years.</a>
+  <a href="https://www.instagram.com/p/BbXjDXsH22K/" rel="noopener" target="_blank">The oldest photo in the blockchain series was posted on Instagram on his birthday in Nov 2017. Its original version was lost; but a copy was recovered, named and minted in the first quarter of 2023. Same recovery story for all tokenized photos of the first two years.</a>
 </div>
 
 The Internet domain **awalkaday.art** was officially registered in [May 2021](https://whois.gandi.net/en/results?search=awalkaday.art).
@@ -22,7 +22,7 @@ One year later, a meaningful milestone was reached when selected photographs gra
 
 As of [September 2023](https://x.com/awalkadayart/status/1703776310252736941?s=20), the `awalkaday.art` [**smart contract**](https://etherscan.io/address/0xe31801c2e58b151c3ded2cb29da56147b7f27eb1) and its [contract deployer](https://etherscan.io/address/0xb5ee030c71e76c3e03b2a8d425dbb9b395037c82) are labeled by a major search engine and browser for blockchain data, [Etherscan](https://etherscan.io/address/0xE31801C2E58b151C3deD2cB29dA56147b7f27eB1).
 
-A congratulatory message citing the virtual exhibition hall of the photo series was posted by the [.ART web domains registry](https://art.art/) on two social media networks in [February](https://x.com/Art_Domains/status/1755917791658418315?s=20) [2024](https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MjM4NDY5NjU2MjEwMzQz?story_media_id=3301932341141746093_5749556061\&igsh=MXVzbXJ0cmo4ZTByMQ==).
+A congratulatory message citing the virtual exhibition hall of the photo series was posted by the [.ART web domains registry](https://art.art/) on two social media networks in [February](https://x.com/Art_Domains/status/1755917791658418315?s=20) [2024](https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MjM4NDY5NjU2MjEwMzQz?story_media_id=3301932341141746093_5749556061&igsh=MXVzbXJ0cmo4ZTByMQ==).
 
 <div class="embed-link">
   <a href="https://www.instagram.com/walk.day/p/CkWOfX2DCPU/" rel="noopener" target="_blank">The final photo of Oct 2022 on Instagram. Its original file plus 4 others of that October were lost and not preserved on Ethereum.</a>

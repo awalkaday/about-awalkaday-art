@@ -5,7 +5,7 @@
 [Instagram](https://instagram.com/) enables users to showcase their creativity and to connect by affinity to imagery and visual storytelling.
 
 <div class="embed-link">
-  <a href="https://www.instagram.com/walk.day/" rel="noopener" target="_blank"></a>
+  <a href="https://www.instagram.com/walk.day/" rel="noopener" target="_blank">instagram.com</a>
 </div>
 
 The monochrome photographs were originally posted on Instagram by [@walk.day](https://www.instagram.com/walk.day/) (managed by [@iamdaqhris](https://www.instagram.com/iamdaqhris/)), on an almost daily basis, continuously for years. Each photograph is accompanied by its city location and a timestamp.

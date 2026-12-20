@@ -14,7 +14,7 @@ This project was born in my spare time, developed independently in the open, and
 
 The project's lines of code first appeared online in [November 2017](https://github.com/daqhris/daqhris.github.io/commit/80a18e2a08c1413ea8b4a26d1a86129624b8809f), four months after the summer debut of walking and photographing. Since the beginning, the creative process unfolded intuitively, leisurely, or swiftly, from time to time, offline or online. Until it was terminated with an emphasis on narrative writing, visual storytelling retrospectively, artist's book formatting, and public timestamps.
 
-Below is the HTML code of a Frequently Asked Questions webpage, preserved exactly as written. Note the optimistic "5 year lifespan" — the `A Walk, A Day` art project ultimately spanned eight years. The project outlived its intended lifespan because survival itself kept being deferred — each asylum appeal extending the legal limbo that sustained the walking practice.
+Below is the HTML code of a Frequently Asked Questions webpage, preserved exactly as written. Note the optimistic lifespan of "5 years" — the `A Walk, A Day` art project ultimately spanned eight years. The project outlived its intended lifespan because survival itself kept being deferred — each asylum appeal extending the legal limbo that sustained the walking practice.
 
 <div class="embed-link">
   <a href="https://github.com/daqhris/daqhris.github.io/commit/80a18e2a08c1413ea8b4a26d1a86129624b8809f" rel="noopener" target="_blank">github.com</a>
@@ -115,21 +115,21 @@ For an accurate time-stamped record of the book's drafts, or an analysis of my p
 
 </div>
 
-* *i-Protection: Eight years of walks compress years of financial precarity, rejection letters, awareness of being the 'other' in public space, threat attack mitigation, exile's social isolation, zero employment contract, healthcare access denial, power-abusers retribution, homelessness, hypervigilance, uncertain future, etc. First person requires reliving. Third person allows recording.*&#x20;
+* *i-Protection: Eight years of walks compress years of financial precarity, rejection letters, awareness of being the 'other' in public space, threat attack mitigation, exile's social isolation, zero employment contract, healthcare access denial, power-abusers' retribution, homelessness, hypervigilance, uncertain future, etc. First person requires reliving. Third person allows recording.*&#x20;
 * *Objectivity Under Scrutiny: As an immigrant whose belonging rights are a subject of recurring debates, my subjective testimony is often suspect, silenced or surveilled. Immigration 'interviews' were tainted by a hostile assumption of faking suffering for sympathy gain. Third person borrows the authority of the binary archive spread around third-party networks that don't ask to be believed; they simply are.* &#x20;
 * *Archival Consciousness: Though forced to interrupt studies in computer engineering, I built an infrastructure for my artworks to reach all ports of the cybernetic universe on digital rails. This work is designed to outlive me across long-lasting and neutral systems, such as decentralized storage. These computing systems speak in third person. I match their voice.* &#x20;
 * *Memory's Limitations: I cannot reliably recall all memories or resurface all snapshots. Some periods are fragmentary, obscured by trauma or time. Photographs and timestamps contribute what memory cannot naturally. Third person acknowledges this gap between experience and evidence.*
 
 <div class="hint hint-info">
 
-<em>The artist book's literary, cultural, political precedents which are colored by resembling stylistic traits are:</em>&#x20;
+<em>The literary, cultural, political precedents of this artist's book, which are colored by resembling stylistic traits, are:</em>&#x20;
 
 </div>
 
-* _**Julius Caesar** wrote **"Commentarii"** about his military campaigns in third person (self-documentation and self-mythologizing). Centuries later, **Charles de Gaulle** followed suit, **"Mémoires de guerre"**. **Henry Adams** wrote **"The Education of Henry Adams"** in third person to examine himself as case study, objectified for analysis._&#x20;
+* _**Julius Caesar** wrote **"Commentarii"** about his military campaigns in third person (self-documentation and self-mythologizing). Centuries later, **Charles de Gaulle** followed suit with **"Mémoires de guerre"**. **Henry Adams** wrote **"The Education of Henry Adams"** in third person to examine himself as case study, objectified for analysis._&#x20;
 * _**W.G. Sebald**'s narrators observe themselves observing, creating dreamlike distance._&#x20;
 * _**Gertrude Stein** ventriloquized herself through **'Alice B. Toklas'**._&#x20;
-* <em><strong>W.E.B. Du Bois</strong>'s 'double consciousness': the necessity of seeing oneself through the gaze of systems that mark you as</em> other<em>. As an African exiled in Europe, I exist in this dual consciousness — my lived experience and the bureaucratic third-person that defines my (non-)status.</em>
+* <em><strong>W.E.B. Du Bois</strong>'s 'double consciousness': the necessity of seeing oneself through the gaze of systems that mark you as</em> other<em>. As an African exiled in Europe, I exist in this dual consciousness — my lived experience and the bureaucratic third person that defines my (non-)status.</em>
 * _**Afrofuturism**'s archival urgency: the practice of creating permanent records when dominant systems erase or distort one's existence._&#x20;
 
 <div class="hint hint-info">

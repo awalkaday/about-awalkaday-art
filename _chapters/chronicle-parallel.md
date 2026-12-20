@@ -1,6 +1,6 @@
 # Parallel Pathways
 
-The `awalkaday` photo collection evolved since its launch along two pathways that the photographer rarely named as such, because naming them would have required seeing them both at once — and survival, as a daily practice, does not permit that kind of distance.
+The `awalkaday` photo collection has evolved since its launch along two pathways that the photographer rarely named as such, because naming them would have required seeing them both at once — and survival, as a daily practice, does not permit that kind of distance.
 
 The first pathway was artistic: walks taken, photographs made, code committed, tokens minted, galleries built. The second pathway was legal: forms filed, interviews endured, appeals submitted, decisions absorbed, silences waited through. Both pathways demanded proofs of documentation — pieces of evidence about a life genuinely immersed in Belgian landscapes. The art practice produced that evidence without knowing it was needed. The asylum procedure consumed it without knowing it existed.
 

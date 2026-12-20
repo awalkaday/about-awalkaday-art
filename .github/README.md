@@ -65,6 +65,8 @@ Re-render: `mmdc -i docs/flow.mmd -o docs/flow.svg`.</sub>
 * **How many?** 263, checked on 2026-12-19 against Ethereum and Arweave: 263 tokens, 263 different pictures, no clones.
   Five names are used by two *different* photographs each, so write the token ID when it matters. `_data/tokens.csv` holds
   every token's name, date, place, season, gallery file and SHA-256; rebuild it with `scripts/token-ledger.py`.
+  It keeps the season recorded in each token; for tokens 115, 253 and 254 that season does not match the date,
+  and the Catalogue's season table counts them by date.
 
 ### Photobook pages (print)
 

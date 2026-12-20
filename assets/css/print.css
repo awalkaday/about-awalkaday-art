@@ -840,7 +840,6 @@ pre {
   border: 0.5pt solid var(--color-muted);
   padding: 3mm;
   overflow-wrap: anywhere;      /* FIX #8: break long tokens */
-  word-break: break-all;        /* FIX #8: last-resort for hex hashes */
   white-space: pre-wrap;
   max-width: 100%;              /* FIX #8: prevent margin bleed */
   break-inside: auto;           /* FIX #8: allow page splits on tall blocks */
@@ -1309,6 +1308,9 @@ pre {
 /* the signed message of the Appendix ends on its own page */
 #appendix pre { line-height: 1.36; padding: 2.5mm; }
 #appendix pre code { font-size: 6.6pt; }
+/* its signature is a block of its own: a block cut by the page lost the line "BEGIN PGP SIGNATURE" */
+/* the fifteen ingredients stay together, on the page after their title */
+#artist-profiling-inception ol { page-break-before: always; break-before: page; }
 /* a short quoted message is not cut in two */
 #evolution-twitter pre { break-inside: avoid; page-break-inside: avoid; }
 #chronicle-internet h1 { margin-bottom: 5mm; }

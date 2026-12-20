@@ -11,7 +11,7 @@ The monochromatic scenes document sightings of eye-catching real-life environmen
   <figcaption>awalkaday 359-2021</figcaption>
 </figure>
 
-These photographs were captured during walks through the streets and alleyways of [Flanders](https://www.visitflanders.com/en), [Wallonia](https://visitwallonia.be/), and [Brussels](https://www.visit.brussels/) regions. The photographic process was stretched in duration to six years, [2017](https://www.instagram.com/p/BWvILEmAPcy/)-[2018](https://www.instagram.com/p/Bd1VmXvHDSj/) and [2021](https://www.instagram.com/p/CPoPiLpAlG0/)-[2022](https://www.instagram.com/p/CkWOfX2DCPU/), tied up by a gap of two blank years in-between.
+These photographs were captured during walks through the streets and alleyways of [Flanders](https://www.visitflanders.com/en), [Wallonia](https://visitwallonia.be/), and [Brussels](https://www.visit.brussels/) regions. The photographic process was stretched in duration to six years, [2017](https://www.instagram.com/p/BWvILEmAPcy/)-[2018](https://www.instagram.com/p/Bd1VmXvHDSj/) and [2021](https://www.instagram.com/p/CPoPiLpAlG0/)-[2022](https://www.instagram.com/p/CkWOfX2DCPU/), tied up by a gap of two blank years in between.
 
 In 2020, traveling on foot became a grounding habit following the outbreak of a global pandemic. Therefore, the artist resumed his leisure activity, and morphed it into a **therapeutic mobile quest**.
 

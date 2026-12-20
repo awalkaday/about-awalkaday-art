@@ -49,3 +49,4 @@ python3 scripts/contact-sheets.py /tmp/out.pdf /tmp/sheets     # look at the pag
 - Keep selectors with `target-counter()` plain: with `:has()` the render never finishes.
 - Do not scope forced page breaks to `<body>` classes; they are dropped silently.
 - Chained `break-*: avoid` rules push whole blocks to the next page. After any change, compare page counts and sheets.
+- A code block cut by a page break can lose a line (it happened to "BEGIN PGP SIGNATURE"). Split long blocks at a blank line.
