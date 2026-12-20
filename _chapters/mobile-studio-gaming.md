@@ -23,7 +23,7 @@ A second-hand lightweight laptop — made by an American enterprise esteemed for
 The gamer friend of African origin had been hosting a first birthday party on Belgian soil, gathering `daqhris` and other fresh off the boat friends, when `A WALK≡A DAY` commits and intentions were initially encoded on a public webpage, from a corner of a dorm room party, in the cold days of [November 2017](https://github.com/daqhris/daqhris.github.io/commit/80a18e2a08c1413ea8b4a26d1a86129624b8809f#diff-4f167c64a65a03a4e373ec9069f3899d550708ddb9e77a3908246068cde7ac70).
 
 <figure class="embed-media">
-  <img data-token="108" data-arweave="https://arweave.net/8FU-mhjYjLfvf3eWMYiJIx60YeKUbtx7x8Qf2O4bRL0" src="/assets/photos/t0108-awalkaday-328-2017.jpg" alt="awalkaday 328-2017" loading="lazy">
+  <img data-token="108" data-arweave="https://arweave.net/8FU-mhjYjLfvf3eWMYiJIx60YeKUbtx7x8Qf2O4bRL0" src="/assets/photos/t0108-awalkaday-328-2017.jpg" alt="A house of pale plaster and brick on a sloping street. A dark box-shaped room juts from its roof, as if it belonged to another house." loading="lazy">
   <figcaption>awalkaday 328-2017</figcaption>
 </figure>
 

@@ -12,4 +12,4 @@ The monochrome photographs were originally posted on Instagram by [@walk.day](ht
 
 In total, 454 photographs have been showcased on Instagram. They all carry the hashtag [#awalkaday](https://www.instagram.com/explore/tags/awalkaday/), as envisioned in summer 2017. This has been consistent all the way back to the first social media post.
 
-<figure class="embed-media sized" style="--w: 60mm"><img data-token="100" src="/assets/photos/t0100-awalkaday-351-2017.jpg" alt="awalkaday 351-2017" loading="lazy"><figcaption>awalkaday 351-2017</figcaption></figure>
+<figure class="embed-media sized" style="--w: 60mm"><img data-token="100" src="/assets/photos/t0100-awalkaday-351-2017.jpg" alt="A shopping street full of people, behind a tall bare tree and an empty bench. A board advertises donuts." loading="lazy"><figcaption>awalkaday 351-2017</figcaption></figure>
