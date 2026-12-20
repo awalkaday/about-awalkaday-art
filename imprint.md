@@ -3,7 +3,7 @@
 ### Public Licensing
 
 **ISBN**: [▬▬▬ ▬ ▬▬ ▬▬▬▬▬▬ ▬](https://en.wikipedia.org/wiki/ISBN) \
-&#xNAN;_&#x54;his book ID is absent from the_ [_Royal Library_](https://en.wikipedia.org/wiki/Royal_Library_of_Belgium)_,_\
+_This book ID is absent from the_ [_Royal Library_](https://en.wikipedia.org/wiki/Royal_Library_of_Belgium)_,_\
 _Until the activation of its author's human ID._
 
 **Photos,** **Writings**: [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en)\
