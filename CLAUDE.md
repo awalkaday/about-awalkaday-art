@@ -7,7 +7,7 @@ Full guide: `.github/README.md`. Read only the section you need.
 - The edition is a **screen-first PDF**. A printed book comes later.
 - `book` (GitBook) is the master for wording. `printlab` is ahead of it for now, and its changes may be fed back by hand.
   Print-only wording is experimental until the final edition.
-- Roadmap, one small pull request per step: repairs (v0.1.0), text (v0.2.0), photobook layout (v0.3.0), web pages (v0.4.0), final (v1.0.0).
+- Roadmap, one small pull request per step: repairs (v0.1.0), text (v0.2.0), photobook layout (v0.3.0), web pages (v0.4.0), descriptions and notes (v0.5.0), final (v1.0.0).
 - All 263 photographs should eventually appear: full pages, between chapters, or in a visual index.
 
 ## Rules
