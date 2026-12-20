@@ -15,7 +15,7 @@ In Cloudflare: Rules > Redirect Rules > Create. The `book` record must stay prox
 Every chapter address is the same on both sites, so old links arrive at the right page. Delete the rule on moving day.
 
 ## Before the day
-- [ ] GitHub: verify `awalkaday.art` for the organization (organization Settings > Pages > Add a domain), with the TXT record it asks for in Cloudflare. Keep the record. Nobody else can then claim a subdomain while it changes hands. This can be done at any time.
+- [x] GitHub: `awalkaday.art` is verified for the organization, so nobody else can claim a subdomain while it changes hands. Keep the TXT record `_github-pages-challenge-awalkaday` in Cloudflare.
 - [ ] The workshop site for printlab is ready in its own repository, without a custom domain yet.
 - [ ] A pull request is ready with: `url` in `_config.yml`, `CNAME`, `CITATION.cff`, `indexable: true`, `photographs.json`, the addresses on the covers and in the chapters.
 - [ ] Every GitBook page address answers on this site, and so does `/llms-full.txt`.
