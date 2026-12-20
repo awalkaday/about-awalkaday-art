@@ -37,7 +37,7 @@ On the torturous path to confining the multilingual man for five, then stretched
 <figure><img src="https://sd55vpc7xirkafqt6l42hrsiafn5kqkvdbliclrpomelxemu5opa.arweave.net/kPvavF-6IqAWE_L5o8ZIAVvVQVUYVoEuL3MIu5GU654" alt="awalkaday 59-2022"><figcaption><p><strong>awalkaday 59-2022</strong></p></figcaption></figure>
 
 {% hint style="info" icon="image-stack" %}
-<p align="center"><em><code>awalkaday 59-2022</code></em> → <em>From inside a tunnel, a pedestrian underpass in Namur, everything points toward the opening at the far end. One figure near the light, barely visible. The list above has just ended. The geometry here has only one direction.</em></p>
+<p align="center"><em><code>awalkaday 59-2022</code></em> → <em>From inside a tunnel, a pedestrian underpass in Namur, everything points toward the opening at the far end. One figure near the light, barely visible. Looked at closely, it is a lamp post. The list above has just ended. The geometry here has only one direction.</em></p>
 {% endhint %}
 
 ### Humanitarian Camp 'Belgrade'
@@ -49,6 +49,10 @@ To combat prolonged boredom and physical inactivity, an idea sparkled in his min
 {% embed url="https://aqdko2gvdb5swcvmv5fefjh2nvqay2jo25zaraa4e7gzvtmhqvra.arweave.net/BAanaNUYeysKrK9KQqT6bWAMaS7XcgiAHCfNms2HhWI" %}
 **awalkaday 344-2017**
 {% endembed %}
+
+{% hint style="info" icon="image-stack" %}
+<p align="center"><em><code>awalkaday 344-2017</code></em> → <em>Snow on the Red Cross camp of Belgrade, near Namur. Tyre tracks leave the frame; nobody is in it. A few weeks later, the phone of those walks was stolen here. By then, the picture was already elsewhere.</em></p>
+{% endhint %}
 
 Using rudimentary photographic equipment and online public platforms, coupled with an open-source digital toolbox, he has visually documented a years-long journey that artfully depicts outdoor walks in exile, and logs publicly footprints around a non-native land.
 
@@ -64,11 +68,27 @@ Until the day his exhausted mind and hypervigilant body gave an incorrect locati
 
 After half a year of posting on [Instagram](../evolution-of-a-trek-on-platforms/instagram.md) and coding on [GitHub](../evolution-of-a-trek-on-platforms/github.md) — from the second continent he had discovered in his lifetime — the mission was abruptly halted. His laptop crashed; his smartphone was stolen. Both losses occurred within the refugee camp enclosure in Francophone Belgium, at the start of 2018.
 
-Three years later, during the season of blooming lush gardens in 2020, the photographic odyssey relaunched. Funded by earnings from a painting job, the lonely photo walks were ran from an attic room in Bastogne — near the Belgian-Luxembourg border — until the season of dry skin shivering in 2022.&#x20;
+Three years later, during the season of blooming lush gardens in 2021, the photographic odyssey relaunched. Funded by earnings from a painting job, the lonely photo walks were run from an attic room in Bastogne — near the Belgian-Luxembourg border — until the season of dry skin shivering in 2022.&#x20;
 
 {% embed url="https://arweave.net/HZUJofLsOWTGYRYAOMzbtKN7Ad0jMmtDlg4HDgT5Vp8" %}
 **awalkaday 40-2022**
 {% endembed %}
+
+{% embed url="https://cfj7jngyewbwzyx6sog6d7ybicbglpr3idftmqeapmrkrdfufyca.arweave.net/EVP0tNglg2zi_pON4f8BQIJlvjtAyzZAgHsiqIy0LgQ" %}
+**awalkaday 12-2018**
+{% endembed %}
+
+{% hint style="info" icon="image-stack" %}
+<p align="center"><em><code>awalkaday 12-2018</code></em> → <em>A square lit as if for judgement day. He passed it on foot or by bicycle, uphill, in rain or frost, racing to reach the camp before dinner closed. Exams were near, with no ID to sign for them. Days or weeks later, the lights went down.</em></p>
+{% endhint %}
+
+{% embed url="https://arweave.net/Fx6zEbMS-c4nYQBYIONhNKzjLYNigiPDdrl0kaJBEcM" %}
+**awalkaday 153-2021**
+{% endembed %}
+
+{% hint style="info" icon="image-stack" %}
+<p align="center"><em><code>awalkaday 153-2021</code></em> → <em>A favourite stop on the walking trails of Bastogne, for a picnic with oneself: fresh air, passing clouds, the sound of a river. Here, the shelved project nudged him to begin again.</em></p>
+{% endhint %}
 
 ### The Long Endurance
 
@@ -84,7 +104,7 @@ One question strolled through his mind, circling the nervous pathways during eve
 
 A question answered intuitively by Chronos, the Greco-Roman God of Time: “_Fear not. Time will tell._” And then, quieter, the Catholic God whispered telepathically one word — a Hebrew loanword naturalized through Greek to Latin — to his inner ear: “_Amen._” \
 \
-In the spring of 2024, the photographic tool rung like some years ago, as if it were imitating a Church bell, to notify of the State's final, unappealable, and negative decision. His handheld computer sounded as ding-dong memories from past years of remote intrusions. Weeks later, phone calls rushed in, then were unanswered intuitively. However, the pace of outdoor walks was increased to donate to the Red Cross his body's lifesaving liquids one year later — in the spring of 2025.&#x20;
+In the spring of 2024, the photographic tool rang like some years ago, as if it were imitating a Church bell, to notify of the State's final, unappealable, and negative decision. His handheld computer sounded as ding-dong memories from past years of remote intrusions. Weeks later, phone calls rushed in, then were unanswered intuitively. However, the pace of outdoor walks was increased to donate to the Red Cross his body's lifesaving liquids one year later — in the spring of 2025.&#x20;
 
 The Englishmen's adage “_a walk a day keeps the doctor away_” ceased to be true for the photographer, eight years post-conception of the project, by the grace of a Belgian network of caring women: a doctor, an ex-girlfriend, an anthropologist, a retired nurse, a public agent, a filmmaker, scientists, artists, etc.&#x20;
 

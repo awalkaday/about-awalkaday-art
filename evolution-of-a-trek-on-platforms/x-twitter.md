@@ -30,7 +30,7 @@ Since December 2022, I'm stuck trying to be productive and creative while living
 ```
 {% endcode %}
 
-<div data-with-frame="true"><figure><img src="https://pbs.twimg.com/media/Fn-e1ZGWAAQHvnA?format=jpg&#x26;name=4096x4096" alt="" width="563"><figcaption><p> Photo of the BRUZZ weekly newspaper, Edition of 18 January 2023, Pages 10-11</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="https://pbs.twimg.com/media/Fn-e1ZGWAAQHvnA?format=jpg&#x26;name=4096x4096" alt="" width="563"><figcaption><p> Photo of the BRUZZ weekly newspaper, Edition of 18 January 2023, Pages 10-11.<br>Photograph in the newspaper: Bart Dewaele.</p></figcaption></figure></div>
 
 <p align="center"></p>
 
