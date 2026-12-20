@@ -51,7 +51,7 @@ Once upon the summer of 2017, Chris had been residing in the Red Cross camp of B
 
 To combat prolonged boredom and physical inactivity, an idea sparkled in his mind, urging him to combine all of his skills — black-and-white photography, visual design, and software coding — to launch an artistic project.
 
-<figure class="embed-media labelled"><img decoding="async" data-token="104" data-arweave="https://aqdko2gvdb5swcvmv5fefjh2nvqay2jo25zaraa4e7gzvtmhqvra.arweave.net/BAanaNUYeysKrK9KQqT6bWAMaS7XcgiAHCfNms2HhWI" src="/assets/photos/web/t0104-awalkaday-344-2017.jpg" srcset="/assets/photos/web/t0104-awalkaday-344-2017.jpg 800w, /assets/photos/t0104-awalkaday-344-2017.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="Snow on the Red Cross camp of Belgrade, near Namur. Footprints and tyre tracks on a winding drive; a round hedge, a wooden shelter, bare trees. The pole in the middle leaves the picture before showing a flag." loading="lazy"></figure>
+<figure class="embed-media labelled"><img decoding="async" data-token="104" data-arweave="https://aqdko2gvdb5swcvmv5fefjh2nvqay2jo25zaraa4e7gzvtmhqvra.arweave.net/BAanaNUYeysKrK9KQqT6bWAMaS7XcgiAHCfNms2HhWI" src="/assets/photos/web/t0104-awalkaday-344-2017.jpg" srcset="/assets/photos/web/t0104-awalkaday-344-2017.jpg 800w, /assets/photos/t0104-awalkaday-344-2017.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="Snow on the Red Cross camp of Belgrade, near Namur. Footprints and tyre tracks on a winding drive; a round hedge with a tall pole in front, a wooden shelter at the side, bare trees behind." loading="lazy"></figure>
 
 <div class="hint hint-info photo-note">
 
