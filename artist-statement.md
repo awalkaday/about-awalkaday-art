@@ -8,7 +8,7 @@ description: "Disclosures and essential information written in the first and thi
 This project was born in my spare time, developed independently in the open, and evolved at the pace of a [turtle](https://en.m.wikipedia.org/wiki/Cultural_depictions_of_turtles). Countless public drafts and serene long walks have shaped it into its present state, akin to a therapeutic exercise.
 
 <figure class="embed-media">
-  <img decoding="async" data-token="254" data-arweave="https://arweave.net/jLFiHjCQmo1aX7OnOewYEwn6MQ2nBHcMDC-gdEnlGmI" src="/assets/photos/web/t0254-awalkaday-219-2022.jpg" srcset="/assets/photos/web/t0254-awalkaday-219-2022.jpg 800w, /assets/photos/t0254-awalkaday-219-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 219-2022" loading="lazy">
+  <img decoding="async" data-token="254" data-arweave="https://arweave.net/jLFiHjCQmo1aX7OnOewYEwn6MQ2nBHcMDC-gdEnlGmI" src="/assets/photos/web/t0254-awalkaday-219-2022.jpg" srcset="/assets/photos/web/t0254-awalkaday-219-2022.jpg 800w, /assets/photos/t0254-awalkaday-219-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="A group of geese stands on the bank of a river, near a street lamp. Behind them, a low bridge and a dark sky." loading="lazy">
   <figcaption>awalkaday 219-2022</figcaption>
 </figure>
 
@@ -99,7 +99,7 @@ Peering into photographs devoid of humans, combing through scattered data trails
 
 Traveling back in my mind's timeline, against my brain's resistance, was made a breeze by the patronage of a British artist and theatre-maker who provided rent-free housing on the hilltop of an avenue honoring Mount Kemmel in Brussels, at a flat overlooking the Park of Forest where rose up inspiration, for nearly a year and a half (2023-2025).&#x20;
 
-<figure class="embed-media"><img decoding="async" data-token="239" data-arweave="https://7qcx5f3hkbvgk5mz33xc3cpbuxozanrxhfpl7qinekgqyptnkuea.arweave.net/_AV-l2dQamV1md7uLYnhpd2QNjc5Xr_BDSKNDD5tVQg" src="/assets/photos/web/t0239-awalkaday-172-2022.jpg" srcset="/assets/photos/web/t0239-awalkaday-172-2022.jpg 800w, /assets/photos/t0239-awalkaday-172-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 172-2022" loading="lazy"><figcaption>awalkaday 172-2022</figcaption></figure>
+<figure class="embed-media"><img decoding="async" data-token="239" data-arweave="https://7qcx5f3hkbvgk5mz33xc3cpbuxozanrxhfpl7qinekgqyptnkuea.arweave.net/_AV-l2dQamV1md7uLYnhpd2QNjc5Xr_BDSKNDD5tVQg" src="/assets/photos/web/t0239-awalkaday-172-2022.jpg" srcset="/assets/photos/web/t0239-awalkaday-172-2022.jpg 800w, /assets/photos/t0239-awalkaday-172-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="Metal staircases cross each other on the outside of a building, floor above floor. At the bottom, waste bins stand in the shade." loading="lazy"><figcaption>awalkaday 172-2022</figcaption></figure>
 
 For an accurate time-stamped record of the book's drafts, or an analysis of my public edits scribbled down in `git` commits, please visit the source code repository. A visual chart showing additions and deletions of encoded texts, on a weekly basis and over a long time window, is available [here](https://github.com/awalkaday/about-awalkaday-art/graphs/code-frequency).&#x20;
 

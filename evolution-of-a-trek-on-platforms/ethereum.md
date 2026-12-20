@@ -75,7 +75,7 @@ The monochromatic snapshots were assembled, named, and minted during a wintertim
 Once released into a sovereign financial ecosystem, the fear of losing the `awalkaday` photographs vanished into thin air, transcended the confines of his last encrypted device — the Android One — whose secure updates had been halted near the [end of 2022](https://source.android.com/docs/security/bulletin/2022-12-01).
 
 <figure class="embed-media">
-  <img decoding="async" data-token="243" data-arweave="https://arweave.net/0-_c04sCcDNe-rkCZvTETL1TkmxsLroCqoXVsaWSpOU" src="/assets/photos/web/t0243-awalkaday-174-2022.jpg" srcset="/assets/photos/web/t0243-awalkaday-174-2022.jpg 800w, /assets/photos/t0243-awalkaday-174-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 174-2022" loading="lazy">
+  <img decoding="async" data-token="243" data-arweave="https://arweave.net/0-_c04sCcDNe-rkCZvTETL1TkmxsLroCqoXVsaWSpOU" src="/assets/photos/web/t0243-awalkaday-174-2022.jpg" srcset="/assets/photos/web/t0243-awalkaday-174-2022.jpg 800w, /assets/photos/t0243-awalkaday-174-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="A bronze eagle with raised wings catches a fish, on a block in a shallow fountain. The ground of the fountain is striped in black and white." loading="lazy">
   <figcaption>awalkaday 174-2022</figcaption>
 </figure>
 

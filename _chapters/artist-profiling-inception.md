@@ -7,7 +7,7 @@ Accompanied by his mother, who flew back shortly after, he landed in Brussels in
 His aims and dreams in Europe — beyond pursuing university education again — included seeking safe haven away from persecution by his motherland's diplomats and their Chinese counterparts while studying abroad two seasons earlier.
 
 <figure class="embed-media">
-  <img data-token="260" data-arweave="https://arweave.net/PzcrZqCeMDwty56zrlbyngXjTYxpPCEKKo6MevHVf-Q" src="/assets/photos/t0260-awalkaday-185-2022.jpg" alt="awalkaday 185-2022" loading="lazy">
+  <img data-token="260" data-arweave="https://arweave.net/PzcrZqCeMDwty56zrlbyngXjTYxpPCEKKo6MevHVf-Q" src="/assets/photos/t0260-awalkaday-185-2022.jpg" alt="A long old escalator between tiled walls with posters. People stand far away at its end, under a line of lamps." loading="lazy">
   <figcaption>awalkaday 185-2022</figcaption>
 </figure>
 

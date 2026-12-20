@@ -25,7 +25,7 @@ The smart device was cryptographically identified and verified as his by him on 
 The **Android One**'s circuits were penetrated by an illogical force in the last season of 2022, then again in the first season of 2024. Such were unreported cases of traumatic events that, year after year, comically proved one's resilience to ill-willed interference, and tearfully washed away hopes of mercy.
 
 <figure class="embed-media">
-  <img decoding="async" data-token="249" data-arweave="https://arweave.net/i6PP4en92kXHtQLpdd0XBSBrQuY6a5cWgMt3A1gJBCI" src="/assets/photos/web/t0249-awalkaday-253-2022.jpg" srcset="/assets/photos/web/t0249-awalkaday-253-2022.jpg 800w, /assets/photos/t0249-awalkaday-253-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 253-2022" loading="lazy">
+  <img decoding="async" data-token="249" data-arweave="https://arweave.net/i6PP4en92kXHtQLpdd0XBSBrQuY6a5cWgMt3A1gJBCI" src="/assets/photos/web/t0249-awalkaday-253-2022.jpg" srcset="/assets/photos/web/t0249-awalkaday-253-2022.jpg 800w, /assets/photos/t0249-awalkaday-253-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="A round glass tower between two wings of a modern building, seen from below. A model of a rocket hangs at its top." loading="lazy">
   <figcaption>awalkaday 253-2022</figcaption>
 </figure>
 
