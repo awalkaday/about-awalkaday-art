@@ -18,6 +18,9 @@ An open-source artist's book by Chris-Armel Iradukunda (daqhris): 263 photograph
   - [{{ child.title }}]({{ cu | absolute_url }})
 {% endfor -%}
 {% endfor %}
+## Whole book
+- [Text-only edition]({{ "/llms-full.txt" | absolute_url }}): all chapters in one file, with a description of every photograph
+
 ## Data
 - [Register of the photographs, JSON-LD]({{ "/photographs.json" | absolute_url }}): token ID, title, publication date, links, local copy
 - [Repository](https://github.com/awalkaday/about-awalkaday-art)
