@@ -49,6 +49,10 @@ jobs:
         env:
           JEKYLL_ENV: production
 
+      # /llms-full.txt, the "Text-only Edition" whose address is printed in the Imprint
+      - name: Write the text-only edition
+        run: python3 scripts/text-edition.py
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
