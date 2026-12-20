@@ -9,7 +9,7 @@ The 1st photo on Instagram. Its original file as well as others shared on Instag
 The first and last photographs, preserved in the collection on the blockchain, appeared online respectively in [November 2017](https://www.instagram.com/p/BbXjDXsH22K) and [September 2022](https://www.instagram.com/p/CidZs2BDRMz).
 
 {% embed url="https://www.instagram.com/p/BbXjDXsH22K/" %}
-The oldest photo in the blockchain series was posted on Instagram during his birthday in Nov 2017. Its original version was lost; but a copy was recovered, named and minted in the first quarter of 2023. Same recovery story for all tokenized photos of the first two years.
+The oldest photo in the blockchain series was posted on Instagram on his birthday in Nov 2017. Its original version was lost; but a copy was recovered, named and minted in the first quarter of 2023. Same recovery story for all tokenized photos of the first two years.
 {% endembed %}
 
 The Internet domain **awalkaday.art** was officially registered in [May 2021](https://whois.gandi.net/en/results?search=awalkaday.art).

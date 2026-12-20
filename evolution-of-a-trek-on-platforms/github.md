@@ -10,16 +10,16 @@ The underlying codebase supporting at least three pillars of the `awalkaday` ser
 
 <figure><img src="https://g45uizvtj4rxqie5bobsz5pzcimp7je3gdnj6tz7634zyi6oubzq.arweave.net/NztEZrNPI3ggnQuDLPX5Ehj_pJsw2p9PP_b5nCPOoHM" alt="awalkaday 353.5-2017"><figcaption><p><strong>awalkaday 353.5-2017</strong></p></figcaption></figure>
 
-In the winter of 2017, when free attendance to French-spoken lectures was just starting inside the Namur-based computer department of a Jesuits-affiliated public university, their testing phase began at [github.com/daqhris/awalkaday](https://github.com/daqhris/awalkaday) by use of a computer-readable language.
+In the winter of 2017, when free attendance at French-spoken lectures was just starting inside the Namur-based computer department of a Jesuit-affiliated public university, their testing phase began at [github.com/daqhris/awalkaday](https://github.com/daqhris/awalkaday) by use of a computer-readable language.
 
 {% embed url="https://github.com/daqhris/awalkaday" %}
 Source Code for the Gallery's Beta Testing
 {% endembed %}
 
-One month later, a series of French-written law-abiding decisions knocked down rights to attend a ground-based university, like a domino toppling. Thus, `daqhris` was rewarded, with a two-times university drop-out trophy on two of Earth's continents, without a drum roll announcement, during the early chilling days of 2018.
+One month later, a series of French-written law-abiding decisions knocked down rights to attend a ground-based university, like a domino toppling. Thus, `daqhris` was rewarded with a two-times university drop-out trophy on two of Earth's continents, without a drum roll announcement, during the early chilling days of 2018.
 
 {% embed url="https://www.instagram.com/walk.day/p/C8casQwtnMP/" %}
-A graph visualizing years-long coding process, representing the duration of work for the public code repositories.
+A graph visualizing the years-long coding process, representing the duration of work for the public code repositories.
 {% endembed %}
 
 The public code repositories in `git` format contain all commits attached to a digital signature and code changes from the beginning at [github.com/awalkaday](https://github.com/awalkaday).&#x20;
