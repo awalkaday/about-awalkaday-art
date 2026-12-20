@@ -80,6 +80,12 @@ jobs:
           node scripts/make-pdf.js http://localhost:4000/impression/ out/walking-memories.pdf \
             --placeholder --strict --summary out/summary.md --timeout 900 "${FX[@]}"
 
+      - name: The book has 128 pages
+        run: |
+          pages=$(pdfinfo out/walking-memories.pdf | awk '/^Pages:/ {print $2}')
+          echo "::notice::The PDF has $pages pages"
+          [ "$pages" = 128 ] || { echo "::error::The book must keep 128 pages, this PDF has $pages"; exit 1; }
+
       - name: PDF metadata
         if: always() && hashFiles('out/walking-memories.pdf') != ''
         run: python3 scripts/pdf-metadata.py out/walking-memories.pdf --edition "$VERSION"

@@ -13,7 +13,7 @@ Full guide: `.github/README.md`. Read only the section you need.
 ## Rules
 - Branch from `printlab`; never push to it. A merge publishes the live site at once. The artist merges.
 - The text is autobiographical. Do not reword it without being asked; propose changes instead.
-- Three tones, each with a meaning: white (photographs, story), cover grey (covers, parts), black (life interrupted: page 60 and the pause before Project Inception, nowhere else).
+- Three tones, each with a meaning: white (photographs, story), cover grey (covers, parts), black (life interrupted: the burned room after X (Twitter) and the pause before Project Inception, nowhere else).
 - Print must stay recognisable next to the web version. Notes: black line, "→", grey label (a lighter grey than the covers), photo name in bold and printed once.
 - No colour, in print and on the web: pictures outside the series use grey copies from `assets/mono/` (`scripts/mono.py`). Never convert the 263.
 - Spoken descriptions (alt text) live in `_data/photo_alt.yml`, by token; after a change run `python3 scripts/photo-alt.py`. Describe what can be seen, plainly, without comment. Never invent a memory or a feeling; name a place only when the artist names it. For a photograph placed in a chapter, read the sentence beside it first: the placement is deliberate.

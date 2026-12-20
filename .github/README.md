@@ -103,7 +103,7 @@ where the page has no room under the picture, leave out the caption and put the 
 
 **Three tones.** White is what was seen (photographs, story). Grey, the cover's, is the structure: covers, inner covers
 (`inner-cover.html`, the figure from the contract's source code) and part pages (`class="chapter part"`). Black is one
-the moment when life is interrupted, in two places only: the message from the squat with the burned room (page 60, class
+the moment when life is interrupted, in two places only: the message from the squat with the burned room (page 66, class
 `press`) and the two silent `black-page` before Project Inception. `still-page` is an empty page. The book has 128 pages, eight
 sections of 16; keep it a multiple of 4 when pages change.
 
