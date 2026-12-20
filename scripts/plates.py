@@ -32,6 +32,7 @@ def used():
     book = (ROOT / "impression.md").read_text(encoding="utf-8")
     book = re.sub(r"\{% comment %\}.*?\{% endcomment %\}", "", book, flags=re.S)
     out = re.findall(r'plate\.html token="(\d+)"', book) + re.findall(r'data-token="(\d+)"', book)
+    out += [t for pair in re.findall(r'pair\.html first="(\d+)" second="(\d+)"', book) for t in pair]
     for group in re.findall(r'tokens="([\d,]+)"', book):
         out += group.split(",")
     for chapter in re.findall(r"include_relative (_chapters/[\w-]+\.md)", book):

@@ -1435,3 +1435,26 @@ pre {
 .inset-note figure { margin: 0; }
 .inset-note figure img { display: block; width: 100%; max-width: none; max-height: none; margin: 0; }
 .inset-note .hint { margin: 0; }
+
+/* Two photographs on one page, from corner to corner, each label touching its print */
+.pair-page { page: plate; position: relative; width: 210mm; height: 209.5mm; background: #fff; overflow: hidden; break-before: page; break-after: page; }
+.pair-page figure { position: absolute; margin: 0; width: 107mm; height: 107mm; }
+.pair-page .p1 { left: 0; top: 0; }
+.pair-page .p2 { left: 103mm; top: 102.5mm; }
+.pair-page img { width: 107mm; height: 107mm; max-width: none; max-height: none; margin: 0; }
+.pair-page figcaption {
+  position: absolute;
+
+  padding: 2.6mm 4.5mm 2.8mm;
+  border-left: 2pt solid var(--color-text);
+  background: var(--color-label);
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  line-height: 1.35;
+  text-align: left;
+  color: var(--color-muted);
+}
+.pair-page .p1 figcaption { left: 96.3mm; bottom: 10.7mm; width: 92mm; }
+.pair-page .p2 figcaption { right: 96.3mm; top: 10.7mm; width: 92mm; }
+.pair-page b { margin-right: 3mm; font-weight: 500; color: var(--color-text); }
+.pair-page em { display: block; margin-top: 0.8mm; font-family: var(--font-body); font-size: 8.6pt; line-height: 1.35; letter-spacing: normal; text-wrap: pretty; color: var(--color-text); }

@@ -80,6 +80,22 @@ Three years later, during the season of blooming lush gardens in 2021, the photo
   <figcaption>awalkaday 40-2022</figcaption>
 </figure>
 
+<figure class="embed-media labelled"><img decoding="async" data-token="77" data-arweave="https://cfj7jngyewbwzyx6sog6d7ybicbglpr3idftmqeapmrkrdfufyca.arweave.net/EVP0tNglg2zi_pON4f8BQIJlvjtAyzZAgHsiqIy0LgQ" src="/assets/photos/web/t0077-awalkaday-12-2018.jpg" srcset="/assets/photos/web/t0077-awalkaday-12-2018.jpg 800w, /assets/photos/t0077-awalkaday-12-2018.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="A small square at night, under many street lamps. Steps with handrails lead up to it, past low houses and tree trunks." loading="lazy"></figure>
+
+<div class="hint hint-info photo-note">
+
+<p><b>awalkaday 12-2018</b> → <em>A square lit as if for judgement day. He passed it on foot or by bicycle, uphill, in rain or frost, racing to reach the camp before dinner closed. Exams were near, with no ID to sign for them. Days or weeks later, the lights went down.</em></p>
+
+</div>
+
+<figure class="embed-media labelled"><img decoding="async" data-token="9" data-arweave="https://arweave.net/Fx6zEbMS-c4nYQBYIONhNKzjLYNigiPDdrl0kaJBEcM" src="/assets/photos/web/t0009-awalkaday-153-2021.jpg" srcset="/assets/photos/web/t0009-awalkaday-153-2021.jpg 800w, /assets/photos/t0009-awalkaday-153-2021.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="A wooden picnic table with two benches on a paved corner. Behind it, open meadows reach a line of trees." loading="lazy"></figure>
+
+<div class="hint hint-info photo-note">
+
+<p><b>awalkaday 153-2021</b> → <em>A favourite stop on the walking trails of Bastogne, for a picnic with oneself: fresh air, passing clouds, the sound of a river. Here, the shelved project nudged him to begin again.</em></p>
+
+</div>
+
 ### The Long Endurance
 
 Since day one, the photographer lacked rights to knock on doors of medical care and health insurance buildings. Step by step, he grew accustomed to refusal of humanitarian aid and expulsion from banking services. His social status and life as an immigrant remained uncertain, hopeless, angst-inducing and precarious.&#x20;
