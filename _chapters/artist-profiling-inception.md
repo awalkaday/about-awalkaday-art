@@ -39,7 +39,7 @@ On the torturous path to confining the multilingual man for five, then stretched
 
 <div class="hint hint-info photo-note" style="--w: 84mm">
 
-<p><b>awalkaday 59-2022</b> → <em>From inside a tunnel, a pedestrian underpass in Namur, everything points toward the opening at the far end. One figure near the light, barely visible. The list above has just ended. The geometry here has only one direction.</em></p>
+<p><b>awalkaday 59-2022</b> → <em>From inside a tunnel, a pedestrian underpass in Namur, everything points toward the opening at the far end. One figure near the light, barely visible. Looked at closely, it is a lamp post. The list above has just ended. The geometry here has only one direction.</em></p>
 
 </div>
 
