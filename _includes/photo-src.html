@@ -1,4 +1,0 @@
-{%- comment -%} Path of a photograph's 1600 px copy, from its token ID. Same naming as scripts/fetch-photos.py. {%- endcomment -%}
-{%- assign p = site.data.tokens | where: "token_id", include.token | first -%}
-{%- assign padded = include.token | prepend: "0000" | slice: -4, 4 -%}
-/assets/photos/t{{ padded }}-{{ p.name | replace: " ", "-" | replace: ".", "-" }}.jpg
