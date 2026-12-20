@@ -7,7 +7,7 @@ A laptop computer, branded as [**Hasee God of War**](http://en.haseecomputer.com
 The computing device was one of the few items, in addition to engineering textbooks, and personal belongings of emotional value, that he was able to stealthily keep or ship out to North Africa after being arbitrarily detained by Chinese authorities in June 2016.
 
 <figure class="embed-media">
-  <img decoding="async" data-token="48" data-arweave="https://arweave.net/MiuCILoiAVXSGdWoiN4tM6XHZGSCCkLvCFyKMwWvzHg" src="/assets/photos/web/t0048-awalkaday-187-2021.jpg" srcset="/assets/photos/web/t0048-awalkaday-187-2021.jpg 800w, /assets/photos/t0048-awalkaday-187-2021.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 187-2021" loading="lazy">
+  <img decoding="async" data-token="48" data-arweave="https://arweave.net/MiuCILoiAVXSGdWoiN4tM6XHZGSCCkLvCFyKMwWvzHg" src="/assets/photos/web/t0048-awalkaday-187-2021.jpg" srcset="/assets/photos/web/t0048-awalkaday-187-2021.jpg 800w, /assets/photos/t0048-awalkaday-187-2021.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="An old stone gate tower at the bottom of wide steps. In front, the metal handrail of the steps stands exactly in the middle of the picture." loading="lazy">
   <figcaption>awalkaday 187-2021</figcaption>
 </figure>
 
