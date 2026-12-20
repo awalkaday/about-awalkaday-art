@@ -86,7 +86,7 @@ def cmd_drift(a):
     differ, found = 0, set()
     book = (ROOT / "impression.md").read_text(encoding="utf-8")
     notes = [words(text) for token, text in re.findall(r'(?m)^"(\d+)": "(.*)"$', (ROOT / "_data" / "photo_notes.yml").read_text(encoding="utf-8"))
-             if f'plate.html token="{token}"' in book]
+             if re.search(rf'(plate\.html token|pair\.html first="\d+" second|pair\.html first)="{token}"', book)]
     for c, w in chapter_map():
         cp, wp = ROOT / "_chapters" / f"{c}.md", ROOT / w
         if c == "postscript":

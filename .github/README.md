@@ -75,6 +75,7 @@ Place them in `impression.md`; names, places and dates come from `_data/tokens.c
 |---|---|
 | Chapter opening: plate on the left, chapter on the right | `{% include plate.html token="195" side="left" %}` before the `<section>` |
 | Facing pair | two `plate.html`, the first with `side="left"` |
+| Two photographs with notes on one page | `{% include pair.html first="77" second="9" %}`; notes in `_data/photo_notes.yml` |
 | One plate opposite a quiet page | `{% include quiet.html token="133" %}` then `plate.html` with `quiet="yes"` |
 | A walk, eight photographs over a spread | `{% include walk.html title="…" dates="…" tokens="8 IDs" %}` |
 | Visual index of all 263 | `{% include visual-index.html %}` (in `_chapters/postscript.md`) |
