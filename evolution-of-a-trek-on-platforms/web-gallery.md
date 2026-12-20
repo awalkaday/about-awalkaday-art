@@ -32,7 +32,7 @@ var $this = $(this),
 	randomPos;
 
 // Set random background position.
-randomPos = Math.floor(Math.random()  100);
+randomPos = Math.floor(Math.random() * 100);
 $image.css('background-position', `${randomPos}%`);
 
 // Shuffle the elements.
