@@ -29,8 +29,8 @@ layout:
 [training-ground.md](training-ground.md)
 {% endcontent-ref %}
 
-{% content-ref url="project-inception.md" %}
-[project-inception.md](project-inception.md)
+{% content-ref url="loss-silence-rebirth.md" %}
+[loss-silence-rebirth.md](loss-silence-rebirth.md)
 {% endcontent-ref %}
 
 {% embed url="https://dibgu6jbyfev7qwgpqg6sqj47phfzuul5wajfucqqfkvxwl3in4a.arweave.net/GgJqeSHBSV_CxnwN6UE8-85c0ovtgJLQUIFVW9l7Q3g" %}
@@ -39,4 +39,4 @@ layout:
 
 <p align="center"></p>
 
-<p align="center"><strong><code>21</code></strong></p>
+<p align="center"><strong><code>22</code></strong></p>

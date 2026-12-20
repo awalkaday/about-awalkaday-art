@@ -1,6 +1,6 @@
 ---
 description: >-
-  A list of 15 chapters and 17 subchapters showing on which numbered page each
+  A list of 17 chapters and 16 subchapters showing on which numbered page each
   one appears
 ---
 
@@ -9,6 +9,7 @@ description: >-
 ## Contents
 
 * Walking Memories                                      → [`COVER`](./)
+* Parallel Pathways                                  → [`1`](chronicle-of-milestones-navigation/parallel-pathways.md)&#x20;
 * One Step Forward                                      → [`OUTLINE`](one-step-forward.md)
 * ARTIST STATEMENT                                      → [`FRONT-1`](artist-statement.md)
   * First Steps
@@ -16,31 +17,31 @@ description: >-
   * Memory Work
   * Writing Oneself, Third Person
 * READING GUIDE                                      → [`FRONT-2`](reading-guide.md)
-* Introduction to the Photo Series                   → [`1`](introduction-to-the-photo-series.md)
-* Beyond Pixels: A Stroll Into Nature                → [`2`](beyond-pixels-a-stroll-into-nature.md)
-* Mobile Studio and Digital Toolkit                  → [`3`](mobile-studio-and-digital-toolkit/) &#x20;
-  * On-the-go Photography                              → [`4`](mobile-studio-and-digital-toolkit/on-the-go-photography.md)&#x20;
-  * Cameras and Photo Editing                          → [`5`](mobile-studio-and-digital-toolkit/cameras-and-photo-editing.md)&#x20;
-  * Gaming Laptop                                      → [`6`](mobile-studio-and-digital-toolkit/gaming-laptop.md)&#x20;
-* Chronicle of Milestones Navigation                 → [`7`](chronicle-of-milestones-navigation/)&#x20;
-  * Parallel Pathways                                  → [`8`](chronicle-of-milestones-navigation/parallel-pathways.md)&#x20;
-  * Internet Footprints                                → [`9`](chronicle-of-milestones-navigation/internet-footprints.md)&#x20;
-  * Blockchain Records                                 → [`10`](chronicle-of-milestones-navigation/blockchain-records.md)&#x20;
-* Evolution of a Trek on Platforms                   → [`11`](evolution-of-a-trek-on-platforms/)&#x20;
-  * Instagram                                          → [`12`](evolution-of-a-trek-on-platforms/instagram.md)&#x20;
-  * GitHub                                             → [`13`](evolution-of-a-trek-on-platforms/github.md)&#x20;
-  * Web Gallery                                        → [`14`](evolution-of-a-trek-on-platforms/web-gallery.md)&#x20;
-  * X (Twitter)                                       → [`15`](evolution-of-a-trek-on-platforms/x-twitter.md)&#x20;
-  * Ethereum                                           → [`16`](evolution-of-a-trek-on-platforms/ethereum.md)&#x20;
-* Artist's Proofs and Ethos                          → [`17`](artists-proofs-and-ethos/)&#x20;
-  * Public GIT Commits                                 → [`18`](artists-proofs-and-ethos/public-git-commits.md)&#x20;
-  * Open Source Software                               → [`19`](artists-proofs-and-ethos/open-source-software.md)&#x20;
-  * GIT Usage History                                  → [`20`](artists-proofs-and-ethos/git-usage-history.md)&#x20;
-* Artist Profiling                                     → [`21`](artist-profiling/)&#x20;
-  * Human Identity                                    → [`22`](artist-profiling/human-identity.md)&#x20;
-  * Training Ground                                    → [`23`](artist-profiling/training-ground.md)&#x20;
-  * Project Inception                                  → [`24`](artist-profiling/project-inception.md)&#x20;
-* Contact                                            → [`25`](contact.md)&#x20;
+* Introduction to the Photo Series                   → [`2`](introduction-to-the-photo-series.md)
+* Beyond Pixels: A Stroll Into Nature                → [`3`](beyond-pixels-a-stroll-into-nature.md)
+* Project Inception                                  → [`4`](artist-profiling/project-inception.md)&#x20;
+* Mobile Studio and Digital Toolkit                  → [`5`](mobile-studio-and-digital-toolkit/) &#x20;
+  * On-the-go Photography                              → [`6`](mobile-studio-and-digital-toolkit/on-the-go-photography.md)&#x20;
+  * Cameras and Photo Editing                          → [`7`](mobile-studio-and-digital-toolkit/cameras-and-photo-editing.md)&#x20;
+  * Gaming Laptop                                      → [`8`](mobile-studio-and-digital-toolkit/gaming-laptop.md)&#x20;
+* Chronicle of Milestones Navigation                 → [`9`](chronicle-of-milestones-navigation/)&#x20;
+  * Internet Footprints                                → [`10`](chronicle-of-milestones-navigation/internet-footprints.md)&#x20;
+  * Blockchain Records                                 → [`11`](chronicle-of-milestones-navigation/blockchain-records.md)&#x20;
+* Evolution of a Trek on Platforms                   → [`12`](evolution-of-a-trek-on-platforms/)&#x20;
+  * Instagram                                          → [`13`](evolution-of-a-trek-on-platforms/instagram.md)&#x20;
+  * GitHub                                             → [`14`](evolution-of-a-trek-on-platforms/github.md)&#x20;
+  * Web Gallery                                        → [`15`](evolution-of-a-trek-on-platforms/web-gallery.md)&#x20;
+  * X (Twitter)                                       → [`16`](evolution-of-a-trek-on-platforms/x-twitter.md)&#x20;
+  * Ethereum                                           → [`17`](evolution-of-a-trek-on-platforms/ethereum.md)&#x20;
+* Artist's Proofs and Ethos                          → [`18`](artists-proofs-and-ethos/)&#x20;
+  * Public GIT Commits                                 → [`19`](artists-proofs-and-ethos/public-git-commits.md)&#x20;
+  * Open Source Software                               → [`20`](artists-proofs-and-ethos/open-source-software.md)&#x20;
+  * GIT Usage History                                  → [`21`](artists-proofs-and-ethos/git-usage-history.md)&#x20;
+* Artist Profiling                                     → [`22`](artist-profiling/)&#x20;
+  * Human Identity                                    → [`23`](artist-profiling/human-identity.md)&#x20;
+  * Training Ground                                    → [`24`](artist-profiling/training-ground.md)&#x20;
+  * Loss, Silence, Rebirth                             → [`25`](artist-profiling/loss-silence-rebirth.md)&#x20;
+* Contact                                            → [`26`](contact.md)&#x20;
 * IMPRINT                                            → [`ANNEX-1`](imprint.md)&#x20;
   * Public Licensing
   * Copyrights

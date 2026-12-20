@@ -24,18 +24,18 @@ layout:
 [public-git-commits.md](public-git-commits.md)
 {% endcontent-ref %}
 
-{% content-ref url="git-usage-history.md" %}
-[git-usage-history.md](git-usage-history.md)
-{% endcontent-ref %}
-
 {% content-ref url="open-source-software.md" %}
 [open-source-software.md](open-source-software.md)
 {% endcontent-ref %}
 
-{% embed url="https://zuz66mvkvsc3w6pc6jg5qlmrjgbyctr4ndyi2elmgo3fuke5nnkq.arweave.net/zTPvMqqshbt54vJN2C2RSYOBTjxo8I0RbDO2Wiida1U" %}
-**awalkaday 178-2021**
+{% content-ref url="git-usage-history.md" %}
+[git-usage-history.md](git-usage-history.md)
+{% endcontent-ref %}
+
+{% embed url="https://arweave.net/ITRevknejuWe0KQ_UblNTCnReAa1-05ZgonjQy1ChFo" %}
+**awalkaday 190-2022**
 {% endembed %}
 
 <p align="center"></p>
 
-<p align="center"><strong><code>17</code></strong></p>
+<p align="center"><strong><code>18</code></strong></p>

@@ -1,0 +1,10 @@
+root: ./
+
+structure:
+  readme: README.md
+  summary: SUMMARY.md
+
+# Two chapters moved to the front of the book: their old addresses lead to them.
+redirects:
+  chronicle-of-milestones-navigation/parallel-pathways: chronicle-of-milestones-navigation/parallel-pathways.md
+  artist-profiling/project-inception: artist-profiling/project-inception.md

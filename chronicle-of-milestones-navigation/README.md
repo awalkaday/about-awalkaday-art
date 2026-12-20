@@ -20,10 +20,6 @@ layout:
 
 # Chronicle of Milestones Navigation
 
-{% content-ref url="parallel-pathways.md" %}
-[parallel-pathways.md](parallel-pathways.md)
-{% endcontent-ref %}
-
 {% content-ref url="internet-footprints.md" %}
 [internet-footprints.md](internet-footprints.md)
 {% endcontent-ref %}
@@ -32,10 +28,10 @@ layout:
 [blockchain-records.md](blockchain-records.md)
 {% endcontent-ref %}
 
-{% embed url="https://cc6eptmtmherdp7jt46ananrjsvjbscvbsxwhev3t3hoqgw37nqq.arweave.net/ELxHzZNhyRG_6Z88BoGxTKqQyFUMr2OSu57O6Brb-2E" %}
-**awalkaday 198-2021**
+{% embed url="https://arweave.net/veBLPGA5XZGJT-6-PvId7mQT7EBuqXi8jpUfDll_Elw" %}
+**awalkaday 333-2021**
 {% endembed %}
 
 <p align="center"></p>
 
-<p align="center"><strong><code>7</code></strong></p>
+<p align="center"><strong><code>9</code></strong></p>
