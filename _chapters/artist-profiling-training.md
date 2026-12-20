@@ -7,7 +7,7 @@ Around the global debut of Instagram's cyber conquest, Chris decided to learn ph
 Beginning in 2013 with accelerated dual immersion — in a Chinese urban culture and an American online network — until the season of his sunrise portrait on top of the sacred [Mount Tai](https://en.wikipedia.org/wiki/Mount_Tai) (Spring 2016), he was scientifically studying [computer engineering](https://en.wikipedia.org/wiki/Computer_science_and_engineering) at an elite technical university. The institution for higher learning was located on a road that is memorable as 学院, a two-letter Mandarin translation of a school within a university, and a homophone of _xué yuán_, meaning 'officer cadet' in the People's Liberation Army.&#x20;
 
 <figure class="embed-media">
-  <img data-token="155" data-arweave="https://arweave.net/2s8V7COfuK32VaXHDAyInocahSsGR4FRdhxICHufdis" src="/assets/photos/t0155-awalkaday-4-2022.jpg" alt="awalkaday 4-2022" loading="lazy">
+  <img data-token="155" data-arweave="https://arweave.net/2s8V7COfuK32VaXHDAyInocahSsGR4FRdhxICHufdis" src="/assets/photos/t0155-awalkaday-4-2022.jpg" alt="A tennis court seen through a wire fence, from very close. Behind the mesh, a few players, a block of flats and bright clouds." loading="lazy">
   <figcaption>awalkaday 4-2022</figcaption>
 </figure>
 
