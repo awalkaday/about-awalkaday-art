@@ -6,5 +6,5 @@
 
 [training-ground.md](training-ground.md)
 
-[project-inception.md](project-inception.md)
+[loss-silence-rebirth.md](loss-silence-rebirth.md)
 

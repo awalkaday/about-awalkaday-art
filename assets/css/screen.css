@@ -632,7 +632,7 @@ del {
   .index-grid figcaption { font-size: 0.62rem; }
 }
 
-/* ── A message and a newspaper on black (X page; page 60 in print) ── */
+/* ── A message and a newspaper on black (X page; page 66 in print) ── */
 .press { margin: 2.5rem 0; padding: 2rem 1.6rem 1.6rem; background: #131313; color: #EDEDE8; }
 .page-content .press pre { margin: 0 0 2rem; padding: 0; border: 0; background: none; color: inherit; font-size: 0.82rem; line-height: 1.5; white-space: pre-wrap; }
 .page-content .press pre code { padding: 0; background: none; color: inherit; }

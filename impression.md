@@ -28,6 +28,13 @@ title: "Walking Memories — Print / PDF"
 {% include inner-cover.html %}
 <div class="still-page"><p class="half-title">Walking Memories</p></div>
 
+{% include plate.html token="195" side="left" %}
+
+<section class="chapter" id="chronicle-parallel">
+{% capture chapter %}{% include_relative _chapters/chronicle-parallel.md %}{% endcapture %}
+{{ chapter | markdownify }}
+</section>
+
 <section class="chapter" id="one-step-forward">
 {% capture chapter %}{% include_relative _chapters/one-step-forward.md %}{% endcapture %}
 {{ chapter | markdownify }}
@@ -68,6 +75,14 @@ title: "Walking Memories — Print / PDF"
 {% include plate.html token="61" side="left" %}
 {% include plate.html token="58" %}
 
+<div class="black-page"></div>
+<div class="black-page"></div>
+
+<section class="chapter" id="artist-profiling-inception">
+{% capture chapter %}{% include_relative _chapters/artist-profiling-inception.md %}{% endcapture %}
+{{ chapter | markdownify }}
+</section>
+
 {% include plate.html token="167" side="left" %}
 
 <section class="chapter part" id="mobile-studio">
@@ -81,7 +96,7 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
-{% include plate.html token="196" %}
+{% include plate.html token="10" %}
 
 <section class="chapter" id="mobile-studio-cameras">
 {% capture chapter %}{% include_relative _chapters/mobile-studio-cameras.md %}{% endcapture %}
@@ -95,19 +110,12 @@ title: "Walking Memories — Print / PDF"
 
 {% include walk.html title="Bastogne" dates="1–10 July 2021" tokens="53,52,50,49,47,46,45,44" %}
 
-{% include plate.html token="67" side="left" %}
+{% include plate.html token="129" side="left" %}
 
 <section class="chapter part" id="chronicle">
 {% capture chapter %}{% include_relative _chapters/chronicle.md %}{% endcapture %}
 {{ chapter | markdownify }}
-<ul class="part-contents"><li><a href="#chronicle-parallel">Parallel Pathways</a> <a class="toc-page" href="#chronicle-parallel"></a></li><li><a href="#chronicle-internet">Internet Footprints</a> <a class="toc-page" href="#chronicle-internet"></a></li><li><a href="#chronicle-blockchain">Blockchain Records</a> <a class="toc-page" href="#chronicle-blockchain"></a></li></ul>
-</section>
-
-{% include plate.html token="195" side="left" %}
-
-<section class="chapter" id="chronicle-parallel">
-{% capture chapter %}{% include_relative _chapters/chronicle-parallel.md %}{% endcapture %}
-{{ chapter | markdownify }}
+<ul class="part-contents"><li><a href="#chronicle-internet">Internet Footprints</a> <a class="toc-page" href="#chronicle-internet"></a></li><li><a href="#chronicle-blockchain">Blockchain Records</a> <a class="toc-page" href="#chronicle-blockchain"></a></li></ul>
 </section>
 
 <section class="chapter" id="chronicle-internet">
@@ -169,7 +177,7 @@ title: "Walking Memories — Print / PDF"
 
 {% include walk.html title="Nights in Namur" dates="4–10 January 2018" tokens="88,87,86,85,84,83,80,79" %}
 
-{% include plate.html token="32" side="left" %}
+{% include plate.html token="256" side="left" %}
 
 <section class="chapter part" id="artists-proofs">
 {% capture chapter %}{% include_relative _chapters/artists-proofs.md %}{% endcapture %}
@@ -182,7 +190,7 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
-{% include plate.html token="246" %}
+{% include plate.html token="64" %}
 
 <section class="chapter" id="artists-proofs-oss">
 {% capture chapter %}{% include_relative _chapters/artists-proofs-oss.md %}{% endcapture %}
@@ -194,17 +202,17 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
-{% include plate.html token="144" %}
+{% include plate.html token="4" %}
 
 {% include plate.html token="193" side="left" %}
-{% include plate.html token="225" %}
+{% include plate.html token="221" %}
 
 {% include plate.html token="81" side="left" %}
 
 <section class="chapter part" id="artist-profiling">
 {% capture chapter %}{% include_relative _chapters/artist-profiling.md %}{% endcapture %}
 {{ chapter | markdownify }}
-<ul class="part-contents"><li><a href="#artist-profiling-human">Human Identity</a> <a class="toc-page" href="#artist-profiling-human"></a></li><li><a href="#artist-profiling-training">Training Ground</a> <a class="toc-page" href="#artist-profiling-training"></a></li><li><a href="#artist-profiling-inception">Project Inception</a> <a class="toc-page" href="#artist-profiling-inception"></a></li></ul>
+<ul class="part-contents"><li><a href="#artist-profiling-human">Human Identity</a> <a class="toc-page" href="#artist-profiling-human"></a></li><li><a href="#artist-profiling-training">Training Ground</a> <a class="toc-page" href="#artist-profiling-training"></a></li><li><a href="#artist-profiling-rebirth">Loss, Silence, Rebirth</a> <a class="toc-page" href="#artist-profiling-rebirth"></a></li></ul>
 </section>
 
 {% include plate.html token="63" side="left" %}
@@ -219,17 +227,14 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
-<div class="black-page"></div>
-<div class="black-page"></div>
-
-<section class="chapter" id="artist-profiling-inception">
-{% capture chapter %}{% include_relative _chapters/artist-profiling-inception.md %}{% endcapture %}
+<section class="chapter" id="artist-profiling-rebirth">
+{% capture chapter %}{% include_relative _chapters/artist-profiling-rebirth.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
 {% include pair.html first="77" second="9" %}
 
-{% include walk.html title="Antwerp" dates="16–30 June 2022" tokens="235,237,240,244,242,241,245,263" %}
+{% include walk.html title="Brussels" dates="21 March – 9 April 2022" tokens="216,214,213,212,209,207,220,219" %}
 
 {% include plate.html token="223" side="left" %}
 
@@ -253,7 +258,7 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
-{% include plate.html token="226" %}
+{% include plate.html token="57" %}
 
 {% include plate.html token="117" side="left" %}
 {% include plate.html token="247" %}
