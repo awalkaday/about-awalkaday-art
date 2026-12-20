@@ -37,7 +37,7 @@ If this book has moved you, the photographs that sparked it are available as col
   </a>
 </div>
 <figure class="embed-media">
-  <img data-token="211" data-arweave="https://xjp7hza4gi5jdcag2jq3jmtdysje24arqrq2mxdxxqenaxadq7yq.arweave.net/ul_z5BwyOpGIBtJhtLJjxJJNcBGEYaZcd7wI0FwDh_E" src="/assets/photos/t0211-awalkaday-91-2022.jpg" alt="awalkaday 91-2022" loading="lazy">
+  <img data-token="211" data-arweave="https://xjp7hza4gi5jdcag2jq3jmtdysje24arqrq2mxdxxqenaxadq7yq.arweave.net/ul_z5BwyOpGIBtJhtLJjxJJNcBGEYaZcd7wI0FwDh_E" src="/assets/photos/t0211-awalkaday-91-2022.jpg" alt="The dark outline of a city at dusk, with a horseman’s statue and a pointed tower. Above, a wide clear sky and two short white trails." loading="lazy">
 <figcaption>awalkaday 91-2022{% include exhibition-mark.html variant="full" %}</figcaption>
 </figure>
 

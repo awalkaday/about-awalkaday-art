@@ -12,7 +12,7 @@ In early 2021, a smartphone, operating under [Android One](https://www.android.c
 The low-cost computing machine, manufactured by a supply chain for a Finnish corporation and bought at a Belgian chain of stores, was equipped with two rear cameras which were endowed with a 13-megapixel primary sensor and a 2-megapixel depth sensor.
 
 <figure class="embed-media">
-  <img data-token="194" data-arweave="https://arweave.net/3wrYeB0PvtdlrZ9dbL0rIeqWB5KDBn0sa33casdaJX0" src="/assets/photos/t0194-awalkaday-73-2022.jpg" alt="awalkaday 73-2022" loading="lazy">
+  <img data-token="194" data-arweave="https://arweave.net/3wrYeB0PvtdlrZ9dbL0rIeqWB5KDBn0sa33casdaJX0" src="/assets/photos/t0194-awalkaday-73-2022.jpg" alt="Two tall corner buildings with balconies face each other across a street. A woman walks past a café at the right." loading="lazy">
   <figcaption>awalkaday 73-2022</figcaption>
 </figure>
 
@@ -31,7 +31,7 @@ All photographs were edited by using Android software applications before being 
 
 Overall, the two cameras had basic features to balance highlights and shadows in photographs, and produced decent details in well-lit conditions. They assisted with scene recognition and optimization, but all cameras were obviously unprivileged by their mediocre sensors.
 
-<figure class="embed-media sized labelled" style="--w: 112mm"><img data-token="176" data-arweave="https://qvkqswypiambkjkycjmxs7vah6nml7rkl6gos6252pghv7f2mz5a.arweave.net/hVUJWw9AGBUlWBJZeX6gP5rF_ipfjOl7XdPMevy6Zno" src="/assets/photos/t0176-awalkaday-28-2022.jpg" alt="awalkaday 28-2022" loading="lazy"></figure>
+<figure class="embed-media sized labelled" style="--w: 112mm"><img data-token="176" data-arweave="https://qvkqswypiambkjkycjmxs7vah6nml7rkl6gos6252pghv7f2mz5a.arweave.net/hVUJWw9AGBUlWBJZeX6gP5rF_ipfjOl7XdPMevy6Zno" src="/assets/photos/t0176-awalkaday-28-2022.jpg" alt="A church with a pointed tower stands among trees on the tip of an island. Its reflection lies in the calm river." loading="lazy"></figure>
 
 <div class="hint hint-info photo-note" style="--w: 112mm">
 

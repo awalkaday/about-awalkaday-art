@@ -3,7 +3,7 @@ title: "Web Gallery"
 description: Since May 2021
 ---
 
-<figure class="embed-media"><img decoding="async" data-token="179" data-arweave="https://ysqlt77jtllpkzuoskytbkqovjouubb34uuqmi6igo7wwzrx3toa.arweave.net/xKC5_-ma1vVmjpKxMKoOql1KBDvlKQYjyDO_a2Y33Nw" src="/assets/photos/web/t0179-awalkaday-42-2022.jpg" srcset="/assets/photos/web/t0179-awalkaday-42-2022.jpg 800w, /assets/photos/t0179-awalkaday-42-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 42-2022" loading="lazy"><figcaption>awalkaday 42-2022</figcaption></figure>
+<figure class="embed-media"><img decoding="async" data-token="179" data-arweave="https://ysqlt77jtllpkzuoskytbkqovjouubb34uuqmi6igo7wwzrx3toa.arweave.net/xKC5_-ma1vVmjpKxMKoOql1KBDvlKQYjyDO_a2Y33Nw" src="/assets/photos/web/t0179-awalkaday-42-2022.jpg" srcset="/assets/photos/web/t0179-awalkaday-42-2022.jpg 800w, /assets/photos/t0179-awalkaday-42-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="A row of white terraced houses, seen straight from the front. Garages, steps and front doors repeat from left to right." loading="lazy"><figcaption>awalkaday 42-2022</figcaption></figure>
 
 Once the art project was resumed in the [spring of 2021](https://github.com/awalkaday/about-awalkaday-art/commit/32eced8e914f46d9364a5d5fb6ec11c5bd7be7a4), a limited number of the salvaged photos began to be steadily uploaded to a purpose-built web gallery, [`awalkaday.art`](https://awalkaday.art/), which ultimately hosts a catalog of 263 photographs from the collection in a custom-designed, interactive and responsive gallery.
 

@@ -14,7 +14,7 @@ Once upon a snowy day of 2015, enriched by acting in the background of state-pro
 Unfortunately, the gaming computer first mysteriously crashed in the winter of 2017, but was resurrected the next year, and finally, relapsed four years later, during a malware analysis in the winter of 2022. The nearly decade-old computing device, still alive and undiagnosed in his care, eventually regained basic functionality under [Ubuntu](https://ubuntu.com/desktop)-flavored [`linux`](https://www.redhat.com/en/topics/linux/what-is-linux) software.
 
 <figure class="embed-media">
-<img data-token="174" data-arweave="https://r66m6blkscdslv4l3y5pfdfuxed2ddxqp3uqyiyvyliwemlaotpq.arweave.net/j7zPBWqQhyXXi9468oy0uQehjvB-6QwjFcLRYjFgdN8" src="/assets/photos/t0174-awalkaday-32-2022.jpg" alt="awalkaday 32-2022" loading="lazy">
+<img data-token="174" data-arweave="https://r66m6blkscdslv4l3y5pfdfuxed2ddxqp3uqyiyvyliwemlaotpq.arweave.net/j7zPBWqQhyXXi9468oy0uQehjvB-6QwjFcLRYjFgdN8" src="/assets/photos/t0174-awalkaday-32-2022.jpg" alt="A skatepark with curved walls covered in graffiti, under a dark sky. Around it, trees, a wide square and old buildings." loading="lazy">
 <figcaption>awalkaday 32-2022</figcaption>
 </figure>
 

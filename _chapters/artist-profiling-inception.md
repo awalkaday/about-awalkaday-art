@@ -35,7 +35,7 @@ On the torturous path to confining the multilingual man for five, then stretched
 14. the shutdown of airspace traffic atop the powerful city of the second-in-line terrestrial nation-state&#x20;
 15. ...and other accusations, documented or imagined.
 
-<figure class="embed-media sized labelled" style="--w: 84mm"><img data-token="204" data-arweave="https://sd55vpc7xirkafqt6l42hrsiafn5kqkvdbliclrpomelxemu5opa.arweave.net/kPvavF-6IqAWE_L5o8ZIAVvVQVUYVoEuL3MIu5GU654" src="/assets/photos/t0204-awalkaday-59-2022.jpg" alt="awalkaday 59-2022" loading="lazy"></figure>
+<figure class="embed-media sized labelled" style="--w: 84mm"><img data-token="204" data-arweave="https://sd55vpc7xirkafqt6l42hrsiafn5kqkvdbliclrpomelxemu5opa.arweave.net/kPvavF-6IqAWE_L5o8ZIAVvVQVUYVoEuL3MIu5GU654" src="/assets/photos/t0204-awalkaday-59-2022.jpg" alt="A tiled underpass with metal walls and handrails. Every line leads to the daylight at the far end, where a lamp post stands." loading="lazy"></figure>
 
 <div class="hint hint-info photo-note" style="--w: 84mm">
 
@@ -59,7 +59,7 @@ In the absence of photographic evidence of the surreal story — made in and imp
 
 Until the day his exhausted mind and hypervigilant body gave an incorrect location—his father was in Rwanda, he told the male judge, though this was untrue. Then life spiraled: from the courtroom question «[Il est où ton papa?](https://genius.com/1828413)» ('Where is your father?') to spinning like a «[toupie](https://en.wiktionary.org/wiki/toupie)» ('spinning top')—untethered, directionless, out of control.
 
-<figure class="embed-media"><img data-token="187" data-arweave="https://rodfztakuygtmhqfbszvgxfobnojd47isei6lmuh52ngxpcs72ca.arweave.net/i4ZczAqmDTYeBQyzU1yuC1yR8-iREeWyh-6aa7xS_oQ" src="/assets/photos/t0187-awalkaday-47-2022.jpg" alt="awalkaday 47-2022" loading="lazy"><figcaption>awalkaday 47-2022</figcaption></figure>
+<figure class="embed-media"><img data-token="187" data-arweave="https://rodfztakuygtmhqfbszvgxfobnojd47isei6lmuh52ngxpcs72ca.arweave.net/i4ZczAqmDTYeBQyzU1yuC1yR8-iREeWyh-6aa7xS_oQ" src="/assets/photos/t0187-awalkaday-47-2022.jpg" alt="Wind turbines stand small on a black horizon. Above them, a blurred white sun shines through thin clouds." loading="lazy"><figcaption>awalkaday 47-2022</figcaption></figure>
 
 ### Loss, Silence, Rebirth
 
@@ -68,7 +68,7 @@ After half a year of posting on [Instagram](#evolution-instagram) and coding on 
 Three years later, during the season of blooming lush gardens in 2021, the photographic odyssey relaunched. Funded by earnings from a painting job, the lonely photo walks were run from an attic room in Bastogne — near the Belgian-Luxembourg border — until the season of dry skin shivering in 2022.&#x20;
 
 <figure class="embed-media">
-  <img data-token="181" data-arweave="https://arweave.net/HZUJofLsOWTGYRYAOMzbtKN7Ad0jMmtDlg4HDgT5Vp8" src="/assets/photos/t0181-awalkaday-40-2022.jpg" alt="awalkaday 40-2022" loading="lazy">
+  <img data-token="181" data-arweave="https://arweave.net/HZUJofLsOWTGYRYAOMzbtKN7Ad0jMmtDlg4HDgT5Vp8" src="/assets/photos/t0181-awalkaday-40-2022.jpg" alt="A single stone house on a steep wooded hill, in the fog. The house catches a little light; the trees around it are almost black." loading="lazy">
   <figcaption>awalkaday 40-2022</figcaption>
 </figure>
 

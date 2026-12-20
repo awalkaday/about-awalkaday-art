@@ -89,7 +89,7 @@ This book displays a mix of texts copied and modified from [about.awalkaday.art]
 Its pages tell the tale of a human wanderer, portray traces of what was seen, felt, done, and lived from an objective perspective, and also hint at what has come to pass.&#x20;
 
 <figure class="embed-media">
-<img decoding="async" data-token="186" data-arweave="https://wsxgsr6e2fq4xoktdz3sqpudk7wusjy5lsip2zdramftcwphlkdq.arweave.net/tK5pR8TRYcu5Ux53KD6DV-1JJx1ckP1kcQMLMVnnWoc" src="/assets/photos/web/t0186-awalkaday-48-2022.jpg" srcset="/assets/photos/web/t0186-awalkaday-48-2022.jpg 800w, /assets/photos/t0186-awalkaday-48-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 48-2022" loading="lazy">
+<img decoding="async" data-token="186" data-arweave="https://wsxgsr6e2fq4xoktdz3sqpudk7wusjy5lsip2zdramftcwphlkdq.arweave.net/tK5pR8TRYcu5Ux53KD6DV-1JJx1ckP1kcQMLMVnnWoc" src="/assets/photos/web/t0186-awalkaday-48-2022.jpg" srcset="/assets/photos/web/t0186-awalkaday-48-2022.jpg 800w, /assets/photos/t0186-awalkaday-48-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="A line of bare trees, some covered with ivy, behind a strip of grass. The ground is slightly blurred, as if seen from a moving train." loading="lazy">
 <figcaption>awalkaday 48-2022</figcaption>
 </figure>
 
