@@ -3,7 +3,7 @@ title: "Parallel Pathways"
 ---
 
 <figure class="embed-media labelled">
-  <img decoding="async" data-token="195" data-arweave="https://arweave.net/g_a3kCxXvhagS4B62-glUh3IsomrXyXujClsWZKP1rI" src="/assets/photos/web/t0195-awalkaday-71-2022.jpg" srcset="/assets/photos/web/t0195-awalkaday-71-2022.jpg 800w, /assets/photos/t0195-awalkaday-71-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="awalkaday 71-2022" loading="lazy"></figure>
+  <img decoding="async" data-token="195" data-arweave="https://arweave.net/g_a3kCxXvhagS4B62-glUh3IsomrXyXujClsWZKP1rI" src="/assets/photos/web/t0195-awalkaday-71-2022.jpg" srcset="/assets/photos/web/t0195-awalkaday-71-2022.jpg 800w, /assets/photos/t0195-awalkaday-71-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="A narrow corner building stands where two cobbled streets part. Its front is dark and closed; clouds move above the roof." loading="lazy"></figure>
 
 <div class="hint hint-info photo-note">
 
