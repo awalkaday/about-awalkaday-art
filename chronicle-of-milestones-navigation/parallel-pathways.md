@@ -18,4 +18,4 @@ Both roads, from where and when `awalkaday 71-2022` was shot, lead somewhere out
 
 <p align="center"></p>
 
-<p align="center"><strong><code>8</code></strong></p>
+<p align="center"><strong><code>1</code></strong></p>

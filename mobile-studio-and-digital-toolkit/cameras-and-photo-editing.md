@@ -38,4 +38,4 @@ Overall, the two cameras had basic features to balance highlights and shadows in
 
 <p align="center"></p>
 
-<p align="center"><strong><code>5</code></strong></p>
+<p align="center"><strong><code>7</code></strong></p>

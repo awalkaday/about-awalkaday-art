@@ -30,4 +30,4 @@ It's worth pointing out that most of the creative tools and works were more than
 
 <p align="center"></p>
 
-<p align="center"><strong><code>6</code></strong></p>
+<p align="center"><strong><code>8</code></strong></p>
