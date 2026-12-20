@@ -4,7 +4,7 @@ The small site for printlab.awalkaday.art once the finished book lives at book.a
 
 This branch, `workshop`, grew out of `printlab` at v0.6.0: the history of the book lies underneath it. **Never merge it into `printlab` or `book`**, nor them into it: the files have nothing in common.
 
-GitHub publishes one site per repository, and this repository publishes the book. A small second repository, `awalkaday/printlab`, will only put this branch online: see `publish/pages.yml`.
+GitHub publishes one site per repository, and this repository publishes the book. A small second repository, `awalkaday/printlab`, will only put this branch online: see its `.github/workflows/pages.yml`.
 
 `python3 build.py` writes the site into `_site/`. The page, its words and the list of versions are in `src/`.
 
