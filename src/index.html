@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>printlab, the workshop of Walking Memories</title>
+<meta name="description" content="How the artist's book Walking Memories is made: every version side by side, the steps from photograph to page, and the rules of the workshop.">
+<link rel="icon" href="assets/favicon.ico">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+  <div class="name"><img src="assets/walker.png" width="640" height="694" alt="The awalkaday logo: a walking figure in front of a city, under sun and cloud"><h1>printlab</h1></div>
+  <div>
+    <p class="lede">The workshop of <em>Walking Memories</em>, an artist's book by Chris-Armel Iradukunda (daqhris). Its versions are laid out here, with the way it is made.</p>
+    <p><a class="button" href="https://book.awalkaday.art">Read the book</a></p>
+  </div>
+</header>
+
+<main id="main">
+<section class="table" aria-labelledby="t-table">
+  <div class="bar">
+    <h2 id="t-table">The whole book on the table</h2>
+    <fieldset class="picker"><legend>Version</legend><div id="picker"></div></fieldset>
+    <label class="toggle"><input type="checkbox" id="only"> Show what changed</label>
+  </div>
+  <p id="said" aria-live="polite"></p>
+  <div id="sheet" role="img" aria-label="The 128 pages of the selected version, as facing pages, starting with the open cover"></div>
+  <p id="pages"></p>
+</section>
+
+<section class="wide" aria-labelledby="t-versions">
+  <h2 id="t-versions">Versions</h2>
+  <p class="intro">A published version is never replaced: a correction becomes a new version. All of them are drafts until v1.0.0.</p>
+  <dl class="dates">
+    <div><dt>First photograph online</dt><dd>19 July 2017</dd></div>
+    <div><dt>The book begins</dt><dd>2024</dd></div>
+    <div><dt>printlab begins</dt><dd>March 2026</dd></div>
+    <div><dt>This page was updated</dt><dd>{{UPDATED}}</dd></div>
+  </dl>
+  <ul class="versions">{{VERSIONS}}</ul>
+</section>
+
+<section class="wide" aria-labelledby="t-made">
+  <h2 id="t-made">From photograph to page</h2>
+  <ol class="steps">
+    <li><h3>Fetch</h3><p>The 263 photographs are tokens on Ethereum, stored on Arweave. A script downloads each original and checks that it is the right file.</p></li>
+    <li><h3>Write</h3><p>The text is a set of plain files. Every change is a commit, so the history of each sentence can be read.</p></li>
+    <li><h3>Lay out</h3><p>Jekyll builds the web pages. Paged.js sets the same text in square pages of 210 mm, and a browser prints the PDF.</p></li>
+    <li><h3>Check</h3><p>An automatic check counts the pages, follows the links, looks for colour, and tests whether a screen reader can read the book.</p></li>
+    <li><h3>Publish</h3><p>The artist reads, then merges. A version tag releases the PDF.</p></li>
+  </ol>
+</section>
+
+<section class="wide" aria-labelledby="t-walker">
+  <h2 id="t-walker">The walker is in the picture</h2>
+  <p class="intro">In almost all the photographs, the photographer is behind the camera. In these two, he left his shadow, and his feet.</p>
+  <div class="pair"><figure><img src="assets/photo-10.jpg" width="1000" height="1000" loading="lazy" alt="A glass bus shelter with a curved roof on a sunny square. On the road, the shadow of the photographer falls next to the shadow of a sign."><figcaption>awalkaday 165-2021</figcaption></figure><figure><img src="assets/photo-63.jpg" width="1000" height="1000" loading="lazy" alt="The stretched legs of the photographer on a bench, in a park. In front, sunlit grass, trees with white painted trunks and people at rest."><figcaption>awalkaday 202-2021</figcaption></figure></div>
+</section>
+
+<section class="wide" aria-labelledby="t-rules">
+  <h2 id="t-rules">Rules of the workshop</h2>
+  <div class="tones">
+    <div class="tone white"><h3>White</h3><p>Photographs and story.</p></div>
+    <div class="tone grey"><h3>Grey</h3><p>Covers and parts.</p></div>
+    <div class="tone black"><h3>Black</h3><p>Life interrupted, and nothing else.</p></div>
+  </div>
+  <ul class="rules">
+    <li>All 263 photographs are in the book.</li>
+    <li>A photograph is shown whole, with its white margin. It is never cropped or retouched.</li>
+    <li>Everything outside the series is black and white too.</li>
+    <li>The book has 128 pages. A new page takes the place of another.</li>
+    <li>A description says what can be seen, and adds nothing.</li>
+  </ul>
+</section>
+
+<section class="wide" aria-labelledby="t-build">
+  <h2 id="t-build">Build it yourself</h2>
+  <div class="two">
+    <div>
+      <p>The code is open source. You may use it for a book of your own. You need Ruby, Node.js and Python.</p>
+      <p><a href="https://github.com/awalkaday/about-awalkaday-art/tree/printlab">The code on GitHub</a><br>
+      <a href="https://github.com/awalkaday/about-awalkaday-art/blob/printlab/.github/README.md">The guide to the workshop</a><br>
+      <a href="https://book.awalkaday.art/contact">Write to the artist</a></p>
+    </div>
+    <pre tabindex="0"><code>git clone -b printlab https://github.com/awalkaday/about-awalkaday-art
+cd about-awalkaday-art
+bundle install &amp;&amp; npm install playwright
+npx playwright install chromium
+bundle exec jekyll build --baseurl ""
+python3 -m http.server 4000 --directory _site &amp;
+node scripts/make-pdf.js http://localhost:4000/impression/ book.pdf</code></pre>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>Photographs and writings: <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>. Source code: <a href="https://github.com/awalkaday/about-awalkaday-art/blob/printlab/LICENSE">EUPL-1.2</a>.</p>
+  <p><a href="https://book.awalkaday.art">The book</a> <a href="https://awalkaday.art">The gallery</a></p>
+</footer>
+<script id="data" type="application/json">{{DATA}}</script>
+<script src="table.js"></script>
+</body>
+</html>
