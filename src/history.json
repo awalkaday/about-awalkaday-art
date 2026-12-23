@@ -40,5 +40,11 @@
   "title": "The first PDF",
   "text": "128 pages and all 263 photographs.",
   "link": "https://github.com/awalkaday/about-awalkaday-art/releases/tag/v0.3.0"
+ },
+ {
+  "date": "20 December 2026",
+  "title": "Four readers",
+  "text": "A literary critic, a photobook designer, a copy editor and a curator read the draft; the artist chooses what to follow. They read it again on 23 December.",
+  "link": "https://github.com/awalkaday/about-awalkaday-art/tree/printlab/docs/reviews"
  }
 ]
