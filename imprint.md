@@ -18,7 +18,7 @@ _Until the activation of its author's human ID._
 
 <p align="right">Author, <br>Photographer, <br> Designer, Producer, <br> Writer, Editor &#x26; Publisher: <br><strong>©</strong> <a href="https://daqhris.com/"><strong>Chris-Armel Iradukunda</strong></a> ↔ <a href="https://github.com/daqhris"><strong>daqhris</strong></a></p>
 
-<p align="right">Online publication of the first draft: <a href="https://github.com/awalkaday/about-awalkaday-art/compare/about...book">July <strong>2024</strong></a><br>Last modification of book content: <a href="https://github.com/awalkaday/about-awalkaday-art/commits/printlab/">December <strong>2026</strong></a><br>Open-sourced by <code>gitbook-bot</code> on behalf of <code>daqhris</code><br>Typeset and coded with <code>claude</code>, directed by <code>daqhris</code></p>
+<p align="right">Online publication of the first draft: <a href="https://github.com/awalkaday/about-awalkaday-art/compare/about...book">July <strong>2024</strong></a><br>Last modification of book content: <a href="https://github.com/awalkaday/about-awalkaday-art/commits/printlab/">December <strong>2026</strong></a><br>Open-sourced by <code>gitbook-bot</code> on behalf of <code>daqhris</code><br>Typeset and coded with <code>claude</code>, directed by <code>daqhris</code>; editorial proposals and the spoken descriptions of the photographs drafted with Claude (Anthropic), chosen and approved by the artist<br>Set in Newsreader, Libre Franklin and Fira Mono (SIL Open Font License)</p>
 
 <div class="hint hint-info">
 
@@ -28,13 +28,15 @@ _Until the activation of its author's human ID._
 
 <p><strong>Source code</strong> (EUPL 1.2): it may be used, modified and shared, under the same license, with a copy of it and an indication of the modifications made.</p>
 
+<p><strong>Not covered by these licences:</strong> the BRUZZ newspaper pages (photograph by Bart Dewaele), the sculpture <em>Les Filles de l’eau</em> by Nat Neujean, the gallery template code, the contract template by Manifold, and all logos, badges and emblems. They belong to their owners and appear here as records of a relation, not as endorsements.</p>
+
 <p>Its legal rights shall be governed by <a href="https://www.wipo.int/wipolex/en/text/125254">Belgian law</a>, as the licensor has no affiliation with another Member State of the European Union. The ‘right of the soil’ (in Latin, _jus soli_) applies to this book, without prejudice to the ethical virtues of <a href="#public-licensing">public licensing</a>. The moral right of the author has been asserted.</p>
 
 </div>
 
 ### Online Shop
 
-If this book has moved you, the photographs that sparked it are available as collectible tokens. Each token preserves a visual proof that someone walked, observed, and documented a human life that did not vanish from our collective memory. Your collection supports the artist and keeps his artworks alive.
+If this book has moved you, the photographs that sparked it are available as collectible tokens. Each token preserves a visual proof that someone walked, observed, and documented a human life that did not vanish from our collective memory. Your collection supports the artist and keeps his artworks alive. A WALK token is the certificate of one photograph on Ethereum (contract 0xE31801C2E58b151C3deD2cB29dA56147b7f27eB1, one token per photograph, numbered as in the Postscript). It does not carry the copyright: for collectors as for every reader, the photographs stay under CC BY-NC-ND 4.0.
 
 <div class="embed-link">
   <a href="https://collect.awalkaday.art" rel="noopener" target="_blank">collect.awalkaday.art
@@ -51,7 +53,7 @@ _A token of gratitude goes to:_&#x20;
 
 <h4 align="center">Caregiving Friends &#x26; Groups</h4>
 
-<p align="center">Adva Z. &#x26; Daan V., AJ (@ajlkn), Anna R. &#x26; Christophe M., Agami A. &#x26; Grysbok H., Amandine N., Alice D. &#x26; Cyril M., Andrée D., Anthony H., Back to Camp&nbsp;– Les Scouts Fédération, Begüm E., Britt H., Cécile G., Christine C., CHU St-Pierre de Bruxelles, Claire L.-M., Croix-Rouge de Belgique, Doc’Riders&nbsp;– Médecins du Monde, Effi W. &#x26; Amir B., ETHGlobal, FOSDEM, Hectolitre, Jean de Dieu N., Jovial &#x26; Jadès, Karina B., Khadja N., Marthe P., Maison Médicale 1190, Maxime P., Michel D., New Must Computer SPRL, Nicolas G., Obscura Team (Tony, Omar &#x26; Wim), Opération Thermos, Ornella V., Sylvie T. &#x26; Patrick F., Peter K., Rotary Club Bastogne, Samusocial Brussels, Public Welfare Workers (Caroline R., Nadège N., Tom V., Youssra E.), Ram Patra, Scolastique N. &#x26; Anselme N., Simon T., Shila A., Salim, Suleiman Z., Université de Namur, Valérie H. and Willeke V.</p>
+<p align="center">Adva Z. &#x26; Daan V., Agami A. &#x26; Grysbok H., AJ (@ajlkn), Alice D. &#x26; Cyril M., Amandine N., Andrée D., Anna R. &#x26; Christophe M., Anthony H., Back to Camp&nbsp;– Les Scouts Fédération, Begüm E., Britt H., Cécile G., Christine C., CHU St-Pierre de Bruxelles, Claire L.-M., Croix-Rouge de Belgique, Doc’Riders&nbsp;– Médecins du Monde, Effi W. &#x26; Amir B., ETHGlobal, FOSDEM, Hectolitre, Jean de Dieu N., Jovial &#x26; Jadès, Karina B., Khadja N., Maison Médicale 1190, Marthe P., Maxime P., Michel D., New Must Computer SPRL, Nicolas G., Obscura Team (Tony, Omar &#x26; Wim), Opération Thermos, Ornella V., Peter K., Public Welfare Workers (Caroline R., Nadège N., Tom V., Youssra E.), Ram Patra, Rotary Club Bastogne, Salim, Samusocial Brussels, Scolastique N. &#x26; Anselme N., Shila A., Simon T., Suleiman Z., Sylvie T. &#x26; Patrick F., Université de Namur, Valérie H. and Willeke V.</p>
 
 <h4 align="center">Faraway Blood Relatives</h4>
 
@@ -67,7 +69,7 @@ _A token of gratitude goes to:_&#x20;
 
 #### Coding School
 
-<div align="left"><figure><picture><source srcset="/.gitbook/assets/freecodecamp_logo (1).png" media="(prefers-color-scheme: dark)"><img decoding="async" loading="lazy" src="/.gitbook/assets/freecodecamp_alternative_logo.png" alt="freeCodeCamp logo" width="188"></picture><figcaption><a href="https://www.freecodecamp.org/certification/daqhris/responsive-web-design">Web Design &#x26; Development</a> <em>('16, '18, '20-'21)</em></figcaption></figure></div>
+<div align="left"><figure><picture><source srcset="/.gitbook/assets/freecodecamp_logo (1).png" media="(prefers-color-scheme: dark)"><img decoding="async" loading="lazy" src="/.gitbook/assets/freecodecamp_alternative_logo.png" alt="freeCodeCamp logo" width="188"></picture><figcaption><a href="https://www.freecodecamp.org/certification/daqhris/responsive-web-design">Web Design &#x26; Development</a> <em>('16, '20–'21)</em></figcaption></figure></div>
 
 <h4 align="right">Internet Registry</h4>
 

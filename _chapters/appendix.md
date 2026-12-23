@@ -3,6 +3,7 @@
 *Three extra spatial stories about the impact of the Belgian-made pixels on Earth and Ethereum*
 
 ### The Cover Photo's Secret
+{: #appendix-cover-photo}
 
 The photograph on the [cover](#cover), **`awalkaday 251-2022`**, was shot, edited and published online before a sculpture was installed on the same site inside a public park in Namur (Wallonia, Belgium).
 
@@ -27,6 +28,7 @@ The two artworks share roots in a **19th-century park** named after the first Qu
 </div>
 
 ### Four Ethereal Domains
+{: #appendix-domains}
 
 Beyond physical locations, digital naming also celebrated Belgian places. Four [ENS domains](https://ens.domains/) owned by [`daqhris.eth`](https://app.ens.domains/daqhris.eth) since the summer of 2022, named after **towns and rivers**, have been decorated with [`awalkaday`](https://app.zerion.io/0xb5ee030c71e76c3e03b2a8d425dbb9b395037c82/nfts?collections=85657215) photographs. The local landscape was mapped and displayed on an **Ethereum blockchain naming protocol** to celebrate a rare week of international conferences: [EthCC\[7\]](https://ethcc.io/archive?page=1&event=EthCC%5B7%5D) & [ETHGlobal Brussels](https://ethglobal.com/events/brussels) in the summer of 2024.
 
@@ -35,6 +37,7 @@ Beyond physical locations, digital naming also celebrated Belgian places. Four [
 <div class="photo-row cards"><figure><img src="/.gitbook/assets/bastogne.eth.png" alt="ENS name card for bastogne.eth with a photograph of a curving path across a field, houses on the horizon" width="256"><figcaption><p><a href="https://app.zerion.io/nfts/ethereum/0x57f1887a8bf19b14fc0df6fd9b2acc9af147ea85:47981481869610083995936073997732283750222809913612277762499411613608388596160"><strong>bastogne</strong>.eth</a></p></figcaption></figure> <figure><img src="/.gitbook/assets/schaerbeek.eth.png" alt="ENS name card for schaerbeek.eth with a photograph of a tower block and bare trees along a paved street" width="256"><figcaption><p><a href="https://app.zerion.io/nfts/ethereum/0xd4416b13d2b3a9abae7acd5d6c2bbdbe25686401:22609889999588536487736404583550363407381519385506395789547348851782388298946?address=0xb5ee030c71e76c3e03b2a8d425dbb9b395037c82"><strong>schaerbeek</strong>.eth</a></p></figcaption></figure></div>
 
 ### Unbanked Ether Underfoot
+{: #appendix-unbanked}
 
 Established in July 2021, and signed with a cryptographic algorithm in August, a personal story inspired the founding of the `daqhris.eth` **Cryptoassets Growth Fund,** which later enabled all financial steps. The fund's formal and financial structure (table of contents, definitions, disclaimers) was documented and lives online at [daqhris.com/cryptoassets-growth-fund](https://daqhris.com/cryptoassets-growth-fund/).&#x20;
 
