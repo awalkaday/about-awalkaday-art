@@ -5,7 +5,7 @@
 # -------------------------------------------------------
 
 title: "Walking Memories"
-description: "Open-source artbook retracing the digital footprints of an exiled wanderer's eight-year odyssey—263 photographs, a blockchain archive, and an asylum file—told in parallel across his Belgian pixels."
+description: "Artbook with open-source code, retracing the digital footprints of an exiled wanderer's eight-year odyssey—263 photographs, a blockchain archive, and an asylum procedure—told in parallel across his Belgian pixels."
 author: "Chris-Armel Iradukunda (daqhris)"
 logo: /assets/icons/icon-512.png        # Organization logo for the JSON-LD that jekyll-seo-tag writes
 lang: "en"

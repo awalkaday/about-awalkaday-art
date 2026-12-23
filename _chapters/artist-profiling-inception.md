@@ -4,7 +4,7 @@
 
 Accompanied by his mother, who flew back shortly after, he landed in Brussels in the winter of 2016. The kindred separated following a summer-autumn stopover in Cairo, where his parents and siblings had settled in the prestigious district of المهندسين — 'The Engineers' in Arabic — before his departure, across the sea, seated on an Egyptian airline, to the executive capital of Europe.&#x20;
 
-His aims and dreams in Europe — beyond pursuing university education again — included seeking safe haven away from persecution by his motherland's diplomats and their Chinese counterparts while studying abroad two seasons earlier.
+His aims and dreams in Europe — beyond pursuing university education again — included seeking safe haven away from persecution by his motherland's diplomats and their Chinese counterparts, which had found him two seasons earlier in Beijing, between lessons in computer engineering.
 
 <figure class="embed-media">
   <img data-token="260" data-arweave="https://arweave.net/PzcrZqCeMDwty56zrlbyngXjTYxpPCEKKo6MevHVf-Q" src="/assets/photos/t0260-awalkaday-185-2022.jpg" alt="A long old escalator between tiled walls with posters. People stand far away at its end, under a line of lamps." loading="lazy">
@@ -35,13 +35,12 @@ On the torturous path to confining the multilingual man for five, then stretched
 14. the shutdown of airspace traffic atop the powerful city of the second-in-line terrestrial nation-state&#x20;
 15. ...and other accusations, documented or imagined.
 
-<figure class="embed-media sized labelled" style="--w: 84mm"><img data-token="204" data-arweave="https://sd55vpc7xirkafqt6l42hrsiafn5kqkvdbliclrpomelxemu5opa.arweave.net/kPvavF-6IqAWE_L5o8ZIAVvVQVUYVoEuL3MIu5GU654" src="/assets/photos/t0204-awalkaday-59-2022.jpg" alt="A tiled underpass with metal walls and handrails. Every line leads to the daylight at the far end, where a lamp post stands." loading="lazy"></figure>
-
+<div class="inset-note"><figure class="embed-media sized labelled" style="--w: 84mm"><img data-token="204" data-arweave="https://sd55vpc7xirkafqt6l42hrsiafn5kqkvdbliclrpomelxemu5opa.arweave.net/kPvavF-6IqAWE_L5o8ZIAVvVQVUYVoEuL3MIu5GU654" src="/assets/photos/t0204-awalkaday-59-2022.jpg" alt="A tiled underpass with metal walls and handrails. Every line leads to the daylight at the far end, where a lamp post stands." loading="lazy"></figure>
 <div class="hint hint-info photo-note" style="--w: 84mm">
 
 <p><b>awalkaday 59-2022</b> → <em>From inside a tunnel, a pedestrian underpass in Namur, everything points toward the opening at the far end. One figure near the light, barely visible. Looked at closely, it is a lamp post. The list has just ended. The geometry here has only one direction.</em></p>
 
-</div>
+</div></div>
 
 ### Humanitarian Camp 'Belgrade'
 

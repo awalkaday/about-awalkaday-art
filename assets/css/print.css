@@ -169,11 +169,11 @@
   margin: 17mm 24mm 25mm 16mm;
 
   @top-left {
-    content: string(book-title);
+    content: string(part-title, first-except);
     font-family: var(--font-mono);
-    font-size: 7.5pt;
+    font-size: 7pt;
     color: var(--color-muted);
-    letter-spacing: 0.1em;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
   }
   @bottom-left {
@@ -189,11 +189,11 @@
   margin: 17mm 16mm 25mm 24mm;
 
   @top-right {
-    content: string(chapter-title);
+    content: string(chapter-title, first-except);
     font-family: var(--font-mono);
-    font-size: 7.5pt;
+    font-size: 7pt;
     color: var(--color-muted);
-    letter-spacing: 0.1em;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
   }
   @bottom-right {
@@ -260,18 +260,16 @@ html, body {
 
 /* ── String sets for running headers ──────────────────────────── */
 
-/* The book title is set once on the cover */
-.book-title {
-  /* literal string: the cover title contains a <br>, which content() would
-     join without a space ("WalkingMemories") */
-  string-set: book-title "Walking Memories";
-}
-
-/* Each chapter heading updates the running chapter title */
-.chapter h1,
-.chapter h2:first-of-type {
-  string-set: chapter-title content();
-}
+/* Running heads, in the outer corner, above the column of photographs:
+   left-hand pages name the part (or the book, for chapters outside a part),
+   right-hand pages name the chapter. Neither is printed on the page where it
+   begins, so chapter and part openings stay clean (first-except).
+   Paged.js keeps one selector per string: list them in a single rule.
+   Every chapter opens with <span class="part-mark">, holding its part's title,
+   or "Walking Memories" outside a part (impression.md). */
+.chapter h1 { string-set: chapter-title content(); }
+.chapter.part h1, .chapter .part-mark { string-set: part-title content(); }
+.part-mark { display: none; }
 
 
 /* ── Cover page ───────────────────────────────────────────────── */
@@ -1299,8 +1297,12 @@ pre {
 #reading-guide ul { margin-top: 0.5mm; margin-bottom: 0.5mm; }
 #reading-guide li { margin-bottom: 0.3mm; font-size: 9.5pt; line-height: 1.42; }
 /* the link cards of Internet Footprints fit one page */
-#chronicle-internet .embed-link { margin: 1.5mm 0 2.5mm; }
-#chronicle-internet p { margin-bottom: 2.5mm; }
+#chronicle-internet .embed-link { margin: 0.6mm 0 1mm; padding: 0.8mm 3mm; }
+#chronicle-internet p { margin-bottom: 1mm; }
+/* GitHub on one page */
+#evolution-github .embed-link { margin: 0.6mm 0 1mm; padding: 0.8mm 3mm; }
+#evolution-github p { margin-bottom: 1mm; }
+#evolution-github h1 { margin-bottom: 4mm; }
 /* Catalogue: the first table sits under the title */
 #catalogue th, #catalogue td { padding: 0.8mm 2.5mm; }
 #catalogue h2 { margin-top: 4mm; margin-bottom: 2mm; }
@@ -1313,7 +1315,7 @@ pre {
 #artist-profiling-inception ol { page-break-before: always; break-before: page; }
 /* a short quoted message is not cut in two */
 #evolution-twitter pre { break-inside: avoid; page-break-inside: avoid; }
-#chronicle-internet h1 { margin-bottom: 5mm; }
+#chronicle-internet h1 { margin-bottom: 4mm; }
 /* the four name cards of the Appendix, two by two */
 .photo-row.cards { margin: 2mm 0 4mm; }
 .photo-row.cards figure { flex: 0 0 52mm; margin: 0; }
@@ -1486,3 +1488,38 @@ pre {
 .plate-page.has-note figcaption { left: 29.4mm; bottom: auto; top: 182mm; }
 .plate-page.has-note figcaption.noted { right: 29.4mm; top: 178.6mm; }
 
+
+/* One measure, with the photographs in the margin.
+   Running text is 125 mm wide on every text page, set against the spine.
+   The outer 45 mm, and 6 mm of the outer margin, is a column for the chapter's
+   photographs, at 46 mm,
+   so the text never narrows beside them. A photograph and its note travel
+   together (div.inset-note). Photographs side by side stay in the text column.
+   Designed pages keep their own widths (section without .measure). */
+.pagedjs_right_page .chapter.measure { padding-right: 45mm; }
+.pagedjs_left_page  .chapter.measure { padding-left: 45mm; }
+.chapter.measure :is(figure.embed-media:not(.plate):not(.inset-note figure):not(.photo-row figure), .inset-note) {
+  width: 46mm; margin-top: 1mm; margin-bottom: 3mm;
+}
+.pagedjs_right_page .chapter.measure :is(figure.embed-media:not(.plate):not(.inset-note figure):not(.photo-row figure), .inset-note) {
+  float: right; clear: right; margin-left: 0; margin-right: -51mm;
+}
+.pagedjs_left_page .chapter.measure :is(figure.embed-media:not(.plate):not(.inset-note figure):not(.photo-row figure), .inset-note) {
+  float: left; clear: left; margin-right: 0; margin-left: -51mm;
+}
+.chapter.measure figure.embed-media:not(.plate):not(.photo-row figure) img { width: 46mm; max-width: 46mm; max-height: 60mm; }
+.chapter.measure .inset-note figure.embed-media:not(.plate) { float: none; width: 46mm; margin: 0 0 2mm; }
+.chapter.measure .inset-note .hint.photo-note { width: auto; margin: 0; }
+/* Photographs side by side that belong in the margin: class "side" on the row. */
+.chapter.measure .photo-row.side { display: contents; }
+.chapter.measure .photo-row.side figure.embed-media:not(.plate) { width: 46mm; margin: 1mm 0 3mm; }
+.pagedjs_right_page .chapter.measure .photo-row.side figure.embed-media:not(.plate) { float: right; clear: right; margin-right: -51mm; }
+.pagedjs_left_page  .chapter.measure .photo-row.side figure.embed-media:not(.plate) { float: left;  clear: left;  margin-left: -51mm; }
+.chapter.measure .photo-row.side figure.embed-media:not(.plate) img { width: 46mm; max-width: 46mm; max-height: 60mm; }
+/* Internet Footprints: 324-2021 and 312-2021 (Namur, under and over bridges) side by side under the last link card,
+   across the text and the photographs' column, at mid-height like the full-page photograph overleaf */
+#chronicle-internet .photo-row { justify-content: space-between; gap: 6mm; margin-top: 31.5mm; }
+.pagedjs_right_page #chronicle-internet .photo-row { margin-right: -45mm; }
+.pagedjs_left_page  #chronicle-internet .photo-row { margin-left: -45mm; }
+.fx-inset #chronicle-internet .photo-row figure.embed-media:not(.plate) { flex: 0 0 82mm; }
+.fx-inset #chronicle-internet .photo-row figure.embed-media:not(.plate) img { width: 82mm; max-width: 82mm; max-height: none; }

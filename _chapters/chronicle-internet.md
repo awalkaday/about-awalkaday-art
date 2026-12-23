@@ -27,3 +27,6 @@ A congratulatory message citing the virtual exhibition hall of the photo series 
 <div class="embed-link">
   <a href="https://www.instagram.com/walk.day/p/CkWOfX2DCPU/" rel="noopener" target="_blank">The final photo of Oct 2022 on Instagram. Its original file plus 4 others of that October were lost and not preserved on Ethereum.</a>
 </div>
+
+
+<div class="photo-row"><figure class="embed-media"><img data-token="122" data-arweave="https://arweave.net/a72jEhJjBZr3Sdo2bsrmSdDfikVLFHoWO2MP2ISrRXg" src="/assets/photos/t0122-awalkaday-324-2021.jpg" alt="A very wide view of a road bridge over a river, on concrete pillars. Below it, a weir; at the right, the end of a path." loading="lazy"><figcaption>awalkaday 324-2021</figcaption></figure><figure class="embed-media"><img data-token="126" data-arweave="https://arweave.net/iijCY2pve1NRKANyDWjdblhT3cnf4VLHCozKlTMrmBg" src="/assets/photos/t0126-awalkaday-312-2021.jpg" alt="A concrete staircase with graffiti on its steps curves up under a raised walkway. Beside it, a ribbed column and a high concrete wall." loading="lazy"><figcaption>awalkaday 312-2021</figcaption></figure></div>
