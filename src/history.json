@@ -44,7 +44,7 @@
  {
   "date": "20 December 2026",
   "title": "Four AI readers",
-  "text": "Four AI readers (Claude), each in one role, a literary critic, a photobook designer, a copy editor and a curator, read the draft; the artist chooses what to follow. They read it again on 23 December.",
+  "text": "Four AI readers (Claude), each in one role, a literary critic, a photobook designer, a copy editor and a curator, read the draft; the artist chooses what to follow. They read it again on 23 December, twice: for v0.7.0 and, after v0.8.1, a third time for v0.8.2.",
   "link": "https://github.com/awalkaday/about-awalkaday-art/tree/printlab/docs/reviews"
  }
 ]
