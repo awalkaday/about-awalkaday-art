@@ -1516,9 +1516,9 @@ pre {
 .pagedjs_right_page .chapter.measure .photo-row.side figure.embed-media:not(.plate) { float: right; clear: right; margin-right: -51mm; }
 .pagedjs_left_page  .chapter.measure .photo-row.side figure.embed-media:not(.plate) { float: left;  clear: left;  margin-left: -51mm; }
 .chapter.measure .photo-row.side figure.embed-media:not(.plate) img { width: 46mm; max-width: 46mm; max-height: 60mm; }
-/* Internet Footprints: the second and the second-to-last photographs of the series,
-   side by side under the last link card, across the text and the photographs' column */
-#chronicle-internet .photo-row { justify-content: space-between; gap: 6mm; margin-top: 6mm; }
+/* Internet Footprints: 324-2017 and 325-2017 (Namur) side by side under the last link card,
+   across the text and the photographs' column, at mid-height like the full-page photograph overleaf */
+#chronicle-internet .photo-row { justify-content: space-between; gap: 6mm; margin-top: 31.5mm; }
 .pagedjs_right_page #chronicle-internet .photo-row { margin-right: -45mm; }
 .pagedjs_left_page  #chronicle-internet .photo-row { margin-left: -45mm; }
 .fx-inset #chronicle-internet .photo-row figure.embed-media:not(.plate) { flex: 0 0 82mm; }

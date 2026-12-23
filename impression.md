@@ -130,7 +130,7 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
-{% include plate.html token="157" %}
+{% include plate.html token="196" %}
 
 {% include plate.html token="55" side="left" %}
 {% include plate.html token="173" %}
