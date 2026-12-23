@@ -10,7 +10,7 @@ _Until the activation of its author's human ID._
 **Source Code License**: [EUPL 1.2](https://joinup.ec.europa.eu/sites/default/files/custom-page/attachment/2020-03/EUPL-1.2%20EN.txt)\
 **Text-only Edition:** [book.awalkaday.art/llms-full.txt](https://book.awalkaday.art/llms-full.txt)&#x20;
 
-<div data-with-frame="true"><figure class="embed-media sized" style="--w: 34mm"><img data-src-original="https://raw.githubusercontent.com/awalkaday/awalkaday-art/refs/heads/master/assets/icons/awalkaday-logo-3x2.png" src="/assets/external/awalkaday-logo-3x2-7c63500c.png" alt="awalkaday logo: a walking figure in front of city buildings, sun and cloud" width="375"><figcaption></figcaption></figure></div>
+<div data-with-frame="true"><figure class="embed-media sized" style="--w: 34mm"><img data-src-original="https://raw.githubusercontent.com/awalkaday/awalkaday-art/refs/heads/master/assets/icons/awalkaday-logo-3x2.png" src="/assets/mono/awalkaday-logo-3x2-clear.png" alt="awalkaday logo: a walking figure in front of city buildings, sun and cloud" width="375"><figcaption></figcaption></figure></div>
 
 <h3 align="right">Copyrights</h3>
 
@@ -57,7 +57,7 @@ _A token of gratitude goes to:_&#x20;
 
 #### Online Book Publishing
 
-<div align="left"><figure><picture><source srcset="/.gitbook/assets/GitBook - Light Logo.png" media="(prefers-color-scheme: dark)"><img src="/.gitbook/assets/GitBook - Dark Logo.jpg" alt="GitBook logo" width="151"></picture><figcaption><a href="https://www.g2.com/products/gitbook/reviews/gitbook-review-9962377">Business Plan for Open-Source</a></figcaption></figure></div>
+<div align="left"><figure><picture><source srcset="/.gitbook/assets/GitBook - Light Logo.png" media="(prefers-color-scheme: dark)"><img src="/assets/mono/gitbook-logo-clear.png" alt="GitBook logo" width="151"></picture><figcaption><a href="https://www.g2.com/products/gitbook/reviews/gitbook-review-9962377">Business Plan for Open-Source</a></figcaption></figure></div>
 
 <h4 align="right">Source Code Hosting</h4>
 
@@ -101,7 +101,7 @@ _A token of gratitude goes to:_&#x20;
 
 <div align="left"><figure><img data-src-original="https://www.cgra.be/sites/default/files/logo_cgvs-cgra.png" src="/assets/mono/logo-cgra.png" alt="Logo of the CGRS, Belgian Commissioner General for Refugees and Stateless Persons (CGVS/CGRA)" width="188"><figcaption>Queries by <a href="https://www.cgrs.be/en">Belgian Federal Agents</a> <em>('17/'18/'19)</em></figcaption></figure></div>
 
-<div align="left"><figure><img data-src-original="https://www.rvv-cce.be/sites/default/files/wlogo-fr.png" src="/assets/mono/logo-cce.png" alt="Logo of the Conseil du Contentieux des Étrangers, Belgian Council for Alien Law Litigation" width="188"><figcaption>Appeals to the court of <a href="https://www.rvv-cce.be/fr">Judge R.V.</a> <em>('18/'19)</em></figcaption></figure></div>
+<div align="left"><figure><img data-src-original="https://www.rvv-cce.be/sites/default/files/wlogo-fr.png" src="/assets/mono/logo-cce-clear.png" alt="Logo of the Conseil du Contentieux des Étrangers, Belgian Council for Alien Law Litigation" width="188"><figcaption>Appeals to the court of <a href="https://www.rvv-cce.be/fr">Judge R.V.</a> <em>('18/'19)</em></figcaption></figure></div>
 
 <h4 align="center">Terrestrial Land Ruler</h4>
 

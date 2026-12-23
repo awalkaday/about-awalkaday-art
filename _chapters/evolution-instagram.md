@@ -2,7 +2,7 @@
 
 *Since July 2017*
 
-[Instagram](https://instagram.com/) enables users to showcase their creativity and to connect by affinity to imagery and visual storytelling.
+[Instagram](https://instagram.com/): the first wall where the walks were hung, one by one.
 
 <div class="embed-link">
   <a href="https://www.instagram.com/walk.day/" rel="noopener" target="_blank">instagram.com</a>

@@ -1473,3 +1473,16 @@ pre {
 .still-page .epigraph { position: absolute; left: 24mm; right: 40mm; top: 112mm; margin: 0; padding: 0; border: 0; background: none; }
 .still-page .epigraph p { margin: 0; font-family: var(--font-body); font-style: italic; font-size: 14pt; line-height: 1.35; text-indent: 0; }
 .still-page .epigraph footer { margin-top: 3mm; font-family: var(--font-mono); font-size: 7.5pt; color: var(--color-muted); }
+
+/* Grey for the pages that help find the way: the contents (cover grey, like the part pages)
+   and, near the end, the Imprint and the Catalogue (a lighter grey). */
+@page contents { background: var(--color-board); }
+@page annex { background: #EDEEEA; }
+#reading-guide { page: contents; }
+#imprint, #catalogue { page: annex; }
+
+/* A noted photograph is shown smaller: its note stands under the white margin, inside the page margin. */
+.plate-page.has-note img { width: 180mm; height: 180mm; position: absolute; left: 15mm; top: 13mm; }
+.plate-page.has-note figcaption { left: 29.4mm; bottom: auto; top: 182mm; }
+.plate-page.has-note figcaption.noted { right: 29.4mm; top: 178.6mm; }
+
