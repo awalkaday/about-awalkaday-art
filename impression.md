@@ -30,17 +30,17 @@ title: "Walking Memories — Print / PDF"
 
 {% include plate.html token="195" side="left" %}
 
-<section class="chapter measure" id="chronicle-parallel">
+<section class="chapter measure" id="chronicle-parallel"><span class="part-mark">Walking Memories</span>
 {% capture chapter %}{% include_relative _chapters/chronicle-parallel.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
-<section class="chapter" id="one-step-forward">
+<section class="chapter" id="one-step-forward"><span class="part-mark">Walking Memories</span>
 {% capture chapter %}{% include_relative _chapters/one-step-forward.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
-<section class="chapter measure" id="artist-statement">
+<section class="chapter measure" id="artist-statement"><span class="part-mark">Walking Memories</span>
 {% capture chapter %}{% include_relative _chapters/artist-statement.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
@@ -52,19 +52,19 @@ title: "Walking Memories — Print / PDF"
 
 {% include plate.html token="36" side="left" %}
 
-<section class="chapter measure" id="introduction-to-the-photo-series">
+<section class="chapter measure" id="introduction-to-the-photo-series"><span class="part-mark">Walking Memories</span>
 {% capture chapter %}{% include_relative _chapters/introduction-to-the-photo-series.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
-<section class="chapter measure" id="reading-guide">
+<section class="chapter measure" id="reading-guide"><span class="part-mark">Walking Memories</span>
 {% capture chapter %}{% include_relative _chapters/reading-guide.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
 {% include plate.html token="54" side="left" %}
 
-<section class="chapter measure" id="beyond-pixels">
+<section class="chapter measure" id="beyond-pixels"><span class="part-mark">Walking Memories</span>
 {% capture chapter %}{% include_relative _chapters/beyond-pixels.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
@@ -78,7 +78,7 @@ title: "Walking Memories — Print / PDF"
 <div class="black-page"></div>
 <div class="black-page"></div>
 
-<section class="chapter measure" id="artist-profiling-inception">
+<section class="chapter measure" id="artist-profiling-inception"><span class="part-mark">Walking Memories</span>
 {% capture chapter %}{% include_relative _chapters/artist-profiling-inception.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
@@ -91,19 +91,19 @@ title: "Walking Memories — Print / PDF"
 <ul class="part-contents"><li><a href="#mobile-studio-on-the-go">On-the-go Photography</a> <a class="toc-page" href="#mobile-studio-on-the-go"></a></li><li><a href="#mobile-studio-cameras">Cameras and Photo Editing</a> <a class="toc-page" href="#mobile-studio-cameras"></a></li><li><a href="#mobile-studio-gaming">Gaming Laptop</a> <a class="toc-page" href="#mobile-studio-gaming"></a></li></ul>
 </section>
 
-<section class="chapter measure" id="mobile-studio-on-the-go">
+<section class="chapter measure" id="mobile-studio-on-the-go"><span class="part-mark">Mobile Studio and Digital Toolkit</span>
 {% capture chapter %}{% include_relative _chapters/mobile-studio-on-the-go.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
 {% include plate.html token="10" %}
 
-<section class="chapter measure" id="mobile-studio-cameras">
+<section class="chapter measure" id="mobile-studio-cameras"><span class="part-mark">Mobile Studio and Digital Toolkit</span>
 {% capture chapter %}{% include_relative _chapters/mobile-studio-cameras.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
-<section class="chapter measure" id="mobile-studio-gaming">
+<section class="chapter measure" id="mobile-studio-gaming"><span class="part-mark">Mobile Studio and Digital Toolkit</span>
 {% capture chapter %}{% include_relative _chapters/mobile-studio-gaming.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
@@ -118,17 +118,19 @@ title: "Walking Memories — Print / PDF"
 <ul class="part-contents"><li><a href="#chronicle-internet">Internet Footprints</a> <a class="toc-page" href="#chronicle-internet"></a></li><li><a href="#chronicle-blockchain">Blockchain Records</a> <a class="toc-page" href="#chronicle-blockchain"></a></li></ul>
 </section>
 
-<section class="chapter measure" id="chronicle-internet">
+<section class="chapter measure" id="chronicle-internet"><span class="part-mark">Chronicle of Milestones Navigation</span>
 {% capture chapter %}{% include_relative _chapters/chronicle-internet.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
 {% include plate.html token="18" %}
 
-<section class="chapter measure" id="chronicle-blockchain">
+<section class="chapter measure" id="chronicle-blockchain"><span class="part-mark">Chronicle of Milestones Navigation</span>
 {% capture chapter %}{% include_relative _chapters/chronicle-blockchain.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
+
+{% include plate.html token="157" %}
 
 {% include plate.html token="55" side="left" %}
 {% include plate.html token="173" %}
@@ -141,19 +143,19 @@ title: "Walking Memories — Print / PDF"
 <ul class="part-contents"><li><a href="#evolution-instagram">Instagram</a> <a class="toc-page" href="#evolution-instagram"></a></li><li><a href="#evolution-github">GitHub</a> <a class="toc-page" href="#evolution-github"></a></li><li><a href="#evolution-web">Web Gallery</a> <a class="toc-page" href="#evolution-web"></a></li><li><a href="#evolution-twitter">X (Twitter)</a> <a class="toc-page" href="#evolution-twitter"></a></li><li><a href="#evolution-ethereum">Ethereum</a> <a class="toc-page" href="#evolution-ethereum"></a></li></ul>
 </section>
 
-<section class="chapter measure" id="evolution-instagram">
+<section class="chapter measure" id="evolution-instagram"><span class="part-mark">Evolution of a Trek on Platforms</span>
 {% capture chapter %}{% include_relative _chapters/evolution-instagram.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
-<section class="chapter measure" id="evolution-github">
+<section class="chapter measure" id="evolution-github"><span class="part-mark">Evolution of a Trek on Platforms</span>
 {% capture chapter %}{% include_relative _chapters/evolution-github.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
 {% include plate.html token="95" %}
 
-<section class="chapter measure" id="evolution-web">
+<section class="chapter measure" id="evolution-web"><span class="part-mark">Evolution of a Trek on Platforms</span>
 {% capture chapter %}{% include_relative _chapters/evolution-web.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
@@ -162,12 +164,12 @@ title: "Walking Memories — Print / PDF"
 
 {% include plate.html token="253" side="left" %}
 
-<section class="chapter measure" id="evolution-twitter">
+<section class="chapter measure" id="evolution-twitter"><span class="part-mark">Evolution of a Trek on Platforms</span>
 {% capture chapter %}{% include_relative _chapters/evolution-twitter.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
-<section class="chapter measure" id="evolution-ethereum">
+<section class="chapter measure" id="evolution-ethereum"><span class="part-mark">Evolution of a Trek on Platforms</span>
 {% capture chapter %}{% include_relative _chapters/evolution-ethereum.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
@@ -185,23 +187,24 @@ title: "Walking Memories — Print / PDF"
 <ul class="part-contents"><li><a href="#artists-proofs-commits">Public GIT Commits</a> <a class="toc-page" href="#artists-proofs-commits"></a></li><li><a href="#artists-proofs-oss">Open Source Software</a> <a class="toc-page" href="#artists-proofs-oss"></a></li><li><a href="#artists-proofs-git">GIT Usage History</a> <a class="toc-page" href="#artists-proofs-git"></a></li></ul>
 </section>
 
-<section class="chapter measure" id="artists-proofs-commits">
+<section class="chapter measure" id="artists-proofs-commits"><span class="part-mark">Artist’s Proofs and Ethos</span>
 {% capture chapter %}{% include_relative _chapters/artists-proofs-commits.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
 {% include plate.html token="64" %}
 
-<section class="chapter measure" id="artists-proofs-oss">
+<section class="chapter measure" id="artists-proofs-oss"><span class="part-mark">Artist’s Proofs and Ethos</span>
 {% capture chapter %}{% include_relative _chapters/artists-proofs-oss.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
-<section class="chapter measure" id="artists-proofs-git">
+<section class="chapter measure" id="artists-proofs-git"><span class="part-mark">Artist’s Proofs and Ethos</span>
 {% capture chapter %}{% include_relative _chapters/artists-proofs-git.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
+{% include plate.html token="82" %}
 {% include plate.html token="4" %}
 
 {% include plate.html token="193" side="left" %}
@@ -217,19 +220,19 @@ title: "Walking Memories — Print / PDF"
 
 {% include plate.html token="63" side="left" %}
 
-<section class="chapter measure" id="artist-profiling-human">
+<section class="chapter measure" id="artist-profiling-human"><span class="part-mark">Artist Profiling</span>
 {% capture chapter %}{% include_relative _chapters/artist-profiling-human.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
-<section class="chapter measure" id="artist-profiling-training">
+<section class="chapter measure" id="artist-profiling-training"><span class="part-mark">Artist Profiling</span>
 {% capture chapter %}{% include_relative _chapters/artist-profiling-training.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
 {% include plate.html token="208" side="left" %}
 
-<section class="chapter measure" id="artist-profiling-rebirth">
+<section class="chapter measure" id="artist-profiling-rebirth"><span class="part-mark">Artist Profiling</span>
 {% capture chapter %}{% include_relative _chapters/artist-profiling-rebirth.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
@@ -240,22 +243,22 @@ title: "Walking Memories — Print / PDF"
 
 {% include plate.html token="223" side="left" %}
 
-<section class="chapter measure" id="contact">
+<section class="chapter measure" id="contact"><span class="part-mark">Walking Memories</span>
 {% capture chapter %}{% include_relative _chapters/contact.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
-<section class="chapter" id="imprint">
+<section class="chapter" id="imprint"><span class="part-mark">Walking Memories</span>
 {% capture chapter %}{% include_relative _chapters/imprint.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
-<section class="chapter" id="catalogue">
+<section class="chapter" id="catalogue"><span class="part-mark">Walking Memories</span>
 {% capture chapter %}{% include_relative _chapters/catalogue.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
-<section class="chapter" id="appendix">
+<section class="chapter" id="appendix"><span class="part-mark">Walking Memories</span>
 {% capture chapter %}{% include_relative _chapters/appendix.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
@@ -265,7 +268,7 @@ title: "Walking Memories — Print / PDF"
 {% include plate.html token="117" side="left" %}
 {% include plate.html token="247" %}
 
-<section class="chapter" id="postscript">
+<section class="chapter" id="postscript"><span class="part-mark">Walking Memories</span>
 {% capture chapter %}{% include_relative _chapters/postscript.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
