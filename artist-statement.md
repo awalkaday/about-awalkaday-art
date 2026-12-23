@@ -12,9 +12,9 @@ This project was born in my spare time, developed independently in the open, and
 **awalkaday 219-2022**
 {% endembed %}
 
-The project's lines of code first appeared online in [November 2017](https://github.com/daqhris/daqhris.github.io/commit/80a18e2a08c1413ea8b4a26d1a86129624b8809f), four months after the summer debut of walking and photographing. Since the beginning, the creative process unfolded intuitively, leisurely, or swiftly, from time to time, offline or online. Until it was terminated with an emphasis on narrative writing, visual storytelling retrospectively, artist's book formatting, and public timestamps.
+The project's lines of code first appeared online in [November 2017](https://github.com/daqhris/daqhris.github.io/commit/80a18e2a08c1413ea8b4a26d1a86129624b8809f), four months after the summer debut of walking and photographing. Since the beginning, the creative process unfolded intuitively, leisurely, or swiftly, from time to time, offline or online, until it was terminated with an emphasis on narrative writing, visual storytelling retrospectively, artist's book formatting, and public timestamps.
 
-Below is the HTML code of a Frequently Asked Questions webpage, preserved exactly as written. Note the optimistic lifespan of "5 years" — the `A Walk, A Day` art project ultimately spanned eight years. The project outlived its intended lifespan because survival itself kept being deferred — each asylum appeal extending the legal limbo that sustained the walking practice.
+Below is the HTML code of a Frequently Asked Questions webpage, preserved exactly as written. Note the optimistic lifespan of "5 years" — the `A WALK≡A DAY` art project ultimately spanned eight years. The project outlived its intended lifespan because survival itself kept being deferred — each asylum appeal extending the legal limbo that sustained the walking practice.
 
 {% embed url="https://github.com/daqhris/daqhris.github.io/commit/80a18e2a08c1413ea8b4a26d1a86129624b8809f" %}
 
@@ -63,7 +63,7 @@ Below is the HTML code of a Frequently Asked Questions webpage, preserved exactl
 ```
 {% endcode %}
 
-The three-bar symbol [`≡`](https://en.wikipedia.org/wiki/Triple_bar), synonymous with the two-way street sign ↔, piqued my interest as an indicator of logical equivalence and the monetary unit of a currency on the Ethereum blockchain.&#x20;
+The three-bar symbol [`≡`](https://en.wikipedia.org/wiki/Triple_bar), synonymous with the two-way street sign ↔, piqued my interest as an indicator of logical equivalence and, in its likeness to Ξ, the monetary unit of a currency on the Ethereum blockchain.&#x20;
 
 ### Technical Start-up (2021)
 
@@ -71,13 +71,13 @@ The page listing answers to _'WHEN, WHY, HOW, WHERE, WHO'_, titled `FAQ | A WALK
 
 {% embed url="https://github.com/awalkaday/about-awalkaday-art/commit/7660a21a32aa6c6b539beaf4b20c12c11fa4f148" %}
 
-The `awalkaday` building blocks became once again the focus of my geeky attention and camera lenses from [May 2021](https://github.com/awalkaday/about-awalkaday-art/commit/32eced8e914f46d9364a5d5fb6ec11c5bd7be7a4) onwards. That was right after receiving a developer certification from web coding classes, taught at [freeCodeCamp.org](https://www.freecodecamp.org/daqhris), elongated into the timeframes of Aug-Oct 2016 and Dec 2020-Feb 2021.
+The `awalkaday` building blocks became once again the focus of my geeky attention and camera lenses from [May 2021](https://github.com/awalkaday/about-awalkaday-art/commit/32eced8e914f46d9364a5d5fb6ec11c5bd7be7a4) onwards. That was right after receiving a developer certification from web coding classes, taught at [freeCodeCamp.org](https://www.freecodecamp.org/daqhris), elongated into the timeframes of Aug–Oct 2016 and Dec 2020–Feb 2021.
 
 <div data-with-frame="true"><figure><img src="https://raw.githubusercontent.com/daqhris/daqhris.github.io/refs/heads/master/image/freeCodeCamp-ResponsiveWebDesign.png" alt="" width="563"><figcaption></figcaption></figure></div>
 
 {% embed url="https://daqhris.com/fcc-cert/" %}
 
-This book displays a mix of texts copied and modified from [about.awalkaday.art](https://about.awalkaday.art) — an online page as old as the project's earliest footprints — with poetic writings narrating a _'crème de la crème'_ artwork, which is illustrated by evocative `awalkaday` photographs.&#x20;
+This book displays a mix of texts copied and modified from [about.awalkaday.art](https://about.awalkaday.art) — an online page as old as the project's earliest footprints — with poetic writings narrating the artwork, illustrated by `awalkaday` photographs.&#x20;
 
 Its pages tell the tale of a human wanderer, portray traces of what was seen, felt, done, and lived from an objective perspective, and also hint at what has come to pass.&#x20;
 
@@ -87,7 +87,7 @@ Its pages tell the tale of a human wanderer, portray traces of what was seen, fe
 
 Peering into photographs devoid of humans, combing through scattered data trails, cleansing away trauma by crying were a weekly occurrence when recalling shattered memories during a life review at the start of 2024.&#x20;
 
-Traveling back in my mind's timeline, against my brain's resistance, was made a breeze by the patronage of a British artist and theatre-maker who provided rent-free housing on the hilltop of an avenue honoring Mount Kemmel in Brussels, at a flat overlooking the Park of Forest where rose up inspiration, for nearly a year and a half (2023-2025).&#x20;
+Traveling back in my mind's timeline, against my brain's resistance, was made a breeze by the patronage of a British artist and theatre-maker who provided rent-free housing on the hilltop of an avenue honoring Mount Kemmel in Brussels, at a flat overlooking the Park of Forest where rose up inspiration, for nearly a year and a half (2023–2025).&#x20;
 
 <figure><img src="https://7qcx5f3hkbvgk5mz33xc3cpbuxozanrxhfpl7qinekgqyptnkuea.arweave.net/_AV-l2dQamV1md7uLYnhpd2QNjc5Xr_BDSKNDD5tVQg" alt=""><figcaption><p><strong>awalkaday 172-2022</strong></p></figcaption></figure>
 
@@ -107,12 +107,14 @@ For an accurate time-stamped record of the book's drafts, or an analysis of my p
 * <mark style="color:$info;">**Memory's Limitations:**</mark> <mark style="color:$info;"></mark><mark style="color:$info;">I cannot reliably recall all memories or resurface all snapshots. Some periods are fragmentary, obscured by trauma or time. Photographs and timestamps contribute what memory cannot naturally. Third person acknowledges this gap between experience and evidence.</mark>
 
 {% hint style="info" icon="books" %}
-#### The **literary**, **cultural** and **political** precedents of this artist's book, which are colored by resembling stylistic traits, are:&#x20;
+#### The **literary**, **cultural** and **political** precedents of this artist’s book, which are colored by resembling stylistic traits, are:&#x20;
 {% endhint %}
 
-* <mark style="color:$info;">**Julius Caesar**</mark> <mark style="color:$info;"></mark><mark style="color:$info;">wrote</mark> <mark style="color:$info;"></mark>_<mark style="color:$info;">**"Commentarii"**</mark>_ <mark style="color:$info;"></mark><mark style="color:$info;">about his military campaigns in third person (self-documentation and self-mythologizing). Centuries later,</mark> <mark style="color:$info;"></mark><mark style="color:$info;">**Charles de Gaulle**</mark> <mark style="color:$info;"></mark><mark style="color:$info;">followed suit with</mark> <mark style="color:$info;"></mark>_<mark style="color:$info;">**"Mémoires de guerre"**</mark>_<mark style="color:$info;">.</mark>
-* <mark style="color:$info;">**Henry Adams**</mark> <mark style="color:$info;"></mark><mark style="color:$info;">wrote</mark> _<mark style="color:$info;">**"The Education of Henry Adams"**</mark>_ <mark style="color:$info;"></mark><mark style="color:$info;">in third person to examine himself as case study, objectified for analysis.</mark>
+* <mark style="color:$info;">**Julius Caesar**</mark> <mark style="color:$info;"></mark><mark style="color:$info;">wrote</mark> <mark style="color:$info;"></mark>_<mark style="color:$info;">**"Commentarii"**</mark>_ <mark style="color:$info;"></mark><mark style="color:$info;">about his military campaigns in third person (self-documentation and self-mythologizing). Centuries later,</mark> <mark style="color:$info;"></mark><mark style="color:$info;">**Charles de Gaulle**</mark> <mark style="color:$info;"></mark><mark style="color:$info;">, in</mark> _<mark style="color:$info;">**"Mémoires de guerre"**</mark>_<mark style="color:$info;">, would at times name himself in the third person.</mark>
+* <mark style="color:$info;">**Henry Adams**</mark> <mark style="color:$info;"></mark><mark style="color:$info;">wrote</mark> _<mark style="color:$info;">**"The Education of Henry Adams"**</mark>_ <mark style="color:$info;"></mark><mark style="color:$info;">in third person to examine himself as a case study, objectified for analysis.</mark>
 * <mark style="color:$info;">**W.G. Sebald**</mark><mark style="color:$info;">'s narrators observe themselves observing, creating dreamlike distance.</mark>
+* <mark style="color:$info;">**On Kawara**</mark><mark style="color:$info;"> painted the date of each day he worked, and mailed postcards saying the hour he got up: a life kept as timestamps.</mark>
+* <mark style="color:$info;">**Richard Long**</mark><mark style="color:$info;"> and </mark><mark style="color:$info;">**Hamish Fulton**</mark><mark style="color:$info;"> made the walk itself the work; the photograph stayed behind as its receipt.</mark>
 * <mark style="color:$info;">**Gertrude Stein**</mark> <mark style="color:$info;"></mark><mark style="color:$info;">ventriloquized herself through</mark> <mark style="color:$info;"></mark>_<mark style="color:$info;">**'Alice B. Toklas'**</mark>_<mark style="color:$info;">.</mark>
 * <mark style="color:$info;">**W.E.B. Du Bois's**</mark><mark style="color:$info;">**&#x20;**</mark>_<mark style="color:$info;">**'double consciousness'**</mark>_<mark style="color:$info;">: the necessity of seeing oneself through the gaze of systems that mark you as</mark> <mark style="color:$info;"></mark>_<mark style="color:$info;">other</mark>_<mark style="color:$info;">. As an African exiled in Europe, I exist in this dual consciousness — my lived experience and the bureaucratic third person that defines my (non-)status.</mark>
 * <mark style="color:$info;">**Afrofuturism's archival urgency**</mark><mark style="color:$info;">: the practice of creating permanent records when dominant systems erase or distort one's existence.</mark>&#x20;

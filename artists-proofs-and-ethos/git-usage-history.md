@@ -1,4 +1,4 @@
-# GIT Usage History
+# Git Usage History
 
 <figure><img src="https://6cf5hdon57o2agn5k3jmvu2w72kl3cleh6uh6auvqukeva6zlc4q.arweave.net/8IvTjc3v3aAZvVbSytNW_pS9iWQ_qH8ClYUUSoPZWLk" alt="awalkaday 212-2021"><figcaption><p><strong>awalkaday 212-2021</strong></p></figcaption></figure>
 
@@ -6,13 +6,13 @@ The oldest `git` commits pushed up and signed by `daqhris` date back to [Februar
 
 <figure><img src="https://dyihl3mxfz2mpkhq5qrv3jv7j6rom6gjwphg25km3mxg3daiaana.arweave.net/HhB17ZcudMeo8OwjXaa_T6LmeMmzzm11TNsubYwIABo" alt=""><figcaption><p><strong>awalkaday 211-2021</strong></p></figcaption></figure>
 
-Much earlier fragments of his public code contributions were likely archived inside the GitHub-sponsored [Arctic Code Vault](https://arcticworldarchive.org/collection/arctic-code-vault/) in [February 2020](https://archiveprogram.github.com/arctic-vault/), among notable human-crafted software artifacts, for over a thousand years.
+Fragments of his public code were likely archived inside the GitHub-sponsored [Arctic Code Vault](https://arcticworldarchive.org/collection/arctic-code-vault/) in [February 2020](https://archiveprogram.github.com/arctic-vault/), among notable human-crafted software artifacts, for over a thousand years.
 
 {% embed url="https://arweave.net/0Hh0hrWgJk3je9KmLqkRwIrg7UcE-Kazytm2HdUjEGc" %}
 **awalkaday 356-2017**
 {% endembed %}
 
-Looking way back, an initial foray into a central hub of GIT repositories in May 2011, at the [age of eighteen](https://github.com/daqhris?tab=overview\&from=2011-05-01\&to=2011-06-01) in Bujumbura, Burundi, seems comparable to planting a seed of innovation in the fertile soil of a burgeoning digital platform.&#x20;
+Looking way back, an initial foray into a central hub of Git repositories in May 2011, at the [age of eighteen](https://github.com/daqhris?tab=overview\&from=2011-05-01\&to=2011-06-01) in Bujumbura, Burundi, seems comparable to planting a seed of innovation in the fertile soil of a burgeoning digital platform.&#x20;
 
 <div data-with-frame="true"><figure><img src="../.gitbook/assets/Screenshot-daqhris-GitContributions-Activity-2011.png" alt="" width="447"><figcaption><p>Screenshot of 1st activity, as Git user and contributor, time-stamped to <a href="https://github.com/daqhris?from=2011-05-01&#x26;tab=overview&#x26;to=2011-06-01">2011</a></p></figcaption></figure></div>
 

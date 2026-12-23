@@ -18,7 +18,7 @@ layout:
     visible: true
 ---
 
-# Chronicle of Milestones Navigation
+# Chronicle of Milestones
 
 {% content-ref url="internet-footprints.md" %}
 [internet-footprints.md](internet-footprints.md)

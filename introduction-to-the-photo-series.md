@@ -2,9 +2,11 @@
 
 [awalkaday.art](https://awalkaday.art/): 263 photographs by `daqhris`, one walk at a time, written onto the [Ethereum](https://ethereum.org/en/what-is-ethereum) blockchain since February 2023.
 
-This is a series of black-and-white photographs depicting captivating sights observed in the landscapes of various Belgian regions during regular walks that began in the summer of 2017.
+This is a series of black-and-white photographs depicting sights observed in the landscapes of various Belgian regions during regular walks that began in the summer of 2017.
 
-Near the physical endpoint of the digital odyssey, a select number of snapshots were assigned unique names and identification tokens on a public blockchain, so that each picture carries its own receipt: issued by him, on that day, open to anyone who looks.
+Near the physical endpoint of the digital odyssey, 263 of the 454 snapshots shown on Instagram were assigned unique names and identification tokens on a public blockchain, so that each picture carries its own receipt: issued by him, on that day, open to anyone who looks.
+
+Each name reads like a page of a logbook: awalkaday, the day of the year the picture was first posted, then the year. awalkaday 71-2022 is the seventy-first day of 2022, the twelfth of March; a decimal appears when one day gave more than one photograph.
 
 {% embed url="https://clbxzh7mtjfyeo56l7xzmuclv74yrjpdagus55v3labbyvnxfpgq.arweave.net/EsN8n-yaS4I7vl_vllBLr_mIpeMBqS72u1gCHFW3K80" %}
 **awalkaday 168.5-2021**

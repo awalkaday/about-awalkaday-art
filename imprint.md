@@ -21,16 +21,18 @@ _Until the activation of its author's human ID._
 {% hint style="info" icon="scale-balanced" %}
 There is no print, e-book or tokenized version available yet. No part of this online book may be reproduced or transmitted in any form or by any means, electronic or mechanical, including photocopying, recording, or any other information storage and retrieval system, for commercial purposes, without the prior permission and consent in writing of the publisher.
 
-**Photographs and writings** (CC BY-NC-ND 4.0): you are free to share, copy, download and redistribute them in their original medium or format, with appropriate credit to the author and a copy of the licence. If you remix, transform or build upon them, you may not distribute the modified material.
+**Photographs and writings** (CC BY-NC-ND 4.0): you are free to share, copy, download and redistribute them non-commercially, in their original medium or format, with appropriate credit to the author and a copy of the license. If you remix, transform or build upon them, you may not distribute the modified material.
 
-**Source code** (EUPL-1.2): it may be used, modified and shared, under the same licence, with a copy of it and an indication of the modifications made.
+**Source code** (EUPL 1.2): it may be used, modified and shared, under the same license, with a copy of it and an indication of the modifications made.
 
-Its legal rights shall be governed by [Belgian law](https://www.wipo.int/wipolex/en/text/125254), as the licensor has no affiliation with another Member State of the European Union. The 'right of the soil' _(_&#x69;n Latin, _jus soli)_ applies to this book, without prejudice to the ethical virtues of [#public-licensing](imprint.md#public-licensing "mention"). The moral right of the author has been asserted.
+**Not covered by these licences:** the BRUZZ newspaper pages (photograph by Bart Dewaele), the sculpture _Les Filles de l’eau_ by Nat Neujean, the gallery template code, the contract template by Manifold, and all logos, badges and emblems. They belong to their owners and appear here as records of a relation, not as endorsements.
+
+Its legal rights shall be governed by [Belgian law](https://www.wipo.int/wipolex/en/text/125254), as the licensor has no affiliation with another Member State of the European Union. The ‘right of the soil’ (in Latin, _jus soli_) applies to this book, without prejudice to the ethical virtues of [#public-licensing](imprint.md#public-licensing "mention"). The moral right of the author has been asserted.
 {% endhint %}
 
 ### Online Shop
 
-If this book has moved you, the photographs that sparked it are available as collectible tokens. Each token preserves a visual proof that someone walked, observed, and documented a human life that did not vanish from our collective memory. Your collection supports the artist and keeps his artworks alive.
+If this book has moved you, the photographs that sparked it are available as collectible tokens. Each token preserves a visual proof that someone walked, observed, and documented a human life that did not vanish from our collective memory. Your collection supports the artist and keeps his artworks alive. A WALK token is the certificate of one photograph on Ethereum (contract 0xE31801C2E58b151C3deD2cB29dA56147b7f27eB1, one token per photograph, numbered as in the Postscript). It does not carry the copyright: for collectors as for every reader, the photographs stay under CC BY-NC-ND 4.0.
 
 {% embed url="https://collect.awalkaday.art" %}
 
@@ -44,7 +46,7 @@ _A token of gratitude goes to:_&#x20;
 
 <h4 align="center">Caregiving Friends &#x26; Groups</h4>
 
-<p align="center">Adva Z. &#x26; Daan V., AJ (@ajlkn), Anna R. &#x26; Christophe M., Agami A. &#x26; Grysbok H., Amandine N., Alice D. &#x26; Cyril M., Andrée D., Anthony H., Back to Camp - Les Scouts Fédération, Begüm E., Britt H., Cécile G., Christine C., CHU St-Pierre de Bruxelles, Claire L.-M., Croix-Rouge de Belgique, Doc’Riders - Médecins du Monde, Effi W. &#x26; Amir B., ETHGlobal, FOSDEM, Hectolitre, Jean de Dieu N., Jovial &#x26; Jadès, Karina B., Khadja N., Marthe P., Maison Médicale 1190, Maxime P., Michel D., New Must Computer SPRL, Nicolas G., Obscura Team (Tony, Omar &#x26; Wim), Opération Thermos, Ornella V., Sylvie T. &#x26; Patrick F., Peter K., Rotary Club Bastogne, Samusocial Brussels, Public Welfare Workers (Caroline R., Nadège N., Tom V., Youssra E.), Ram Patra, Scolastique N. &#x26; Anselme N., Simon T., Shila A., Salim, Suleiman Z., Université de Namur, Valérie H. and Willeke V.</p>
+<p align="center">Adva Z. &#x26; Daan V., Agami A. &#x26; Grysbok H., AJ (@ajlkn), Alice D. &#x26; Cyril M., Amandine N., Andrée D., Anna R. &#x26; Christophe M., Anthony H., Back to Camp&nbsp;– Les Scouts Fédération, Begüm E., Britt H., Cécile G., Christine C., CHU St-Pierre de Bruxelles, Claire L.-M., Croix-Rouge de Belgique, Doc’Riders&nbsp;– Médecins du Monde, Effi W. &#x26; Amir B., ETHGlobal, FOSDEM, Hectolitre, Jean de Dieu N., Jovial &#x26; Jadès, Karina B., Khadja N., Maison Médicale 1190, Marthe P., Maxime P., Michel D., New Must Computer SPRL, Nicolas G., Obscura Team (Tony, Omar &#x26; Wim), Opération Thermos, Ornella V., Peter K., Public Welfare Workers (Caroline R., Nadège N., Tom V., Youssra E.), Ram Patra, Rotary Club Bastogne, Salim, Samusocial Brussels, Scolastique N. &#x26; Anselme N., Shila A., Simon T., Suleiman Z., Sylvie T. &#x26; Patrick F., Université de Namur, Valérie H. and Willeke V.</p>
 
 <h4 align="center">Faraway Blood Relatives</h4>
 
@@ -60,7 +62,7 @@ _A token of gratitude goes to:_&#x20;
 
 #### Coding School
 
-<div align="left"><figure><picture><source srcset=".gitbook/assets/freecodecamp_logo (1).png" media="(prefers-color-scheme: dark)"><img src=".gitbook/assets/freecodecamp_alternative_logo.png" alt="" width="188"></picture><figcaption><p><a href="https://www.freecodecamp.org/certification/daqhris/responsive-web-design">Web Design &#x26; Development</a> <em>('16, '18, '20-'21)</em></p></figcaption></figure></div>
+<div align="left"><figure><picture><source srcset=".gitbook/assets/freecodecamp_logo (1).png" media="(prefers-color-scheme: dark)"><img src=".gitbook/assets/freecodecamp_alternative_logo.png" alt="" width="188"></picture><figcaption><p><a href="https://www.freecodecamp.org/certification/daqhris/responsive-web-design">Web Design &#x26; Development</a> <em>('16, '20–'21)</em></p></figcaption></figure></div>
 
 <h4 align="right">Internet Registry</h4>
 
@@ -80,17 +82,17 @@ _A token of gratitude goes to:_&#x20;
 
 <h4 align="right">Brussels Public Library</h4>
 
-<div align="right"><figure><picture><source srcset=".gitbook/assets/MPS_Muntpunt_2022_White_RGB98.png" media="(prefers-color-scheme: dark)"><img src=".gitbook/assets/MPS_Muntpunt_2022_Black_RGB98.png" alt="https://muntpunt.be/" width="150"></picture><figcaption><p><a href="https://x.com/search?q=from%3A%40awalkadayart%20%40muntpunt&#x26;src=typed_query&#x26;f=top">Inspired by photo &#x26; art books</a> <em>('22-'24)</em></p></figcaption></figure></div>
+<div align="right"><figure><picture><source srcset=".gitbook/assets/MPS_Muntpunt_2022_White_RGB98.png" media="(prefers-color-scheme: dark)"><img src=".gitbook/assets/MPS_Muntpunt_2022_Black_RGB98.png" alt="https://muntpunt.be/" width="150"></picture><figcaption><p><a href="https://x.com/search?q=from%3A%40awalkadayart%20%40muntpunt&#x26;src=typed_query&#x26;f=top">Inspired by photo &#x26; art books</a> <em>('22–'24)</em></p></figcaption></figure></div>
 
 <div align="center"><figure><img src="https://456r5hpaktnuia4rvgd23ue2gnci6iy5cshax7565emfz3wj4eua.arweave.net/530eneBU20QDkamHrdCaM0SPIx0Ujgv_vukYXO7J4Sg" alt="" width="375"><figcaption><p><code>awalkaday 105-2022</code> portrays <a href="https://muntpunt.be/over-muntpunt">Muntpunt</a></p></figcaption></figure></div>
 
 #### Storytelling Training
 
-<div align="left"><figure><img src="https://soundimageculture.org/wp-content/uploads/2023/05/sic_logo_white_circle_text_vec.svg" alt="https://soundimageculture.org/" width="188"><figcaption><p>Observer: <a href="https://soundimageculture.org/laboratory/#sic-regular-text-block_cd5d0fa1e38b295170f402ac3a73b7d6">SIC Collective Sessions</a> <em>('23-'24)</em></p></figcaption></figure></div>
+<div align="left"><figure><img src="https://soundimageculture.org/wp-content/uploads/2023/05/sic_logo_white_circle_text_vec.svg" alt="https://soundimageculture.org/" width="188"><figcaption><p>Observer: <a href="https://soundimageculture.org/laboratory/#sic-regular-text-block_cd5d0fa1e38b295170f402ac3a73b7d6">SIC Collective Sessions</a> <em>('23–'24)</em></p></figcaption></figure></div>
 
 <h4 align="right">Artist Residency</h4>
 
-<div align="right"><figure><picture><source srcset=".gitbook/assets/hectolitre-logo-white.png" media="(prefers-color-scheme: dark)"><img src=".gitbook/assets/hectolitre-logo-black.png" alt="Hectolitre logo" width="120"></picture><figcaption><p>Artist-in-residence at <a href="https://hectolitre.space/">Hectolitre</a> while editing this book <em>('25-'26)</em></p></figcaption></figure></div>
+<div align="right"><figure><picture><source srcset=".gitbook/assets/hectolitre-logo-white.png" media="(prefers-color-scheme: dark)"><img src=".gitbook/assets/hectolitre-logo-black.png" alt="Hectolitre logo" width="120"></picture><figcaption><p>Artist-in-residence at <a href="https://hectolitre.space/">Hectolitre</a> while editing this book <em>('25–'26)</em></p></figcaption></figure></div>
 
 #### Political Asylum Overseers
 

@@ -1,7 +1,6 @@
 ---
 description: >-
-  A list of 17 chapters and 16 subchapters showing on which numbered page each
-  one appears
+  Every chapter and its parts, with the page on which each one begins
 ---
 
 # READING GUIDE
@@ -24,7 +23,7 @@ description: >-
   * On-the-go Photography                              → [`6`](mobile-studio-and-digital-toolkit/on-the-go-photography.md)&#x20;
   * Cameras and Photo Editing                          → [`7`](mobile-studio-and-digital-toolkit/cameras-and-photo-editing.md)&#x20;
   * Gaming Laptop                                      → [`8`](mobile-studio-and-digital-toolkit/gaming-laptop.md)&#x20;
-* Chronicle of Milestones Navigation                 → [`9`](chronicle-of-milestones-navigation/)&#x20;
+* Chronicle of Milestones                 → [`9`](chronicle-of-milestones-navigation/)&#x20;
   * Internet Footprints                                → [`10`](chronicle-of-milestones-navigation/internet-footprints.md)&#x20;
   * Blockchain Records                                 → [`11`](chronicle-of-milestones-navigation/blockchain-records.md)&#x20;
 * Evolution of a Trek on Platforms                   → [`12`](evolution-of-a-trek-on-platforms/)&#x20;
@@ -34,9 +33,9 @@ description: >-
   * X (Twitter)                                       → [`16`](evolution-of-a-trek-on-platforms/x-twitter.md)&#x20;
   * Ethereum                                           → [`17`](evolution-of-a-trek-on-platforms/ethereum.md)&#x20;
 * Artist's Proofs and Ethos                          → [`18`](artists-proofs-and-ethos/)&#x20;
-  * Public GIT Commits                                 → [`19`](artists-proofs-and-ethos/public-git-commits.md)&#x20;
+  * Public Git Commits                                 → [`19`](artists-proofs-and-ethos/public-git-commits.md)&#x20;
   * Open Source Software                               → [`20`](artists-proofs-and-ethos/open-source-software.md)&#x20;
-  * GIT Usage History                                  → [`21`](artists-proofs-and-ethos/git-usage-history.md)&#x20;
+  * Git Usage History                                  → [`21`](artists-proofs-and-ethos/git-usage-history.md)&#x20;
 * Artist Profiling                                     → [`22`](artist-profiling/)&#x20;
   * Human Identity                                    → [`23`](artist-profiling/human-identity.md)&#x20;
   * Training Ground                                    → [`24`](artist-profiling/training-ground.md)&#x20;

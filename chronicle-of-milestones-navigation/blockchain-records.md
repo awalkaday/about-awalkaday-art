@@ -12,9 +12,9 @@ Throughout months of unemployment, little to no free time was wasted away from e
 <p align="center"><em><code>awalkaday 173-2021</code></em> → <em>An old cobbled road in Namur, shot from near ground level looking up toward sunlight breaking through clouds. The angle refuses to survey the territory. From down here, the road and the light are the same thing.</em></p>
 {% endhint %}
 
-As a reward for earlier transactions using an Ethereum protocol to name his account's numerical identifier as  `daqhris.eth`, the equivalent of a European engineer's four-month salary was granted all of a sudden with no strings attached. Out of his freelancing pocket, end-of-year donations followed suit within the Bitcoin network and a crypto-assets growth fund established to further the next milestones inside the Ethereum realm.
+As a reward for earlier transactions using an Ethereum protocol to name his account's numerical identifier as  `daqhris.eth`, the equivalent of a European engineer's four-month salary was granted all of a sudden with no strings attached. Out of his freelancing pocket, end-of-year donations followed suit within the Bitcoin network and a cryptoassets growth fund established to further the next milestones inside the Ethereum realm.
 
-By keeping in mind the unrelenting spirit of a town associated with a USA-led victorious offensive during the Second World War, Chris expanded the range of skills to be hired as a local handyman who can do it all. One job here, one call there, on call all four seasons, until landing an offer from the city's computer boutique in the spring of 2022. The promise of employment carried benefits: a business owner's letter to support the regularization of the geek's legal status.&#x20;
+By keeping in mind the unrelenting spirit of a town that, besieged in the winter of 1944, answered a demand to surrender with a single word, Chris expanded the range of skills to be hired as a local handyman who can do it all. One job here, one call there, on call all four seasons, until landing an offer from the city's computer boutique in the spring of 2022. The promise of employment carried benefits: a business owner's letter to support the regularization of the geek's legal status.&#x20;
 
 To the astonishment of his social network in the provincial town, the answer from a Brussels tower, the federal office governing non-Belgians, came too late. In the summer of 2022, the computer-repair job left without him. Then, despair showed up again in a fog of dark emotions, uncolored digital snapshots, mental screams for bank-free miracles, and pedestrian retreats into the Ardennes forests.
 
@@ -22,7 +22,7 @@ Later, the blockchain publication of the photo collection was achieved in subseq
 
 {% embed url="https://app.ens.domains/awalkaday.art" %}
 
-About half a year onward, in the midst of his desperate migration to a nomadic lifestyle sheltered by refugees in Brussels, **263** [**WALK tokens**](https://etherscan.io/token/0xe31801c2e58b151c3ded2cb29da56147b7f27eb1) were minted on Ethereum in [February 2023](https://etherscan.io/tx/0x2d4e5a73fada3bb3e626bec4b2d24bbdabce66fad66b70fbe8e3e0e1e169537b), marking a significant moment in the history of the photo serie&#x73;_._ A month prior, the artist's wallet had left behind its digital fingerprint at a [cryptographic ceremony](https://ceremony.ethereum.org/) when contributing **a random number to secure the future** of Ethereum's upgrades.
+About half a year onward, in the midst of his desperate migration to a nomadic lifestyle sheltered by refugees in Brussels, **263** [**WALK tokens**](https://etherscan.io/token/0xe31801c2e58b151c3ded2cb29da56147b7f27eb1) were minted on Ethereum in [February 2023](https://etherscan.io/tx/0x2d4e5a73fada3bb3e626bec4b2d24bbdabce66fad66b70fbe8e3e0e1e169537b). Where, and on which day, the Ethereum pages will tell. A month prior, the artist's wallet had left behind its digital fingerprint at a [cryptographic ceremony](https://ceremony.ethereum.org/) when contributing **a random number to secure the future** of Ethereum's upgrades.
 
 <figure><img src="https://assets.poap.xyz/kzg-ceremony-contributor-2023-logo-1697634378053.png" alt="KZG Ceremony Contributor" width="375"><figcaption><p><a href="https://app.zerion.io/nfts/xdai/0x22c1f6050e56d2876009903609a2cc3fef83b415:6853025">KZG Ceremony Contributor</a></p></figcaption></figure>
 
@@ -34,7 +34,7 @@ In the virtual realm of blockchain-based art platforms, the artist created a pro
 
 As an artist, coder and hacker with published work on a blockchain, he participated in a 3-day international hackathon and gathering of Ethereum software developers organized by [ETHGlobal](https://ethglobal.com/events/brussels) and held for one time only in Brussels, Belgium (July 2024).&#x20;
 
-It's uncertain if the Goddess of unpredictable fate and luck had to intervene for an undocumented person tethered to one country, in order to gift his timeline with three last-minute acts of good fortune. Firstly, the relocation of large-scale events out of Paris due to lodging reasons linked to concurrent Olympic Games.&#x20;
+It's uncertain if the Goddess of unpredictable fate and luck had to intervene for an undocumented person tethered to one country, in order to gift his timeline with three last-minute acts of good fortune. Firstly, the relocation of large-scale events out of Paris due to lodging reasons linked to the concurrent Olympic Games.&#x20;
 
 Secondly, the recovery of a biometric passport requested for event attendance, which was discovered by the ex-girlfriend in a discarded bag under her queen-size bed. The passport was kept at all costs from being withheld by agents working for advanced nations on his exile path from _East_ to _West_, and was the keeper of years-old records about entry into the _Schengen_ area.&#x20;
 
@@ -42,7 +42,7 @@ Thirdly, weeks before ending on a colorful note the visual art project, a tri-co
 
 {% embed url="https://www.instagram.com/walk.day/p/C9sw6ZeNs7x/" %}
 
-Since then, after honing his skillsets as an **Ethereum app developer** and overcoming the learning curve of hackathons, his next blockchain-based artistic projects began: [Zinneke Rescue Mission](https://ethglobal.com/showcase/zinnekerescuemission-9fwjf), to be preceded by [Mission Enrollment](https://mission-enrollment.daqhris.com/).&#x20;
+Since then, after honing his skillsets as an **Ethereum app developer** and overcoming the learning curve of hackathons, his next blockchain-based artistic projects were set in motion: [Mission Enrollment](https://mission-enrollment.daqhris.com/) first, then [Zinneke Rescue Mission](https://ethglobal.com/showcase/zinnekerescuemission-9fwjf).&#x20;
 
 <div><figure><img src="https://assets.poap.xyz/ba72648e-b534-4630-80bf-caf648ee9ba9.png" alt="ETHGlobal Brussels 2024 Hacker (certified in Brussels)" width="375"><figcaption><p><a href="https://gnosis.blockscout.com/token/0x22c1f6050e56d2876009903609a2cc3fef83b415/instance/7187414">ETHGlobal Brussels 2024</a></p></figcaption></figure> <figure><img src="https://assets.poap.xyz/a1aed95e-3455-435f-8e8e-a13c1c4e7d29.png" alt="Superhack 2024 Hacker (certified by ETHGlobal)" width="375"><figcaption><p><a href="https://gnosis.blockscout.com/token/0x22c1f6050e56d2876009903609a2cc3fef83b415/instance/7187414">Superhack 2024</a></p></figcaption></figure></div>
 

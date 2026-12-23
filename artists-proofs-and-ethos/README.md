@@ -1,7 +1,7 @@
 ---
 description: >-
   Reframing version control philosophy as artistic methodology through
-  transparent iteration, public refinement, and trails of GIT commits
+  transparent iteration, public refinement, and trails of Git commits
 layout:
   width: default
   title:
