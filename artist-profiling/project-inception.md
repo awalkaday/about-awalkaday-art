@@ -10,13 +10,13 @@ His aims and dreams in Europe — beyond pursuing university education again —
 **awalkaday 185-2022**
 {% endembed %}
 
-### Beijing-Bujumbura Nightmares
+### Beijing–Bujumbura Nightmares
 
-In Beijing, at the end of spring 2016, he was detained. Leading up to exile from China and Burundi, his original sin was attributed by Communism-preaching Chinese authorities to a one-week cocktail of arbitrary ingredients in Spring 2016. The confidential cocktail's ingredients were deposited on a cross-country tabletop, covertly sent over electronic communication rails, and unaccompanied by any legal counsel.&#x20;
+In Beijing, at the end of spring 2016, he was detained. Leading up to exile from China and Burundi, his original sin was attributed by Communism-preaching Chinese authorities to a one-week cocktail of arbitrary ingredients in spring 2016. The confidential cocktail's ingredients were deposited on a cross-country tabletop, covertly sent over electronic communication rails, and unaccompanied by any legal counsel.&#x20;
 
 #### The Fifteen Ingredients
 
-On the torturous path to confining the multilingual man for five, then stretched into twenty-one, nights and days of brainwashed captivity, not all decision-makers were aware that the ingredients were:&#x20;
+On the tortuous path to confining the multilingual man for five, then stretched into twenty-one, nights and days of brainwashed captivity, not all decision-makers were aware that the ingredients were:&#x20;
 
 1. the photographic portrayal of human faces at a foreign students' cultural celebration&#x20;
 2. activism on campus as a tuition-free, government-sponsored, foreign student&#x20;
@@ -44,22 +44,24 @@ On the torturous path to confining the multilingual man for five, then stretched
 
 Once upon the summer of 2017, Chris had been residing in the Red Cross camp of Belgrade on the outskirts of Namur, Belgium, for almost ten months — since the day of his 24th wintertime birthday — as a newly arrived asylum seeker.&#x20;
 
-To combat prolonged boredom and physical inactivity, an idea sparkled in his mind, urging him to combine all of his skills — black-and-white photography, visual design, and software coding — to launch an artistic project.
+To combat prolonged boredom and physical inactivity, an idea sparked in his mind, urging him to combine all of his skills — black-and-white photography, visual design, and software coding — to launch an artistic project.
 
 {% embed url="https://aqdko2gvdb5swcvmv5fefjh2nvqay2jo25zaraa4e7gzvtmhqvra.arweave.net/BAanaNUYeysKrK9KQqT6bWAMaS7XcgiAHCfNms2HhWI" %}
 **awalkaday 344-2017**
 {% endembed %}
 
 {% hint style="info" icon="image-stack" %}
-<p align="center"><em><code>awalkaday 344-2017</code></em> → <em>Snow on the Red Cross camp of Belgrade, near Namur. Tyre tracks leave the frame; nobody is in it. A few weeks later, the phone of those walks was stolen here. By then, the picture was already elsewhere.</em></p>
+<p align="center"><em><code>awalkaday 344-2017</code></em> → <em>Snow on the Red Cross camp of Belgrade, near Namur. Tire tracks leave the frame; nobody is in it. A few weeks later, the phone of those walks was stolen here. By then, the picture was already elsewhere.</em></p>
 {% endhint %}
 
 Using rudimentary photographic equipment and online public platforms, coupled with an open-source digital toolbox, he has visually documented a years-long journey that artfully depicts outdoor walks in exile, and publicly logs footprints around a non-native land.
 
 ### A Belgian Questions, An African Answers
 
-In the absence of photographic evidence of the surreal story — made in and imported from China — a portion of those ingredients ended up being recycled against his appetite during the first course of Belgian legal asylum procedures (2016-2018) served to his volunteering female lawyer.&#x20;
+In the absence of photographic evidence of the surreal story — made in and imported from China — a portion of those ingredients ended up being recycled against his appetite during the first course of Belgian legal asylum procedures (2016–2018) served to his volunteering female lawyer.&#x20;
 
-Until the day his exhausted mind and hypervigilant body gave an incorrect location—his father was in Rwanda, he told the male judge, though this was untrue. Then life spiraled: from the courtroom question «[Il est où ton papa?](https://genius.com/1828413)» ('Where is your father?') to spinning like a «[toupie](https://en.wiktionary.org/wiki/toupie)» ('spinning top')—untethered, directionless, out of control.
+Until the day his exhausted mind and hypervigilant body gave an incorrect location — his father was in Rwanda, he told the male judge, though this was untrue. Then life spiraled: from the courtroom question «[Il est où ton papa?](https://genius.com/1828413)» ('Where is your father?') to spinning like a «[toupie](https://en.wiktionary.org/wiki/toupie)» ('spinning top') — untethered, directionless, out of control.
+
+At the start of 2018, inside the same camp, the walks stopped. They would wait three years for the next step.
 
 <p align="center"><strong><code>4</code></strong></p>

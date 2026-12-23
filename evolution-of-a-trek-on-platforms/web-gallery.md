@@ -6,7 +6,7 @@ description: Since May 2021
 
 <figure><img src="https://ysqlt77jtllpkzuoskytbkqovjouubb34uuqmi6igo7wwzrx3toa.arweave.net/xKC5_-ma1vVmjpKxMKoOql1KBDvlKQYjyDO_a2Y33Nw" alt=""><figcaption><p><strong>awalkaday 42-2022</strong></p></figcaption></figure>
 
-Once the art project was resumed in the [spring of 2021](https://github.com/awalkaday/about-awalkaday-art/commit/32eced8e914f46d9364a5d5fb6ec11c5bd7be7a4), a limited number of the salvaged photos began to be steadily uploaded to a purpose-built web gallery, [`awalkaday.art`](https://awalkaday.art/), which ultimately hosts a catalog of 263 photographs from the collection in a custom-designed, interactive and responsive gallery.
+Once the art project was resumed in the [spring of 2021](https://github.com/awalkaday/about-awalkaday-art/commit/32eced8e914f46d9364a5d5fb6ec11c5bd7be7a4), a limited number of the salvaged photos began to be steadily uploaded to a purpose-built web gallery, [`awalkaday.art`](https://awalkaday.art/), which ultimately hosts a catalogue of 263 photographs from the collection in a custom-designed, interactive and responsive gallery.
 
 {% embed url="https://awalkaday.art" %}
 Make a short trip to the online gallery and encounter in a random order the photos
@@ -20,6 +20,7 @@ The web gallery prioritizes a smooth and random order of display for each visit,
 
 {% code title="awalkaday-art/tree/master/assets/js/main.js‎" %}
 ```js
+// after Multiverse by AJ (@ajlkn), HTML5 UP (CC BY 3.0), by way of Ram Patra’s photography (GPL-3.0)
 			// Main.
 			var $main = $('#main');
 
@@ -41,7 +42,7 @@ The web gallery prioritizes a smooth and random order of display for each visit,
 ```
 {% endcode %}
 
-A 3D exhibition hall, constructed since the springtime of 2023, welcomes all digital visitors at [oncyber.io/awalkaday.art](https://oncyber.io/awalkaday.art). The virtual exhibition, which caught the attention of silicon-based reality promoters at launch in the spring of 2024, remains open to this day.
+A 3D exhibition hall, built from the springtime of 2023 onwards, welcomes all digital visitors at [oncyber.io/awalkaday.art](https://oncyber.io/awalkaday.art). The virtual exhibition, which caught the attention of silicon-based reality promoters at launch in February 2024, remains open to this day.
 
 {% embed url="https://oncyber.io/awalkaday.art" %}
 Enter the virtual exhibition space inside an environment that simulates a lifelike display of 24 photographs

@@ -1,10 +1,10 @@
-# Public GIT Commits
+# Public Git Commits
 
-[`git`](https://github.com/git-guides#what-is-git) keeps the history of a piece of code: every change, who made it, and when. Version control is a technique that helps maintain a record of all changes throughout the development process.
+[`git`](https://github.com/git-guides#what-is-git) keeps the history of a piece of code: every change, who made it, and when.
 
 {% embed url="https://git-scm.com/book/en/v2" %}
 
-[`git` commits](https://github.com/git-guides/git-commit#git-commit) are snapshots of code changes in such a version control system at a particular point in time. Each commit captures modifications made by the developer(s), cryptographically signed for verification. They are like notarized timestamps: each change is signed and copied across many servers, so an altered past would not go unnoticed.
+[Git commits](https://github.com/git-guides/git-commit#git-commit) are snapshots of code changes in such a version control system at a particular point in time. Each commit captures modifications made by the developer(s), cryptographically signed for verification. They are like notarized timestamps: each change is signed and copied across many servers, so an altered past would not go unnoticed.
 
 <figure><img src="https://uaq4apnrcbacim7wato7u43kfqsdva3uaa53awrpda66gvy7jpsq.arweave.net/oCHAPbEQQCQz9gTd-nNqLCQ6g3QAO7BaLxg941cfS-U" alt="awalkaday 328.5-2017"><figcaption><p><strong>awalkaday 328.5-2017</strong></p></figcaption></figure>
 

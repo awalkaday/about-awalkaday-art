@@ -21,8 +21,25 @@ description: >-
 <table data-full-width="false"><thead><tr><th align="center">SEASON</th><th align="center">Number of Photos</th></tr></thead><tbody><tr><td align="center">Autumn</td><td align="center"><code>28</code></td></tr><tr><td align="center">Winter</td><td align="center"><code>92</code></td></tr><tr><td align="center">Spring</td><td align="center"><code>39</code></td></tr><tr><td align="center">Summer</td><td align="center"><code>104</code></td></tr></tbody></table>
 
 {% hint style="info" icon="bullhorn" %}
-<p align="center"><em>The total of <code>263</code> is a prime number that is irreducible by any number other than itself and one. Like the person who limited the series to an indivisible number, the collection resists administrative subdivision.</em> </p>
+<p align="center"><em><code>263</code> is a prime number: it can be divided only by itself and by one. Like the person who closed the series on it, the collection resists administrative subdivision.</em> </p>
+
+<p align="center"><em>Each work: digital photograph made on a smartphone, turned to black and white in Snapseed, set square in a wide white border, stripped of its metadata; published on Instagram; minted on Ethereum as an ERC-721 WALK token (February 2023); file kept on Arweave.</em></p>
+
+<p align="center"><em>A name gives the day of the year and the year of publication. When one day gave more than one photograph, a decimal follows the day (154.3, 154.6). Where two photographs share a name, the token number tells them apart. Tokens are numbered in the order of minting, not of the walks.</em></p>
 {% endhint %}
+
+### Shown and kept
+
+| Years | Where |
+| --- | --- |
+| 2017–2022 | Instagram, @walk.day: 454 photographs, published one walk at a time |
+| 2021– | awalkaday.art: web gallery of the 263, in random order |
+| 2022, July | MONOLITH Gallery, Sellen Hall (virtual): selected photographs |
+| 2023, February | Ethereum: 263 WALK tokens, contract awalkaday.art |
+| 2024– | oncyber.io/awalkaday.art: 3D exhibition hall, 24 photographs |
+| 2024– | book.awalkaday.art: the online artist's book |
+| 2025–2026 | Hectolitre: artist-in-residence while editing this book |
+| 2026, 9 May – 22 Nov | Solidarity Burundi Pavilion, within Domus Diasporica · 61st Venice Biennale Arte: awalkaday 91-2022 |
 
 <p align="center"></p>
 
