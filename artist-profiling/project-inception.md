@@ -6,7 +6,7 @@ title: "Project Inception"
 
 Accompanied by his mother, who flew back shortly after, he landed in Brussels in the winter of 2016. The kindred separated following a summer-autumn stopover in Cairo, where his parents and siblings had settled in the prestigious district of المهندسين — 'The Engineers' in Arabic — before his departure, across the sea, seated on an Egyptian airline, to the executive capital of Europe.&#x20;
 
-His aims and dreams in Europe — beyond pursuing university education again — included seeking safe haven away from persecution by his motherland's diplomats and their Chinese counterparts while studying abroad two seasons earlier.
+His aims and dreams in Europe — beyond pursuing university education again — included seeking safe haven away from persecution by his motherland's diplomats and their Chinese counterparts, which had found him two seasons earlier in Beijing, between lessons in computer engineering.
 
 <figure class="embed-media">
   <img decoding="async" data-token="260" data-arweave="https://arweave.net/PzcrZqCeMDwty56zrlbyngXjTYxpPCEKKo6MevHVf-Q" src="/assets/photos/web/t0260-awalkaday-185-2022.jpg" srcset="/assets/photos/web/t0260-awalkaday-185-2022.jpg 800w, /assets/photos/t0260-awalkaday-185-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="A long old escalator between tiled walls with posters. People stand far away at its end, under a line of lamps." loading="lazy">

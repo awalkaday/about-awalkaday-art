@@ -14,7 +14,8 @@ Full guide: `.github/README.md`. Read only the section you need.
 - Branch from `printlab`; never push to it. A merge publishes the live site at once. The artist merges.
 - The text is autobiographical. Do not reword it without being asked; propose changes instead.
 - Four tones, each with a meaning: white (photographs, story), cover grey (covers, parts, Reading Guide), light grey `#EDEEEA` (Imprint and Catalogue, the way out), black (life interrupted: the burned room after X (Twitter) and the pause before Project Inception, nowhere else).
-- One measure: running text is 125 mm wide at 10 pt (`print.css`, end); insets sit at its side. Designed pages (synopsis, parts, Imprint, Catalogue, Postscript) keep their own widths.
+- One measure: running text is 125 mm wide at 10.5 pt, set against the spine; the outer 45 mm is a column for single photographs at 40 mm (`section.chapter.measure`, `print.css` end). A photograph and its note travel together in `div.inset-note`; a two-photo row goes to the column with `photo-row side`. Link cards and code may use the full width. Designed pages (synopsis, parts, Imprint, Catalogue, Postscript, Appendix) have no `measure` class.
+- Floats that do not fit at the foot of a page take the following text with them (Paged.js): anchor a column photograph early in its chapter, and check short pages after every change.
 - A full-page photograph with a printed note is shown at 180 mm (class `has-note`), so the note sits under its white margin; without a note it stays 210 mm.
 - Print must stay recognisable next to the web version. Notes: black line, "→", grey label (a lighter grey than the covers), photo name in bold and printed once.
 - No colour, in print and on the web: pictures outside the series use grey copies from `assets/mono/` (`scripts/mono.py`). Never convert the 263.

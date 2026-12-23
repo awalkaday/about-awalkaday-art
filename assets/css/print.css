@@ -1299,8 +1299,11 @@ pre {
 #reading-guide ul { margin-top: 0.5mm; margin-bottom: 0.5mm; }
 #reading-guide li { margin-bottom: 0.3mm; font-size: 9.5pt; line-height: 1.42; }
 /* the link cards of Internet Footprints fit one page */
-#chronicle-internet .embed-link { margin: 0.8mm 0 1.2mm; padding: 1mm 3mm; }
+#chronicle-internet .embed-link { margin: 0.6mm 0 1mm; padding: 0.8mm 3mm; }
 #chronicle-internet p { margin-bottom: 1mm; }
+/* GitHub on one page */
+#evolution-github .embed-link { margin: 1mm 0 1.5mm; padding: 1mm 3mm; }
+#evolution-github p { margin-bottom: 1.5mm; }
 /* Catalogue: the first table sits under the title */
 #catalogue th, #catalogue td { padding: 0.8mm 2.5mm; }
 #catalogue h2 { margin-top: 4mm; margin-bottom: 2mm; }
@@ -1487,7 +1490,32 @@ pre {
 .plate-page.has-note figcaption.noted { right: 29.4mm; top: 178.6mm; }
 
 
-/* One measure: running text is set 125 mm wide, at 10 pt, on every page
-   (designed pages excepted: synopsis, part pages, Imprint, Catalogue, Postscript). */
-html, body { font-size: 10pt; }
-.chapter:not(.part):not(#one-step-forward):not(#imprint):not(#catalogue):not(#postscript) > :is(p, ul, ol, blockquote, h1, h2, h3, h4) { max-width: 125mm; }
+/* One measure, with the photographs in the margin.
+   Running text is 125 mm wide on every text page, set against the spine.
+   The outer 45 mm is a column for the chapter's single photographs, at 40 mm,
+   so the text never narrows beside them. A photograph and its note travel
+   together (div.inset-note). Photographs side by side stay in the text column.
+   Designed pages keep their own widths (section without .measure). */
+.pagedjs_right_page .chapter.measure { padding-right: 45mm; }
+.pagedjs_left_page  .chapter.measure { padding-left: 45mm; }
+.chapter.measure :is(figure.embed-media:not(.plate):not(.inset-note figure):not(.photo-row figure), .inset-note) {
+  width: 40mm; margin-top: 1mm; margin-bottom: 3mm;
+}
+.pagedjs_right_page .chapter.measure :is(figure.embed-media:not(.plate):not(.inset-note figure):not(.photo-row figure), .inset-note) {
+  float: right; clear: right; margin-left: 0; margin-right: -45mm;
+}
+.pagedjs_left_page .chapter.measure :is(figure.embed-media:not(.plate):not(.inset-note figure):not(.photo-row figure), .inset-note) {
+  float: left; clear: left; margin-right: 0; margin-left: -45mm;
+}
+.chapter.measure figure.embed-media:not(.plate):not(.photo-row figure) img { width: 40mm; max-width: 40mm; max-height: 52mm; }
+.chapter.measure .inset-note figure.embed-media:not(.plate) { float: none; width: 40mm; margin: 0 0 2mm; }
+.chapter.measure .inset-note .hint.photo-note { width: auto; margin: 0; }
+/* Link cards and code keep the full width, over the photographs' column. */
+.pagedjs_right_page .chapter.measure :is(.embed-link, pre) { clear: right; margin-right: -45mm; }
+.pagedjs_left_page  .chapter.measure :is(.embed-link, pre) { clear: left;  margin-left: -45mm; }
+/* Photographs side by side that belong in the margin: class "side" on the row. */
+.chapter.measure .photo-row.side { display: contents; }
+.chapter.measure .photo-row.side figure.embed-media:not(.plate) { width: 40mm; margin: 1mm 0 3mm; }
+.pagedjs_right_page .chapter.measure .photo-row.side figure.embed-media:not(.plate) { float: right; clear: right; margin-right: -45mm; }
+.pagedjs_left_page  .chapter.measure .photo-row.side figure.embed-media:not(.plate) { float: left;  clear: left;  margin-left: -45mm; }
+.chapter.measure .photo-row.side figure.embed-media:not(.plate) img { width: 40mm; max-width: 40mm; max-height: 52mm; }
