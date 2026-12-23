@@ -1523,3 +1523,6 @@ pre {
 .pagedjs_left_page  #chronicle-internet .photo-row { margin-left: -45mm; }
 .fx-inset #chronicle-internet .photo-row figure.embed-media:not(.plate) { flex: 0 0 82mm; }
 .fx-inset #chronicle-internet .photo-row figure.embed-media:not(.plate) img { width: 82mm; max-width: 82mm; max-height: none; }
+/* A black page inside a chapter (the newspaper in X) keeps the whole page: it is not moved by the text column. */
+.pagedjs_left_page  .chapter.measure .black-page { margin-left: -45mm; }
+.pagedjs_right_page .chapter.measure .black-page { margin-right: -45mm; }
