@@ -20,6 +20,6 @@ description: "Lists accounting for the number of all tokenized photographs, spli
 
 <div class="hint hint-info">
 
-<p align="center"><em>The total of <code>263</code> is a prime number that is irreducible by any number other than itself and one. Like the person who limited the series to an indivisible number, the collection resists administrative subdivision.</em> </p>
+<p align="center"><em><code>263</code> is a prime number: it can be divided only by itself and by one. Like the person who closed the series on it, the collection resists administrative subdivision.</em> </p>
 
 </div>

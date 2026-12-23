@@ -24,11 +24,11 @@ _Until the activation of its author's human ID._
 
 <p>Draft PDF editions are published on <a href="https://github.com/awalkaday/about-awalkaday-art/releases">GitHub</a>. There is no print, e-book or tokenized version available yet. No part of this online book may be reproduced or transmitted in any form or by any means, electronic or mechanical, including photocopying, recording, or any other information storage and retrieval system, for commercial purposes, without the prior permission and consent in writing of the publisher.</p>
 
-<p><strong>Photographs and writings</strong> (CC BY-NC-ND 4.0): you are free to share, copy, download and redistribute them in their original medium or format, with appropriate credit to the author and a copy of the licence. If you remix, transform or build upon them, you may not distribute the modified material.</p>
+<p><strong>Photographs and writings</strong> (CC BY-NC-ND 4.0): you are free to share, copy, download and redistribute them non-commercially, in their original medium or format, with appropriate credit to the author and a copy of the license. If you remix, transform or build upon them, you may not distribute the modified material.</p>
 
-<p><strong>Source code</strong> (EUPL-1.2): it may be used, modified and shared, under the same licence, with a copy of it and an indication of the modifications made.</p>
+<p><strong>Source code</strong> (EUPL 1.2): it may be used, modified and shared, under the same license, with a copy of it and an indication of the modifications made.</p>
 
-<p>Its legal rights shall be governed by <a href="https://www.wipo.int/wipolex/en/text/125254">Belgian law</a>, as the licensor has no affiliation with another Member State of the European Union. The 'right of the soil' (&#x69;n Latin, jus soli) applies to this book, without prejudice to the ethical virtues of <a href="#public-licensing">public licensing</a>. The moral right of the author has been asserted.</p>
+<p>Its legal rights shall be governed by <a href="https://www.wipo.int/wipolex/en/text/125254">Belgian law</a>, as the licensor has no affiliation with another Member State of the European Union. The ‘right of the soil’ (in Latin, _jus soli_) applies to this book, without prejudice to the ethical virtues of <a href="#public-licensing">public licensing</a>. The moral right of the author has been asserted.</p>
 
 </div>
 
@@ -51,7 +51,7 @@ _A token of gratitude goes to:_&#x20;
 
 <h4 align="center">Caregiving Friends &#x26; Groups</h4>
 
-<p align="center">Adva Z. &#x26; Daan V., AJ (@ajlkn), Anna R. &#x26; Christophe M., Agami A. &#x26; Grysbok H., Amandine N., Alice D. &#x26; Cyril M., Andrée D., Anthony H., Back to Camp - Les Scouts Fédération, Begüm E., Britt H., Cécile G., Christine C., CHU St-Pierre de Bruxelles, Claire L.-M., Croix-Rouge de Belgique, Doc’Riders - Médecins du Monde, Effi W. &#x26; Amir B., ETHGlobal, FOSDEM, Hectolitre, Jean de Dieu N., Jovial &#x26; Jadès, Karina B., Khadja N., Marthe P., Maison Médicale 1190, Maxime P., Michel D., New Must Computer SPRL, Nicolas G., Obscura Team (Tony, Omar &#x26; Wim), Opération Thermos, Ornella V., Sylvie T. &#x26; Patrick F., Peter K., Rotary Club Bastogne, Samusocial Brussels, Public Welfare Workers (Caroline R., Nadège N., Tom V., Youssra E.), Ram Patra, Scolastique N. &#x26; Anselme N., Simon T., Shila A., Salim, Suleiman Z., Université de Namur, Valérie H. and Willeke V.</p>
+<p align="center">Adva Z. &#x26; Daan V., AJ (@ajlkn), Anna R. &#x26; Christophe M., Agami A. &#x26; Grysbok H., Amandine N., Alice D. &#x26; Cyril M., Andrée D., Anthony H., Back to Camp&nbsp;– Les Scouts Fédération, Begüm E., Britt H., Cécile G., Christine C., CHU St-Pierre de Bruxelles, Claire L.-M., Croix-Rouge de Belgique, Doc’Riders&nbsp;– Médecins du Monde, Effi W. &#x26; Amir B., ETHGlobal, FOSDEM, Hectolitre, Jean de Dieu N., Jovial &#x26; Jadès, Karina B., Khadja N., Marthe P., Maison Médicale 1190, Maxime P., Michel D., New Must Computer SPRL, Nicolas G., Obscura Team (Tony, Omar &#x26; Wim), Opération Thermos, Ornella V., Sylvie T. &#x26; Patrick F., Peter K., Rotary Club Bastogne, Samusocial Brussels, Public Welfare Workers (Caroline R., Nadège N., Tom V., Youssra E.), Ram Patra, Scolastique N. &#x26; Anselme N., Simon T., Shila A., Salim, Suleiman Z., Université de Namur, Valérie H. and Willeke V.</p>
 
 <h4 align="center">Faraway Blood Relatives</h4>
 
@@ -87,17 +87,17 @@ _A token of gratitude goes to:_&#x20;
 
 <h4 align="right">Brussels Public Library</h4>
 
-<div align="right"><figure><picture><source srcset="/.gitbook/assets/MPS_Muntpunt_2022_White_RGB98.png" media="(prefers-color-scheme: dark)"><img decoding="async" loading="lazy" src="/.gitbook/assets/MPS_Muntpunt_2022_Black_RGB98.png" alt="Muntpunt library logo" width="150"></picture><figcaption><a href="https://x.com/search?q=from%3A%40awalkadayart%20%40muntpunt&#x26;src=typed_query&#x26;f=top">Inspired by photo &#x26; art books</a> <em>('22-'24)</em></figcaption></figure></div>
+<div align="right"><figure><picture><source srcset="/.gitbook/assets/MPS_Muntpunt_2022_White_RGB98.png" media="(prefers-color-scheme: dark)"><img decoding="async" loading="lazy" src="/.gitbook/assets/MPS_Muntpunt_2022_Black_RGB98.png" alt="Muntpunt library logo" width="150"></picture><figcaption><a href="https://x.com/search?q=from%3A%40awalkadayart%20%40muntpunt&#x26;src=typed_query&#x26;f=top">Inspired by photo &#x26; art books</a> <em>('22–'24)</em></figcaption></figure></div>
 
 <div align="center"><figure><img data-token="224" data-arweave="https://456r5hpaktnuia4rvgd23ue2gnci6iy5cshax7565emfz3wj4eua.arweave.net/530eneBU20QDkamHrdCaM0SPIx0Ujgv_vukYXO7J4Sg" alt="A concrete library at dusk, its ground floor lit behind tall windows. Two people sit on a bench in front, on the wet pavement." decoding="async" loading="lazy" src="/assets/photos/web/t0224-awalkaday-105-2022.jpg" srcset="/assets/photos/web/t0224-awalkaday-105-2022.jpg 800w, /assets/photos/t0224-awalkaday-105-2022.jpg 1600w" sizes="375px" width="375"><figcaption><code>awalkaday 105-2022</code> portrays <a href="https://muntpunt.be/over-muntpunt">Muntpunt</a></figcaption></figure></div>
 
 #### Storytelling Training
 
-<div align="left"><figure><img data-src-original="https://soundimageculture.org/wp-content/uploads/2023/05/sic_logo_white_circle_text_vec.svg" decoding="async" loading="lazy" src="/assets/external/sic-logo-white-circle-text-vec-8f1544a8.svg" alt="Sound Image Culture Laboratory logo" width="188"><figcaption>Observer: <a href="https://soundimageculture.org/laboratory/#sic-regular-text-block_cd5d0fa1e38b295170f402ac3a73b7d6">SIC Collective Sessions</a> <em>('23-'24)</em></figcaption></figure></div>
+<div align="left"><figure><img data-src-original="https://soundimageculture.org/wp-content/uploads/2023/05/sic_logo_white_circle_text_vec.svg" decoding="async" loading="lazy" src="/assets/external/sic-logo-white-circle-text-vec-8f1544a8.svg" alt="Sound Image Culture Laboratory logo" width="188"><figcaption>Observer: <a href="https://soundimageculture.org/laboratory/#sic-regular-text-block_cd5d0fa1e38b295170f402ac3a73b7d6">SIC Collective Sessions</a> <em>('23–'24)</em></figcaption></figure></div>
 
 <h4 align="right">Artist Residency</h4>
 
-<div align="right"><figure><img src="/assets/external/hectolitre-logo-black.png" alt="Hectolitre logo" width="120"><figcaption>Artist-in-residence at <a href="https://hectolitre.space/">Hectolitre</a> while editing this book <em>('25-'26)</em></figcaption></figure></div>
+<div align="right"><figure><img src="/assets/external/hectolitre-logo-black.png" alt="Hectolitre logo" width="120"><figcaption>Artist-in-residence at <a href="https://hectolitre.space/">Hectolitre</a> while editing this book <em>('25–'26)</em></figcaption></figure></div>
 
 #### Political Asylum Overseers
 

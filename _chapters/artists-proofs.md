@@ -1,6 +1,6 @@
 # Artist's Proofs and Ethos
 
-*Reframing version control philosophy as artistic methodology through transparent iteration, public refinement, and trails of GIT commits*
+*Reframing version control philosophy as artistic methodology through transparent iteration, public refinement, and trails of Git commits*
 
 [public-git-commits.md](public-git-commits.md)
 

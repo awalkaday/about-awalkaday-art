@@ -4,7 +4,7 @@
 
 <figure class="embed-media"><img data-token="179" data-arweave="https://ysqlt77jtllpkzuoskytbkqovjouubb34uuqmi6igo7wwzrx3toa.arweave.net/xKC5_-ma1vVmjpKxMKoOql1KBDvlKQYjyDO_a2Y33Nw" src="/assets/photos/t0179-awalkaday-42-2022.jpg" alt="A row of white terraced houses, seen straight from the front. Garages, steps and front doors repeat from left to right." loading="lazy"><figcaption>awalkaday 42-2022</figcaption></figure>
 
-Once the art project was resumed in the [spring of 2021](https://github.com/awalkaday/about-awalkaday-art/commit/32eced8e914f46d9364a5d5fb6ec11c5bd7be7a4), a limited number of the salvaged photos began to be steadily uploaded to a purpose-built web gallery, [`awalkaday.art`](https://awalkaday.art/), which ultimately hosts a catalog of 263 photographs from the collection in a custom-designed, interactive and responsive gallery.
+Once the art project was resumed in the [spring of 2021](https://github.com/awalkaday/about-awalkaday-art/commit/32eced8e914f46d9364a5d5fb6ec11c5bd7be7a4), a limited number of the salvaged photos began to be steadily uploaded to a purpose-built web gallery, [`awalkaday.art`](https://awalkaday.art/), which ultimately hosts a catalogue of 263 photographs from the collection in a custom-designed, interactive and responsive gallery.
 
 <div class="embed-link">
   <a href="https://awalkaday.art" rel="noopener" target="_blank">Make a short trip to the online gallery and encounter in a random order the photos</a>
@@ -41,7 +41,7 @@ return Math.random() - 0.5;
 
 ```
 
-A 3D exhibition hall, constructed since the springtime of 2023, welcomes all digital visitors at [oncyber.io/awalkaday.art](https://oncyber.io/awalkaday.art). The virtual exhibition, which caught the attention of silicon-based reality promoters at launch in the spring of 2024, remains open to this day.
+A 3D exhibition hall, built from the springtime of 2023 onwards, welcomes all digital visitors at [oncyber.io/awalkaday.art](https://oncyber.io/awalkaday.art). The virtual exhibition, which caught the attention of silicon-based reality promoters at launch in February 2024, remains open to this day.
 
 <div class="embed-link">
   <a href="https://oncyber.io/awalkaday.art" rel="noopener" target="_blank">Enter the virtual exhibition space inside an environment that simulates a lifelike display of 24 photographs</a>

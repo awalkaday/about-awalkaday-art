@@ -20,7 +20,7 @@ In an age of fast-paced urbanization, sedentarism and hyperconnectivity, many hu
 
 At first sight, through the photographer's lens, `awalkaday` is just a series of photographs and a visual diary of sorts. On a second look, it is a testament to a lasting passion for photography and a vessel sailing his creative skills across oceans.&#x20;
 
-Architected in computer code languages, a web gallery and a smart contract were openly developed and seamlessly interlinked to ensure effortless navigation for whoever wishes to marvel, from anywhere, at the travelogue in a visa-free setting.
+Architected in computer code languages, a web gallery and a smart contract were openly developed and interlinked, so that whoever wishes may marvel, from anywhere, at the travelogue in a visa-free setting.
 
 <figure class="embed-media">
   <img decoding="async" data-token="259" data-arweave="https://arweave.net/84AC-vf_aJkER9F0cQ5iEXP-lJ1PocTY9IuOf7Bpsdc" src="/assets/photos/web/t0259-awalkaday-186-2022.jpg" srcset="/assets/photos/web/t0259-awalkaday-186-2022.jpg 800w, /assets/photos/t0259-awalkaday-186-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="A slipway with rails goes down into a wide river, between tall reeds. A pilot boat passes; behind it, the outline of a city." loading="lazy">

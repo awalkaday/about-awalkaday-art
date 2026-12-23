@@ -7,7 +7,7 @@ title: "Parallel Pathways"
 
 <div class="hint hint-info photo-note">
 
-<p><b>awalkaday 71-2022</b> → <em>Two paved roads diverge from a single point somewhere in Belgium. The photograph did not intend an allegory. It became one.</em></p>
+<p><b>awalkaday 71-2022</b> → <em>Two paved roads diverge from a single point somewhere in Brussels. The photograph did not intend an allegory. It became one.</em></p>
 
 </div>
 

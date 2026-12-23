@@ -4,7 +4,7 @@
   <a href="https://www.instagram.com/p/BXlkT6igTqq/" rel="noopener" target="_blank">instagram.com</a>
 </div>
 
-Convenient methods of contacting the walking photographer were actively run, over an extended window of time, through worldwide optical cables. Due to the lack of a sedentary outdoor box which receives letters delivered by Belgian postal services, portable inboxes became the go-to solution for in-and-out exchange of messages relayed by Internet platforms for free or by rented computing storage.
+No letterbox stood at his door for the Belgian post to fill: for years, the walking photographer had no fixed door. Letters found him instead through worldwide optical cables, in portable inboxes, free or rented.
 
 #### Electronic Mail
 

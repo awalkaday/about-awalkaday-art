@@ -11,7 +11,7 @@ The computing device was one of the few items, in addition to engineering textbo
   <figcaption>awalkaday 187-2021</figcaption>
 </figure>
 
-Once upon a snowy day of 2015, enriched by acting in the background of state-produced war movies in the Far East, he allocated a handful of electronic money, pocketed via a social network's wallet, for a [Singles' Day](https://en.wikipedia.org/wiki/Singles'_Day) online sale in celebration of his birthday. The online deal's golden feature was the hardware's visual computing horsepower, which is graphically attuned to workloads handling imagery as well as machine-built inside factories tasked with [**Nvidia**](https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/)'s outsourcing.
+Once upon a snowy day of 2015, enriched by acting in the background of state-produced war movies in the Far East, he allocated a handful of electronic money, pocketed via a social network's wallet, for a [Singles' Day](https://en.wikipedia.org/wiki/Singles'_Day) online sale in celebration of his birthday. The deal's golden feature was its graphics horsepower, made for heavy imagery and assembled in factories working for [**Nvidia**](https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/).
 
 Unfortunately, the gaming computer first mysteriously crashed in the winter of 2017, but was resurrected the next year, and finally, relapsed four years later, during a malware analysis in the winter of 2022. The nearly decade-old computing device, still alive and undiagnosed in his care, eventually regained basic functionality under [Ubuntu](https://ubuntu.com/desktop)-flavored [`linux`](https://www.redhat.com/en/topics/linux/what-is-linux) software.
 
@@ -20,7 +20,7 @@ Unfortunately, the gaming computer first mysteriously crashed in the winter of 2
 <figcaption>awalkaday 32-2022</figcaption>
 </figure>
 
-A second-hand lightweight laptop — made by an American enterprise esteemed for Second World War efforts from a one-car garage — was bargained out of a gamer friend's hands in exchange for cash from a land-based construction job in the spring of 2023. The **HP EliteBook** laptop, a military-grade computer, helped the mobile photographer to finish off the mission of cloud-based construction from Brussels, post-tokenization of photos on [Ethereum](../evolution-of-a-trek-on-platforms/ethereum.md).&#x20;
+A second-hand lightweight laptop — made by an American enterprise born in a one-car garage on the eve of the Second World War — was bargained out of a gamer friend's hands in exchange for cash from a land-based construction job in the spring of 2023. The **HP EliteBook** laptop, a military-grade computer, helped the mobile photographer to finish off the mission of cloud-based construction from Brussels, post-tokenization of photos on [Ethereum](../evolution-of-a-trek-on-platforms/ethereum.md).&#x20;
 
 The gamer friend of African origin had been hosting a first birthday party on Belgian soil, gathering `daqhris` and other fresh-off-the-boat friends, when `A WALK≡A DAY` commits and intentions were initially encoded on a public webpage, from a corner of a dorm room party, in the cold days of [November 2017](https://github.com/daqhris/daqhris.github.io/commit/80a18e2a08c1413ea8b4a26d1a86129624b8809f#diff-4f167c64a65a03a4e373ec9069f3899d550708ddb9e77a3908246068cde7ac70).
 
@@ -28,7 +28,7 @@ The gamer friend of African origin had been hosting a first birthday party on Be
 
 <div class="hint hint-info photo-note">
 
-<p><b>awalkaday 328-2017</b> → <em>A house on the uphill road out of Namur. They passed it on foot at night, from the city centre back to the camp: small shared rooms, in the former offices of a barracks. The party was there, not here.</em></p>
+<p><b>awalkaday 328-2017</b> → <em>A house on the uphill road out of Namur. They passed it on foot at night, from the city center back to the camp: small shared rooms, in the former offices of a barracks. The party was there, not here.</em></p>
 
 </div>
 

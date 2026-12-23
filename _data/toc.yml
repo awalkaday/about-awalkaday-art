@@ -32,7 +32,7 @@
     - title: "Gaming Laptop"
       url: mobile-studio-and-digital-toolkit/gaming-laptop
 
-- title: "Chronicle of Milestones Navigation"
+- title: "Chronicle of Milestones"
   url: chronicle-of-milestones-navigation
   children:
     - title: "Internet Footprints"
@@ -57,11 +57,11 @@
 - title: "Artist's Proofs and Ethos"
   url: artists-proofs-and-ethos
   children:
-    - title: "Public GIT Commits"
+    - title: "Public Git Commits"
       url: artists-proofs-and-ethos/public-git-commits
     - title: "Open Source Software"
       url: artists-proofs-and-ethos/open-source-software
-    - title: "GIT Usage History"
+    - title: "Git Usage History"
       url: artists-proofs-and-ethos/git-usage-history
 
 - title: "Artist Profiling"
