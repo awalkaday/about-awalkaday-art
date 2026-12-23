@@ -12,8 +12,8 @@
   * Technical Start-up
   * Memory Work
   * Writing Oneself, Third Person
-* READING GUIDE                                      → <a class="toc-page" href="#reading-guide"><code>FRONT-2</code> · </a>
 * Introduction to the Photo Series                   → <a class="toc-page" href="#introduction-to-the-photo-series"></a>
+* READING GUIDE                                      → <a class="toc-page" href="#reading-guide"><code>FRONT-2</code> · </a>
 * Beyond Pixels: A Stroll Into Nature                → <a class="toc-page" href="#beyond-pixels"></a>
 * Project Inception                                  → <a class="toc-page" href="#artist-profiling-inception"></a>&#x20;
 * Mobile Studio and Digital Toolkit                  → <a class="toc-page" href="#mobile-studio"></a> &#x20;
