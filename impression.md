@@ -45,10 +45,7 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
-<section class="chapter" id="reading-guide">
-{% capture chapter %}{% include_relative _chapters/reading-guide.md %}{% endcapture %}
-{{ chapter | markdownify }}
-</section>
+{% include walk.html title="Six days in Namur" dates="15–20 June 2021" tokens="29,28,26,27,25,24,23,22" %}
 
 {% include quiet.html token="133" %}
 {% include plate.html token="133" quiet="yes" %}
@@ -60,7 +57,10 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
-{% include walk.html title="Six days in Namur" dates="15–20 June 2021" tokens="29,28,26,27,25,24,23,22" %}
+<section class="chapter" id="reading-guide">
+{% capture chapter %}{% include_relative _chapters/reading-guide.md %}{% endcapture %}
+{{ chapter | markdownify }}
+</section>
 
 {% include plate.html token="54" side="left" %}
 
@@ -276,7 +276,7 @@ title: "Walking Memories — Print / PDF"
 {% include inner-cover.html %}
 
 <div class="book-back">
-  <p class="back-synopsis">Open-source artbook retracing the digital footprints of an exiled wanderer’s eight-year odyssey—263 photographs, a blockchain archive, and an asylum file—told in parallel across his Belgian pixels.</p>
+  <p class="back-synopsis">Artbook with open-source code, retracing the digital footprints of an exiled wanderer’s eight-year odyssey—263 photographs, a blockchain archive, and an asylum procedure—told in parallel across his Belgian pixels.</p>
   <div class="back-origin">
     <p><strong>Made in the Kingdom of Belgium</strong></p>
     <p><span>An Undocumented Artistic Product Of Afro-Surrealism,<br>By An Undocumented Artist On The Land Of Surrealism.</span></p>

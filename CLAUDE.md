@@ -14,6 +14,7 @@ Full guide: `.github/README.md`. Read only the section you need.
 - Branch from `printlab`; never push to it. A merge publishes the live site at once. The artist merges.
 - The text is autobiographical. Do not reword it without being asked; propose changes instead.
 - Four tones, each with a meaning: white (photographs, story), cover grey (covers, parts, Reading Guide), light grey `#EDEEEA` (Imprint and Catalogue, the way out), black (life interrupted: the burned room after X (Twitter) and the pause before Project Inception, nowhere else).
+- One measure: running text is 125 mm wide at 10 pt (`print.css`, end); insets sit at its side. Designed pages (synopsis, parts, Imprint, Catalogue, Postscript) keep their own widths.
 - A full-page photograph with a printed note is shown at 180 mm (class `has-note`), so the note sits under its white margin; without a note it stays 210 mm.
 - Print must stay recognisable next to the web version. Notes: black line, "→", grey label (a lighter grey than the covers), photo name in bold and printed once.
 - No colour, in print and on the web: pictures outside the series use grey copies from `assets/mono/` (`scripts/mono.py`). Never convert the 263.

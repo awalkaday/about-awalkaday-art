@@ -2,7 +2,7 @@
 layout: page
 title: "Walking Memories"
 permalink: /
-description: "Open-source artbook retracing the digital footprints of an exiled wanderer's eight-year odyssey—263 photographs, a blockchain archive, and an asylum file—told in parallel across his Belgian pixels."
+description: "Artbook with open-source code, retracing the digital footprints of an exiled wanderer's eight-year odyssey—263 photographs, a blockchain archive, and an asylum procedure—told in parallel across his Belgian pixels."
 ---
 
 <h4 align="center"></h4>
