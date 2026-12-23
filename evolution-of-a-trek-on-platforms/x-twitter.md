@@ -4,7 +4,7 @@ description: Since November 2021
 
 # X (Twitter)
 
-[X](https://x.com/) allows users to share short-form media works while fostering real-time engagement in public conversations. Over time, it became a habit to navigate the digital sea of information, and to flock around inspiring figures twittering about a myriad of topics.
+[X](https://x.com/): short messages, a crowd of voices, then a speakerphone. Over time, it became a habit to navigate the digital sea of information, and to flock around inspiring figures twittering about a myriad of topics.
 
 <div data-with-frame="true"><figure><img src="../.gitbook/assets/twitter-profile-summer2025.PNG" alt="Screenshot of the art project&#x27;s X profile"><figcaption><p>Header section on the profile page of the X user account</p></figcaption></figure></div>
 

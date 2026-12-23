@@ -4,7 +4,7 @@ description: Since July 2017
 
 # Instagram
 
-[Instagram](https://instagram.com/) enables users to showcase their creativity and to connect by affinity to imagery and visual storytelling.
+[Instagram](https://instagram.com/): the first wall where the walks were hung, one by one.
 
 {% embed url="https://www.instagram.com/walk.day/" %}
 
