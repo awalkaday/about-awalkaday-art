@@ -17,7 +17,7 @@ title: "Walking Memories — Print / PDF"
   </p>
   <figure class="embed-media cover-photo">
     <img data-token="250" data-arweave="https://d72mm3yw6jhz7lrwgqqtnebzznwlcz27mbhyh4rvmcpirgouwwoa.arweave.net/H_TGbxbyT5-uNjQhNpA5y2yxZ19gT4PyNWCeiJnUtZw" src="/assets/photos/t0250-awalkaday-251-2022.jpg" alt="A wide tree with bright, glowing leaves in a park. Two people sit close together on the grass in its shade; old stone arches stand behind." loading="eager">
-    <figcaption>awalkaday 251–2022</figcaption>
+    <figcaption>awalkaday 251-2022</figcaption>
   </figure>
   <p class="book-author">Chris-Armel Iradukunda</p>
   <p class="book-meta">daqhris · draft edition 2026</p>
@@ -70,7 +70,7 @@ title: "Walking Memories — Print / PDF"
 </section>
 
 {% include plate.html token="238" side="left" %}
-{% include plate.html token="259" %}
+{% include plate.html token="147" %}
 
 {% include plate.html token="61" side="left" %}
 {% include plate.html token="58" %}
@@ -205,12 +205,12 @@ title: "Walking Memories — Print / PDF"
 </section>
 
 {% include plate.html token="82" %}
-{% include plate.html token="4" %}
+{% include plate.html token="81" %}
 
 {% include plate.html token="193" side="left" %}
 {% include plate.html token="221" %}
 
-{% include plate.html token="81" side="left" %}
+{% include plate.html token="4" side="left" %}
 
 <section class="chapter part" id="artist-profiling">
 {% capture chapter %}{% include_relative _chapters/artist-profiling.md %}{% endcapture %}
@@ -265,8 +265,8 @@ title: "Walking Memories — Print / PDF"
 
 {% include plate.html token="57" %}
 
-{% include plate.html token="117" side="left" %}
-{% include plate.html token="247" %}
+{% include plate.html token="117" side="left" mark="the first of 263" %}
+{% include plate.html token="247" mark="the last of 263" %}
 
 <section class="chapter" id="postscript"><span class="part-mark">Walking Memories</span>
 {% capture chapter %}{% include_relative _chapters/postscript.md %}{% endcapture %}
@@ -275,7 +275,7 @@ title: "Walking Memories — Print / PDF"
 
 {% include plate.html token="252" %}
 
-<div class="still-page"></div>
+{% include plate.html token="187" %}
 {% include inner-cover.html %}
 
 <div class="book-back">
@@ -286,16 +286,16 @@ title: "Walking Memories — Print / PDF"
   </div>
   <p class="back-years-label">Photographs by year</p>
   <div class="back-years">
-    <div><b>2017</b><span>30</span></div>
-    <div><b>2018</b><span>13</span></div>
-    <div><b>2019</b><span>—</span></div>
-    <div><b>2020</b><span>—</span></div>
-    <div><b>2021</b><span>107</span></div>
-    <div><b>2022</b><span>113</span></div>
+    <div style="--n: 30"><b>2017</b><span>30</span></div>
+    <div style="--n: 13"><b>2018</b><span>13</span></div>
+    <div style="--n: 0"><b>2019</b><span>—</span></div>
+    <div style="--n: 0"><b>2020</b><span>—</span></div>
+    <div style="--n: 107"><b>2021</b><span>107</span></div>
+    <div style="--n: 113"><b>2022</b><span>113</span></div>
   </div>
   <figure class="back-photo">
     <img data-token="211" data-arweave="https://xjp7hza4gi5jdcag2jq3jmtdysje24arqrq2mxdxxqenaxadq7yq.arweave.net/ul_z5BwyOpGIBtJhtLJjxJJNcBGEYaZcd7wI0FwDh_E" src="/assets/photos/t0211-awalkaday-91-2022.jpg" alt="The dark outline of a city at dusk, with a horseman’s statue and a pointed tower. Above, a wide clear sky and two short white trails." loading="eager">
-    <figcaption>awalkaday 91–2022{% include exhibition-mark.html variant="full" %}</figcaption>
+    <figcaption>awalkaday 91-2022{% include exhibition-mark.html variant="full" %}</figcaption>
   </figure>
   <div class="back-foot">
     <strong>printlab.awalkaday.art</strong><br>

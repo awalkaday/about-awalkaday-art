@@ -1538,3 +1538,41 @@ pre {
 #catalogue .cat-pair table { width: 100%; }
 #catalogue .hint { margin-bottom: 3mm; }
 #catalogue table.shown-kept { margin-bottom: 0; }
+
+/* ================================================================
+   v0.8.2 DESIGN (third review, D items)
+   ================================================================ */
+/* D2: a code word or a photograph's name never breaks at a line end */
+p code, li code, td code, .nobr { white-space: nowrap; hyphens: none; overflow-wrap: normal; }
+/* D9: no hyphens in display text, captions, notes and cards; fewer in running text */
+h1, h2, h3, h4, figcaption, figcaption *, .hint, .hint *, .embed-link, .embed-link *, .book-back, .book-back *, p.synopsis, .exhibition-mark { hyphens: none; }
+p { hyphenate-limit-chars: 7 3 3; }
+/* D10: headings never leave one word alone on a line */
+h1, h2 { text-wrap: balance; }
+/* D11: the Synopsis at the book's measure, ragged right, against the spine */
+#one-step-forward .synopsis { text-align: left; }
+.pagedjs_left_page #one-step-forward .synopsis { margin-left: 45mm; margin-right: 0; }
+.pagedjs_right_page #one-step-forward .synopsis { margin-right: 45mm; margin-left: 0; }
+/* D13 not applied: the white around each print is part of the published photograph (its square
+   frame and shadow are in the file), so plate and walk pages stay pure white, where it disappears. */
+#one-step-forward p:empty, #one-step-forward h4:empty { display: none; }
+#one-step-forward h4 { margin-top: 2mm; }
+/* D7: the pause in the visual index, 2019–2020: an empty frame the size of a thumbnail */
+.index-page .pause-frame { width: 28.3mm; height: 28.3mm; border: 0.4pt solid var(--color-rule, #c8c8c4); box-sizing: border-box; }
+/* D18: each year's rule as long as its count (113 = the full column); 2019 and 2020 have none */
+.book-back .back-years div { border-top: 0; position: relative; }
+.book-back .back-years div::before { content: ""; position: absolute; top: 0; left: 0; height: 1pt; width: calc(var(--n) / 113 * 100%); background: var(--color-text); }
+/* Back cover: the year rules sit higher, clear of the photograph and its longer Venice caption */
+.book-back .back-years-label { top: 89mm; }
+.book-back .back-years { top: 95.5mm; }
+/* D12: walk pages inside the margins. Four prints at 80 mm (whole, white mats kept), the title on the
+   running-head line, the lowest caption well above the folio line. */
+.walk-page figure, .walk-page img { width: 80mm; height: 80mm; }
+.walk-page .q1, .walk-page .q3 { left: 23mm; }
+.walk-page .q2, .walk-page .q4 { left: 107mm; }
+.walk-page .q1, .walk-page .q2 { top: 18mm; }
+.walk-page .q3, .walk-page .q4 { top: 102mm; }
+.walk-page figcaption { left: 8mm; bottom: 2mm; }
+.walk-page .walk-title { top: 7.2mm; font-size: 7pt; }
+.pagedjs_left_page .walk-page .walk-title { left: 16mm; right: auto; }
+.pagedjs_right_page .walk-page .walk-title { left: auto; right: 16mm; text-align: right; }

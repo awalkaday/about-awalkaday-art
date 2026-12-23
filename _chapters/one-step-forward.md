@@ -1,13 +1,13 @@
 # One Step Forward
 
 
-<h2 align="center"><strong>Synopsis</strong></h2>
+<h2 align="center" class="synopsis"><strong>Synopsis</strong></h2>
 
-<p align="center"><strong>This artist’s book documents the  <code>awalkaday</code> project from its inception in 2017 to its conclusion in 2024.</strong> This book is bound with a toolkit used since day one and its pages narrate crucial keystrokes and steps. A blend of diverse media — photography, poetry, code, social posts, and blockchain tokens — weaves creative nonfiction into autobiographical insights told from a third-person omniscient viewpoint.</p>
+<p align="center" class="synopsis"><strong>This artist’s book documents the  <code>awalkaday</code> project from its inception in 2017 to its conclusion in 2024.</strong> This book is bound with a toolkit used since day one and its pages narrate crucial keystrokes and steps. A blend of diverse media — photography, poetry, code, social posts, and blockchain tokens — weaves creative nonfiction into autobiographical insights told from a third-person omniscient viewpoint.</p>
 
 <p align="center"></p>
 
-<p align="center"><strong>Its illustrated pages tell the story of a terrestrial odyssey across public spaces and computing platforms.</strong> Acting as the annotated companion to a series of 263 photographs shot during regular walks throughout Belgium, Europe, the book captures both visual and emotional landscapes. It is the culmination of an eight-year project by an exiled artist: a digital artwork that keeps all its timestamped drafts in one open-source and free edition.</p>
+<p align="center" class="synopsis"><strong>Its illustrated pages tell the story of a terrestrial odyssey across public spaces and computing platforms.</strong> Acting as the annotated companion to a series of 263 photographs shot during regular walks throughout Belgium, Europe, the book captures both visual and emotional landscapes. It is the culmination of an eight-year project by an exiled artist: a digital artwork that keeps all its timestamped drafts in one open-source and free edition.</p>
 
 <p align="center"></p>
 

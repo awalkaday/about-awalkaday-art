@@ -1,3 +1,3 @@
 {%- comment -%} The quiet left-hand page opposite a single plate: {% include quiet.html token="133" %} {%- endcomment -%}
 {%- assign p = site.data.tokens | where: "token_id", include.token | first -%}
-<div class="quiet-page"><p><b>{{ p.name | replace: "-", "–" }}</b><br>{{ p.location | remove: ", Belgium" }}<br>{{ p.date | date: "%-d %B %Y" }}<br>token {{ p.token_id }}</p></div>
+<div class="quiet-page"><p><b>{{ p.name }}</b><br>{{ p.location | remove: ", Belgium" }}<br>{{ p.date | date: "%-d %B %Y" }}<br>token {{ p.token_id }}</p></div>
