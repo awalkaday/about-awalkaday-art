@@ -48,7 +48,7 @@
       document.getElementById('said').textContent = v + ', ' + info.date + '. ' + info.title + '. ' + (start ? 'The first version on the table.' :
         changed.length + moved === 0 ? 'All 128 pages are the same as in ' + order[at - 1].v + '.' :
         'Compared with ' + order[at - 1].v + ': ' + plural(changed.length, 'page', 'pages') + ' changed, ' + (moved ? moved + ' moved, ' : '') + same + ' stayed.');
-      document.getElementById('pages').textContent = changed.length ? 'Changed: pages ' + ranges(changed) + '.' : '';
+      document.getElementById('pages').textContent = changed.length ? (changed.length === 1 ? 'Changed: page ' : 'Changed: pages ') + ranges(changed) + '.' : '';
       // Pages that moved slide from their old place, when stepping from one version to the next.
       if (!first && !calm.matches && moved && before === order[at - 1].v) {
         var box = pages.map(function (el) { return el.getBoundingClientRect(); });

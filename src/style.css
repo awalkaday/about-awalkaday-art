@@ -81,9 +81,9 @@ figcaption{font:400 .9375rem/1.4 "Fira Mono",monospace;margin-top:.6rem}
 .steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:.7rem}
 .steps h3::before{content:counter(s) ". "}
 .steps p{margin-top:.35rem;font-size:1.0625rem}
-.tones{display:grid;grid-template-columns:repeat(3,1fr);margin-top:1.5rem;border:1px solid var(--ink)}
+.tones{display:grid;grid-template-columns:repeat(4,1fr);margin-top:1.5rem;border:1px solid var(--ink)}
 .tone{padding:1.1rem 1.2rem;min-height:9.5rem;display:flex;flex-direction:column;justify-content:flex-end}
-.white{background:#fff;color:#131313}.grey{background:#E4E5E1;color:#131313}.black{background:#131313;color:#FBFBF9}
+.white{background:#fff;color:#131313}.grey{background:#E4E5E1;color:#131313}.light{background:#EDEEEA;color:#131313}.black{background:#131313;color:#FBFBF9}
 .rules{margin:1.5rem 0 0;padding-left:1.1rem;max-width:40rem}.rules li{margin:.35rem 0}
 .two{display:grid;grid-template-columns:minmax(0,22rem) minmax(0,1fr);gap:1.5rem 3.5rem;margin-top:1.2rem;align-items:start}
 .two p+p{margin-top:1rem}
@@ -94,6 +94,6 @@ footer p:last-child a+a{margin-left:1.2rem}
 @media(max-width:860px){#sheet{grid-template-columns:repeat(4,1fr)}.top{grid-template-columns:1fr}.two{grid-template-columns:1fr}.bar h2{width:100%}
  .versions li{grid-template-columns:5rem minmax(0,1fr)}.versions .d,.versions .l{grid-column:2}}
 @media(max-width:560px){.y.odd{display:none}#picker{display:grid;grid-template-columns:repeat(3,1fr);width:100%}#picker span{text-align:center}.picker{width:100%}
- #sheet{grid-template-columns:repeat(3,1fr);gap:.6rem}.tone{padding:.8rem;min-height:8rem}}
+ #sheet{grid-template-columns:repeat(3,1fr);gap:.6rem}.tone{padding:.8rem;min-height:8rem}.tones{grid-template-columns:repeat(2,1fr)}}
 @media(prefers-color-scheme:dark){.name img{filter:invert(1)}:root{--paper:#141413;--board:#2B2B29;--ink:#ECECE8;--soft:#B4B4AE;--line:#4A4A46;--mid:#85857F}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
