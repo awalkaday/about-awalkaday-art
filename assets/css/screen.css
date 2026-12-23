@@ -694,3 +694,7 @@ del {
   .chapters-panel .nav-link { padding: 0.6rem 1rem; font-size: 1rem; }
   .chapters-panel .nav-list .nav-list { margin-left: 1rem; }
 }
+
+/* /pdf/: on a phone the 210 mm page is too small to read; point to the web edition (D21, v0.8.2) */
+.phone-hint { display: none; }
+@media (max-width: 600px) { .phone-hint { display: block; margin: 0 0 1rem; font-size: 0.95rem; } }

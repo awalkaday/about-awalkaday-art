@@ -1297,10 +1297,10 @@ pre {
 #reading-guide ul { margin-top: 0.5mm; margin-bottom: 0.5mm; }
 #reading-guide li { margin-bottom: 0.3mm; font-size: 9.5pt; line-height: 1.42; }
 /* the link cards of Internet Footprints fit one page */
-#chronicle-internet .embed-link { margin: 0.6mm 0 1mm; padding: 0.8mm 3mm; }
+#chronicle-internet .embed-link { margin: 0.3mm 0 1.3mm; padding: 0.8mm 3mm; }
 #chronicle-internet p { margin-bottom: 1mm; }
 /* GitHub on one page */
-#evolution-github .embed-link { margin: 0.6mm 0 1mm; padding: 0.8mm 3mm; }
+#evolution-github .embed-link { margin: 0.3mm 0 1.3mm; padding: 0.8mm 3mm; }
 #evolution-github p { margin-bottom: 1mm; }
 #evolution-github h1 { margin-bottom: 4mm; }
 /* Catalogue: the first table sits under the title */
@@ -1467,7 +1467,7 @@ pre {
 #artist-profiling-rebirth h1 { margin-bottom: 4mm; }
 #artist-profiling-rebirth p { margin-bottom: 2mm; }
 /* Training Ground ends on p. 91, so that the playground (89-2022) faces "Loss, Silence, Rebirth" as a full page */
-#artist-profiling-training pre { margin: 2mm 0 2.5mm 6mm; padding: 2mm 2.5mm; line-height: 1.3; }
+#artist-profiling-training pre { margin: 2mm 0 2.5mm 0; padding: 2mm 2.5mm; line-height: 1.3; }
 #artist-profiling-training pre code { font-size: 6.6pt; }
 #artist-profiling-training p { margin-bottom: 2mm; }
 
@@ -1576,3 +1576,24 @@ h1, h2 { text-wrap: balance; }
 .walk-page .walk-title { top: 7.2mm; font-size: 7pt; }
 .pagedjs_left_page .walk-page .walk-title { left: 16mm; right: auto; }
 .pagedjs_right_page .walk-page .walk-title { left: auto; right: 16mm; text-align: right; }
+/* D5: the three hackathon badges stacked in one column on p. 51, at 40 mm */
+#chronicle-blockchain figure.embed-media img[data-src-original*="poap"] { width: 40mm; height: auto; }
+/* D5: Git Usage History ends its text on p. 80; the screenshot and 66-2022 share p. 81 at mid-height, as on p. 47 */
+#artists-proofs-git .photo-row.closing { display: flex; justify-content: space-between; gap: 6mm; margin-top: 31.5mm; }
+.pagedjs_right_page #artists-proofs-git .photo-row.closing { margin-right: -45mm; }
+.pagedjs_left_page  #artists-proofs-git .photo-row.closing { margin-left: -45mm; }
+.fx-inset #artists-proofs-git .photo-row.closing figure.embed-media:not(.plate) { flex: 0 0 52mm; float: none; margin: 0; }
+.fx-inset #artists-proofs-git .photo-row.closing figure.embed-media:not(.plate) img { width: 52mm; max-width: 52mm; max-height: none; }
+/* D8: one indent rule. A paragraph is indented when the text before it is a paragraph, even with a
+   photograph anchored between them; never after a heading, a dateline, a link card, a code block or a note. */
+p + figure + p, p + .inset-note + p, p + .photo-row + p, p + .embed-media + p, p + div[data-with-frame] + p { text-indent: 5mm; }
+.chapter[id^="evolution-"] > h1 + p + p,
+.chapter[id^="evolution-"] > h1 + p + figure + p,
+.chapter[id^="evolution-"] > h1 + p + .inset-note + p,
+.chapter[id^="evolution-"] > h1 + p + .photo-row + p,
+.chapter[id^="evolution-"] > h1 + p + div[data-with-frame] + p { text-indent: 0; }
+/* D15: Appendix and Online Shop prose at the book's measure, against the spine; pictures, tables and cards keep the width */
+.pagedjs_right_page #appendix-domains ~ p:not([align]), .pagedjs_right_page #appendix-unbanked ~ p:not([align]), .pagedjs_right_page #imprint-shop ~ p:not([align]) { margin-right: 45mm; }
+.pagedjs_left_page #appendix-domains ~ p:not([align]), .pagedjs_left_page #appendix-unbanked ~ p:not([align]), .pagedjs_left_page #imprint-shop ~ p:not([align]) { margin-left: 45mm; }
+/* D17: a note under a full-page photograph as wide as the print's white mat above it */
+.plate-page.has-note figcaption.noted { left: 32.9mm; right: 33mm; }
