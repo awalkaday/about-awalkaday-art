@@ -23,6 +23,7 @@
   </header>
   <main id="reader"{% if site.pdf.file %} data-pdf="{{ site.pdf.file }}"{% endif %}>
     <div class="pdf-cover">
+      <p class="phone-hint">On a phone, the web edition reads better: <a href="{{ '/' | relative_url }}">printlab.awalkaday.art</a></p>
       <h1 class="page-title">{{ site.title }}</h1>
       <figure class="embed-media"><img src="/assets/photos/web/t0250-awalkaday-251-2022.jpg" width="800" height="800" alt="awalkaday 251-2022"><figcaption>awalkaday 251-2022</figcaption></figure>
       <p><a class="pdf-open" href="{{ open }}">Read the PDF</a></p>

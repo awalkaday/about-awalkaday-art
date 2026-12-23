@@ -5,9 +5,9 @@
 {%- assign list = include.tokens | split: "," -%}
 {%- for page in (0..1) -%}
 {%- assign from = page | times: 4 -%}
-<div class="walk-page{% if page == 0 %} on-left{% endif %}">{% if page == 0 %}<p class="walk-title"><b>{{ include.title }}</b> {{ include.dates }}</p>{% endif %}
+<div class="walk-page{% if page == 0 %} on-left{% endif %}">{% if page == 0 %}<p class="walk-title" id="walk-{{ include.title | slugify }}"><b>{{ include.title }}</b> {{ include.dates }}</p>{% endif %}
 {%- for t in list offset: from limit: 4 -%}
 {%- assign p = site.data.tokens | where: "token_id", t | first -%}
-<figure class="q{{ forloop.index }}" data-token="{{ t }}"><img src="{% include photo-src.html token=t %}" alt="{{ site.data.photo_alt[t] | default: p.name | escape }}"><figcaption>{{ p.name | remove: "awalkaday " | replace: "-", "–" }}</figcaption></figure>
+<figure class="q{{ forloop.index }}" data-token="{{ t }}"><img src="{% include photo-src.html token=t %}" alt="{{ site.data.photo_alt[t] | default: p.name | escape }}"><figcaption>{{ p.name | remove: "awalkaday " }}</figcaption></figure>
 {%- endfor -%}</div>
 {% endfor -%}

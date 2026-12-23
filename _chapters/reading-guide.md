@@ -12,6 +12,7 @@
   * Technical Start-up                                   → <a class="toc-page" href="#artist-statement-startup"></a>&#x20;
   * Memory Work                                          → <a class="toc-page" href="#artist-statement-memory"></a>&#x20;
   * Writing Oneself, Third Person                        → <a class="toc-page" href="#artist-statement-third-person"></a>&#x20;
+* <code>Walk · Six days in Namur</code>                     → <a class="toc-page" href="#walk-six-days-in-namur"></a>&#x20;
 * Introduction to the Photo Series                   → <a class="toc-page" href="#introduction-to-the-photo-series"></a>
 * READING GUIDE                                      → <a class="toc-page" href="#reading-guide"><code>FRONT-2</code> · </a>
 * Beyond Pixels: A Stroll Into Nature                → <a class="toc-page" href="#beyond-pixels"></a>
@@ -20,6 +21,7 @@
   * On-the-go Photography                              → <a class="toc-page" href="#mobile-studio-on-the-go"></a>&#x20;
   * Cameras and Photo Editing                          → <a class="toc-page" href="#mobile-studio-cameras"></a>&#x20;
   * Gaming Laptop                                      → <a class="toc-page" href="#mobile-studio-gaming"></a>&#x20;
+* <code>Walk · Bastogne</code>                              → <a class="toc-page" href="#walk-bastogne"></a>&#x20;
 * Chronicle of Milestones                 → <a class="toc-page" href="#chronicle"></a>&#x20;
   * Internet Footprints                                → <a class="toc-page" href="#chronicle-internet"></a>&#x20;
   * Blockchain Records                                 → <a class="toc-page" href="#chronicle-blockchain"></a>&#x20;
@@ -29,6 +31,7 @@
   * Web Gallery                                        → <a class="toc-page" href="#evolution-web"></a>&#x20;
   * X (Twitter)                                       → <a class="toc-page" href="#evolution-twitter"></a>&#x20;
   * Ethereum                                           → <a class="toc-page" href="#evolution-ethereum"></a>&#x20;
+* <code>Walk · Nights in Namur</code>                       → <a class="toc-page" href="#walk-nights-in-namur"></a>&#x20;
 * Artist's Proofs and Ethos                          → <a class="toc-page" href="#artists-proofs"></a>&#x20;
   * Public Git Commits                                 → <a class="toc-page" href="#artists-proofs-commits"></a>&#x20;
   * Open Source Software                               → <a class="toc-page" href="#artists-proofs-oss"></a>&#x20;
@@ -37,6 +40,7 @@
   * Human Identity                                    → <a class="toc-page" href="#artist-profiling-human"></a>&#x20;
   * Training Ground                                    → <a class="toc-page" href="#artist-profiling-training"></a>&#x20;
   * Loss, Silence, Rebirth                                  → <a class="toc-page" href="#artist-profiling-rebirth"></a>&#x20;
+* <code>Walk · Brussels</code>                              → <a class="toc-page" href="#walk-brussels"></a>&#x20;
 * Contact                                            → <a class="toc-page" href="#contact"></a>&#x20;
 * IMPRINT                                            → <a class="toc-page" href="#imprint"><code>ANNEX-1</code> · </a>&#x20;
   * Public Licensing                                     → <a class="toc-page" href="#imprint-licensing"></a>&#x20;

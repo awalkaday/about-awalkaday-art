@@ -22,6 +22,7 @@ Full guide: `.github/README.md`. Read only the section you need.
 - No colour, in print and on the web: pictures outside the series use grey copies from `assets/mono/` (`scripts/mono.py`). Never convert the 263.
 - Spoken descriptions (alt text) live in `_data/photo_alt.yml`, by token; after a change run `python3 scripts/photo-alt.py`. Describe what can be seen, plainly, without comment. Never invent a memory or a feeling; name a place only when the artist names it. For a photograph placed in a chapter, read the sentence beside it first: the placement is deliberate.
 - Printed notes (`photo-note`) are written together with the artist: propose the text, and print it only after he agrees.
+- Photograph names are written with a hyphen (`awalkaday 251-2022`), as in the token register, everywhere in print and on the web; en dashes only for ranges.
 - Names and dates of photographs are those of publication, not of the moment they were taken (bare trees in June are no mistake). Do not date memories.
 - Settled by the artist: the cover keeps "2017–2024" (the first draft, the hackathon and the end of the journey, not the last photograph), "Draft edition" until he gives the green light, the ISBN sentence as it is, and the passage about a former partner in "Blockchain Records". Do not propose changes to these.
 - Keep the PDF at 128 pages: a new page takes the place of another one.

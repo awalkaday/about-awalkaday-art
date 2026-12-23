@@ -6,5 +6,5 @@
 {%- assign tokens = include.first | append: "," | append: include.second | split: "," -%}
 {%- for t in tokens -%}
 {%- assign p = site.data.tokens | where: "token_id", t | first -%}
-<figure class="p{{ forloop.index }}" data-token="{{ t }}"><img src="{% include photo-src.html token=t %}" alt="{{ site.data.photo_alt[t] | default: p.name | escape }}"><figcaption><b>{{ p.name | replace: "-", "–" }}</b> {{ p.location | remove: ", Belgium" }}<em>→ {{ site.data.photo_notes[t] }}</em></figcaption></figure>
+<figure class="p{{ forloop.index }}" data-token="{{ t }}"><img src="{% include photo-src.html token=t %}" alt="{{ site.data.photo_alt[t] | default: p.name | escape }}"><figcaption><b>{{ p.name }}</b> {{ p.location | remove: ", Belgium" }}<em>→ {{ site.data.photo_notes[t] }}</em></figcaption></figure>
 {%- endfor -%}</div>
