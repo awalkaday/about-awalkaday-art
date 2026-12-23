@@ -3,7 +3,7 @@ title: "Instagram"
 description: Since July 2017
 ---
 
-[Instagram](https://instagram.com/) enables users to showcase their creativity and to connect by affinity to imagery and visual storytelling.
+[Instagram](https://instagram.com/), July 2017: the first square, the first #awalkaday. Then almost every day, for years.
 
 <div class="embed-link">
   <a href="https://www.instagram.com/walk.day/" rel="noopener" target="_blank" aria-label="instagram.com/walk.day"></a>
