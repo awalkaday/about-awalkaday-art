@@ -107,7 +107,7 @@ For an accurate time-stamped record of the book's drafts, or an analysis of my p
 * <mark style="color:$info;">**Memory's Limitations:**</mark> <mark style="color:$info;"></mark><mark style="color:$info;">I cannot reliably recall all memories or resurface all snapshots. Some periods are fragmentary, obscured by trauma or time. Photographs and timestamps contribute what memory cannot naturally. Third person acknowledges this gap between experience and evidence.</mark>
 
 {% hint style="info" icon="books" %}
-#### The **literary**, **cultural**, **political** precedents of this artist's book, which are colored by resembling stylistic traits, are:&#x20;
+#### The **literary**, **cultural** and **political** precedents of this artist's book, which are colored by resembling stylistic traits, are:&#x20;
 {% endhint %}
 
 * <mark style="color:$info;">**Julius Caesar**</mark> <mark style="color:$info;"></mark><mark style="color:$info;">wrote</mark> <mark style="color:$info;"></mark>_<mark style="color:$info;">**"Commentarii"**</mark>_ <mark style="color:$info;"></mark><mark style="color:$info;">about his military campaigns in third person (self-documentation and self-mythologizing). Centuries later,</mark> <mark style="color:$info;"></mark><mark style="color:$info;">**Charles de Gaulle**</mark> <mark style="color:$info;"></mark><mark style="color:$info;">followed suit with</mark> <mark style="color:$info;"></mark>_<mark style="color:$info;">**"Mémoires de guerre"**</mark>_<mark style="color:$info;">.</mark>

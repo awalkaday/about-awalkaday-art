@@ -21,7 +21,9 @@ _Until the activation of its author's human ID._
 {% hint style="info" icon="scale-balanced" %}
 There is no print, e-book or tokenized version available yet. No part of this online book may be reproduced or transmitted in any form or by any means, electronic or mechanical, including photocopying, recording, or any other information storage and retrieval system, for commercial purposes, without the prior permission and consent in writing of the publisher.
 
-If you remix, transform or build upon the material, you may not distribute the modified material. You must give appropriate credit to the author, provide copies of the CC BY-NC-ND 4.0 and EUPL-1.2 licenses, and indicate whether any modifications have been made. You are free to share, copy, download and redistribute the material in its original medium or format.
+**Photographs and writings** (CC BY-NC-ND 4.0): you are free to share, copy, download and redistribute them in their original medium or format, with appropriate credit to the author and a copy of the licence. If you remix, transform or build upon them, you may not distribute the modified material.
+
+**Source code** (EUPL-1.2): it may be used, modified and shared, under the same licence, with a copy of it and an indication of the modifications made.
 
 Its legal rights shall be governed by [Belgian law](https://www.wipo.int/wipolex/en/text/125254), as the licensor has no affiliation with another Member State of the European Union. The 'right of the soil' _(_&#x69;n Latin, _jus soli)_ applies to this book, without prejudice to the ethical virtues of [#public-licensing](imprint.md#public-licensing "mention"). The moral right of the author has been asserted.
 {% endhint %}

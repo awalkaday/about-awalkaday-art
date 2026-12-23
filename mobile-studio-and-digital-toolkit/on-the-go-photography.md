@@ -16,8 +16,8 @@ These photographs were captured during walks through the streets and alleyways o
 
 In 2020, traveling on foot became a grounding habit following the outbreak of a global pandemic. Therefore, the artist resumed his leisure activity, and morphed it into a **therapeutic mobile quest**.
 
-{% embed url="https://arweave.net/E7KVR5AgkKYVHhgRgBS6_BtIjY5U96Djkfkqpvjk52o" %}
-**awalkaday 206-2021**
+{% embed url="https://arweave.net/BXCOqUzAIJoGKFizua6k5VHRhUf3QBg54gkS7bysnbs" %}
+**awalkaday 155.5-2021**
 {% endembed %}
 
 A **minimalist technical plan** was adopted to reduce the lingering fear of losing electronic tools — stolen, damaged, or malfunctioning — and to fuel a quest progressing at the rhythm of both frequent and abrupt moves around a terrestrial territory seen as the land of adoption and refuge.

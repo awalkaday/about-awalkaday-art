@@ -12,7 +12,7 @@ His aims and dreams in Europe — beyond pursuing university education again —
 
 ### Beijing-Bujumbura Nightmares
 
-Leading up to exile from China and Burundi, his original sin was attributed by Communism-preaching Chinese authorities to a one-week cocktail of arbitrary ingredients in Spring 2016. The confidential cocktail's ingredients were deposited on a cross-country tabletop, covertly sent over electronic communication rails, and unaccompanied by any legal counsel.&#x20;
+In Beijing, at the end of spring 2016, he was detained. Leading up to exile from China and Burundi, his original sin was attributed by Communism-preaching Chinese authorities to a one-week cocktail of arbitrary ingredients in Spring 2016. The confidential cocktail's ingredients were deposited on a cross-country tabletop, covertly sent over electronic communication rails, and unaccompanied by any legal counsel.&#x20;
 
 #### The Fifteen Ingredients
 
