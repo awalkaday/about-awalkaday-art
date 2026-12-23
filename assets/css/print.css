@@ -1516,7 +1516,7 @@ pre {
 .pagedjs_right_page .chapter.measure .photo-row.side figure.embed-media:not(.plate) { float: right; clear: right; margin-right: -51mm; }
 .pagedjs_left_page  .chapter.measure .photo-row.side figure.embed-media:not(.plate) { float: left;  clear: left;  margin-left: -51mm; }
 .chapter.measure .photo-row.side figure.embed-media:not(.plate) img { width: 46mm; max-width: 46mm; max-height: 60mm; }
-/* Internet Footprints: 324-2021 and 325-2021 (Namur, two bridges) side by side under the last link card,
+/* Internet Footprints: 324-2021 and 312-2021 (Namur, under and over bridges) side by side under the last link card,
    across the text and the photographs' column, at mid-height like the full-page photograph overleaf */
 #chronicle-internet .photo-row { justify-content: space-between; gap: 6mm; margin-top: 31.5mm; }
 .pagedjs_right_page #chronicle-internet .photo-row { margin-right: -45mm; }
