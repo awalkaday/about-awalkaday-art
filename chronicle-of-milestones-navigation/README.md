@@ -8,6 +8,6 @@ body_class: part
 {% include part-contents.html %}
 
 <figure class="embed-media">
-  <img decoding="async" data-token="129" data-arweave="https://arweave.net/veBLPGA5XZGJT-6-PvId7mQT7EBuqXi8jpUfDll_Elw" src="/assets/photos/web/t0129-awalkaday-333-2021.jpg" srcset="/assets/photos/web/t0129-awalkaday-333-2021.jpg 800w, /assets/photos/t0129-awalkaday-333-2021.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="A river barge with a crane lies along a paved quay. The name on its bow reads “La fureur de vivre”. A street lamp stands at the left." loading="lazy">
-  <figcaption>awalkaday 333-2021</figcaption>
+  <img decoding="async" data-token="190" data-arweave="https://arweave.net/nN_MXwpBunZg73lDTtrpMVK6r67wzN9tAO0RmA8UYy4" src="/assets/photos/web/t0190-awalkaday-44-2022.jpg" srcset="/assets/photos/web/t0190-awalkaday-44-2022.jpg 800w, /assets/photos/t0190-awalkaday-44-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="A railway platform where two people sit on the ground. Behind them, freight wagons and the white mast and cables of a curved bridge." loading="lazy">
+  <figcaption>awalkaday 44-2022</figcaption>
 </figure>

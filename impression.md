@@ -110,7 +110,7 @@ title: "Walking Memories — Print / PDF"
 
 {% include walk.html title="Bastogne" dates="1–10 July 2021" tokens="53,52,50,49,47,46,45,44" %}
 
-{% include plate.html token="129" side="left" %}
+{% include plate.html token="190" side="left" %}
 
 <section class="chapter part" id="chronicle">
 {% capture chapter %}{% include_relative _chapters/chronicle.md %}{% endcapture %}
@@ -226,6 +226,8 @@ title: "Walking Memories — Print / PDF"
 {% capture chapter %}{% include_relative _chapters/artist-profiling-training.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
+
+{% include plate.html token="208" side="left" %}
 
 <section class="chapter" id="artist-profiling-rebirth">
 {% capture chapter %}{% include_relative _chapters/artist-profiling-rebirth.md %}{% endcapture %}

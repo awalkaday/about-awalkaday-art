@@ -4,7 +4,7 @@ title: "One Step Forward"
 
 <h2 align="center"><strong>Synopsis</strong></h2>
 
-<p align="center"><strong>This artist's book documents the  <code>awalkaday</code> project from inception in 2017 to its conclusion in 2024.</strong> The online book is bound with a toolkit used since day one and its pages narrate crucial keystrokes and steps. A blend of diverse media — photography, poetry, code, social posts, and blockchain tokens — weaves creative nonfiction into autobiographical insights told from a third-person omniscient viewpoint.</p>
+<p align="center"><strong>This artist's book documents the  <code>awalkaday</code> project from its inception in 2017 to its conclusion in 2024.</strong> The online book is bound with a toolkit used since day one and its pages narrate crucial keystrokes and steps. A blend of diverse media — photography, poetry, code, social posts, and blockchain tokens — weaves creative nonfiction into autobiographical insights told from a third-person omniscient viewpoint.</p>
 
 <p align="center"></p>
 
