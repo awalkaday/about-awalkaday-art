@@ -26,7 +26,7 @@ title: "Walking Memories — Print / PDF"
 
 
 {% include inner-cover.html %}
-<div class="still-page"><p class="half-title">Walking Memories</p></div>
+<div class="still-page"><p class="half-title">Walking Memories</p><blockquote class="epigraph"><p>The Sun is up and running, everyday, for you.</p><footer>A WALK≡A DAY, 17 November 2017</footer></blockquote></div>
 
 {% include plate.html token="195" side="left" %}
 
