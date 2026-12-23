@@ -3,6 +3,7 @@
 *Disclosures and essential information written in the first and third person*
 
 ### First Steps (2017)
+{: #artist-statement-first-steps}
 
 This project was born in my spare time, developed independently in the open, and evolved at the pace of a [turtle](https://en.m.wikipedia.org/wiki/Cultural_depictions_of_turtles). Countless public drafts and serene long walks have shaped it into its present state, akin to a therapeutic exercise.
 
@@ -68,6 +69,7 @@ a-walk_a-day.html
 The three-bar symbol [`≡`](https://en.wikipedia.org/wiki/Triple_bar), synonymous with the two-way street sign ↔, piqued my interest as an indicator of logical equivalence and, in its likeness to Ξ, the monetary unit of a currency on the Ethereum blockchain.&#x20;
 
 ### Technical Start-up (2021)
+{: #artist-statement-startup}
 
 The page listing answers to _'WHEN, WHY, HOW, WHERE, WHO'_, titled `FAQ | A WALK≡A DAY`, was eventually migrated from my personal site at `daqhris.com/awalkaday` to an independent open-source project. The art project is structured like an organization on GitHub where all the sites built under the umbrella of `awalkaday` found a safe shelter.
 
@@ -93,6 +95,7 @@ Its pages tell the tale of a human wanderer, portray traces of what was seen, fe
 </figure>
 
 ### Memory Work (2024)
+{: #artist-statement-memory}
 
 Peering into photographs devoid of humans, combing through scattered data trails, cleansing away trauma by crying were a weekly occurrence when recalling shattered memories during a life review at the start of 2024.&#x20;
 
@@ -107,6 +110,7 @@ For an accurate time-stamped record of the book's drafts, or an analysis of my p
 </div>
 
 ### Writing Oneself, Third Person (2025)
+{: #artist-statement-third-person}
 
 <div class="hint hint-info">
 
@@ -127,6 +131,8 @@ For an accurate time-stamped record of the book's drafts, or an analysis of my p
 
 * _**Julius Caesar** wrote **"Commentarii"** about his military campaigns in third person (self-documentation and self-mythologizing). Centuries later, **Charles de Gaulle**, in **"Mémoires de guerre"**, would at times name himself in the third person. **Henry Adams** wrote **"The Education of Henry Adams"** in third person to examine himself as a case study, objectified for analysis._&#x20;
 * _**W.G. Sebald**'s narrators observe themselves observing, creating dreamlike distance._&#x20;
+* _**On Kawara** painted the date of each day he worked, and mailed postcards saying the hour he got up: a life kept as timestamps._
+* _**Richard Long** and **Hamish Fulton** made the walk itself the work; the photograph stayed behind as its receipt._
 * _**Gertrude Stein** ventriloquized herself through **'Alice B. Toklas'**._&#x20;
 * <em><strong>W.E.B. Du Bois</strong>'s 'double consciousness': the necessity of seeing oneself through the gaze of systems that mark you as</em> other<em>. As an African exiled in Europe, I exist in this dual consciousness — my lived experience and the bureaucratic third person that defines my (non-)status.</em>
 * _**Afrofuturism**'s archival urgency: the practice of creating permanent records when dominant systems erase or distort one's existence._&#x20;

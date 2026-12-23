@@ -1526,3 +1526,15 @@ pre {
 /* A black page inside a chapter (the newspaper in X) keeps the whole page: it is not moved by the text column. */
 .pagedjs_left_page  .chapter.measure .black-page { margin-left: -45mm; }
 .pagedjs_right_page .chapter.measure .black-page { margin-right: -45mm; }
+
+/* Edition record on the Imprint (K1, v0.8.2): same type as the licence lines. */
+.edition-record p { font-size: 9pt; line-height: 1.45; margin: 3mm 0; }
+.edition-record del { text-decoration-thickness: 0.6pt; }
+#catalogue table.shown-kept td { padding: 0.5mm 2.5mm; font-size: 8pt; text-align: left; }
+#catalogue table.shown-kept td:first-child { white-space: nowrap; width: 30mm; }
+/* Calendar Year and Weather Season side by side, so the last Catalogue page holds "Shown and kept" (K5, v0.8.2). */
+#catalogue .cat-pair { display: flex; gap: 8mm; align-items: flex-start; }
+#catalogue .cat-pair > div { flex: 1 1 0; }
+#catalogue .cat-pair table { width: 100%; }
+#catalogue .hint { margin-bottom: 3mm; }
+#catalogue table.shown-kept { margin-bottom: 0; }

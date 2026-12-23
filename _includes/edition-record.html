@@ -1,0 +1,13 @@
+{%- comment -%}
+  Edition record on the Imprint (K1, third review): title, edition, source of this release, how to cite.
+  release.yml sets site.edition; test PDFs have none and say "Draft edition" without a number.
+{%- endcomment -%}
+{%- assign ed = site.edition -%}
+{%- if ed == nil or ed contains "v0." or ed contains "-" -%}{%- assign label = "Draft edition" -%}{%- else -%}{%- assign label = "Edition" -%}{%- endif -%}
+{%- if ed -%}{%- capture edname -%}{{ label }} {{ ed }}{%- endcapture -%}{%- else -%}{%- assign edname = label -%}{%- endif -%}
+<div class="edition-record">
+<p><strong>Title:</strong> Walking Memories — Ceci <del>n’</del> est <del>pas</del> un Livre d’Artiste Sans Papier<br>
+<strong>Edition:</strong> {{ edname }}, 2026 · 128 pages · 210 × 210 mm · PDF · English<br>
+<strong>Source of this edition:</strong> {% if ed %}<a href="https://github.com/awalkaday/about-awalkaday-art/releases/tag/{{ ed }}">github.com/awalkaday/about-awalkaday-art</a>, release {{ ed }}{% else %}<a href="https://github.com/awalkaday/about-awalkaday-art">github.com/awalkaday/about-awalkaday-art</a>{% endif %}<br>
+<strong>How to cite:</strong> Iradukunda, Chris-Armel (daqhris). <em>Walking Memories.</em> {{ edname }}. Self-published, Belgium, 2026. printlab.awalkaday.art</p>
+</div>

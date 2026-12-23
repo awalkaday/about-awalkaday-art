@@ -22,4 +22,10 @@ description: "Lists accounting for the number of all tokenized photographs, spli
 
 <p align="center"><em><code>263</code> is a prime number: it can be divided only by itself and by one. Like the person who closed the series on it, the collection resists administrative subdivision.</em> </p>
 
+<p align="center"><em>A name gives the day of the year and the year of publication. When one day gave more than one photograph, a decimal follows the day (154.3, 154.6). Where two photographs share a name, the token number tells them apart. Tokens are numbered in the order of minting, not of the walks.</em></p>
+
 </div>
+
+### Shown and kept
+
+<table class="shown-kept"><tbody><tr><td>2017–2022</td><td>Instagram, @walk.day: 454 photographs, published one walk at a time</td></tr><tr><td>2021–</td><td>awalkaday.art: web gallery of the 263, in random order</td></tr><tr><td>2022, July</td><td>MONOLITH Gallery, Sellen Hall (virtual): selected photographs</td></tr><tr><td>2023, February</td><td>Ethereum: 263 WALK tokens, contract awalkaday.art</td></tr><tr><td>2024–</td><td>oncyber.io/awalkaday.art: 3D exhibition hall, 24 photographs</td></tr><tr><td>2024–</td><td>book.awalkaday.art: the online artist's book</td></tr><tr><td>2025–2026</td><td>Hectolitre: artist-in-residence while editing this book</td></tr><tr><td>2026, 9 May – 22 Nov</td><td>Solidarity Burundi Pavilion, within Domus Diasporica · 61st Venice Biennale Arte: awalkaday 91-2022</td></tr></tbody></table>

@@ -19,6 +19,7 @@ The web gallery prioritizes a smooth and random order of display for each visit,
 
 ```
 awalkaday-art/tree/master/assets/js/main.js  
+// after Multiverse by AJ (@ajlkn), HTML5 UP (CC BY 3.0), by way of Ram Patra’s photography (GPL-3.0)
 
 // Main.
 	var $main = $('#main');

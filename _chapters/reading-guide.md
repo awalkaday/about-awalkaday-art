@@ -8,10 +8,10 @@
 * Parallel Pathways                                  → <a class="toc-page" href="#chronicle-parallel"></a>&#x20;
 * One Step Forward                                      → <a class="toc-page" href="#one-step-forward"><code>OUTLINE</code> · </a>
 * ARTIST STATEMENT                                      → <a class="toc-page" href="#artist-statement"><code>FRONT-1</code> · </a>
-  * First Steps
-  * Technical Start-up
-  * Memory Work
-  * Writing Oneself, Third Person
+  * First Steps                                          → <a class="toc-page" href="#artist-statement-first-steps"></a>&#x20;
+  * Technical Start-up                                   → <a class="toc-page" href="#artist-statement-startup"></a>&#x20;
+  * Memory Work                                          → <a class="toc-page" href="#artist-statement-memory"></a>&#x20;
+  * Writing Oneself, Third Person                        → <a class="toc-page" href="#artist-statement-third-person"></a>&#x20;
 * Introduction to the Photo Series                   → <a class="toc-page" href="#introduction-to-the-photo-series"></a>
 * READING GUIDE                                      → <a class="toc-page" href="#reading-guide"><code>FRONT-2</code> · </a>
 * Beyond Pixels: A Stroll Into Nature                → <a class="toc-page" href="#beyond-pixels"></a>
@@ -39,13 +39,13 @@
   * Loss, Silence, Rebirth                                  → <a class="toc-page" href="#artist-profiling-rebirth"></a>&#x20;
 * Contact                                            → <a class="toc-page" href="#contact"></a>&#x20;
 * IMPRINT                                            → <a class="toc-page" href="#imprint"><code>ANNEX-1</code> · </a>&#x20;
-  * Public Licensing
-  * Copyrights
-  * Online Shop
-  * Acknowledgments
+  * Public Licensing                                     → <a class="toc-page" href="#imprint-licensing"></a>&#x20;
+  * Copyrights                                           → <a class="toc-page" href="#imprint-copyrights"></a>&#x20;
+  * Online Shop                                          → <a class="toc-page" href="#imprint-shop"></a>&#x20;
+  * Acknowledgments                                      → <a class="toc-page" href="#imprint-acknowledgments"></a>&#x20;
 * CATALOGUE                                          → <a class="toc-page" href="#catalogue"><code>ANNEX-2</code> · </a>&#x20;
 * APPENDIX                                           → <a class="toc-page" href="#appendix"><code>BACK-1</code> · </a>&#x20;
-  * The Cover Photo's Secret
-  * Four Ethereal Domains
-  * Unbanked Ether Underfoot
+  * The Cover Photo's Secret                             → <a class="toc-page" href="#appendix-cover-photo"></a>&#x20;
+  * Four Ethereal Domains                                → <a class="toc-page" href="#appendix-domains"></a>&#x20;
+  * Unbanked Ether Underfoot                             → <a class="toc-page" href="#appendix-unbanked"></a>&#x20;
 * POSTSCRIPT                                         → <a class="toc-page" href="#postscript"><code>BACK-2</code> · </a>&#x20;
