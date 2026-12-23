@@ -3,7 +3,7 @@ title: "X (Twitter)"
 description: Since November 2021
 ---
 
-[X](https://x.com/): short messages, many voices, and in time a speakerphone. Over time, it became a habit to navigate the digital sea of information, and to flock around inspiring figures twittering about a myriad of topics.
+[X](https://x.com/): short messages, a crowd of voices, then a speakerphone. Over time, it became a habit to navigate the digital sea of information, and to flock around inspiring figures twittering about a myriad of topics.
 
 <div data-with-frame="true"><figure class="embed-media"><img decoding="async" loading="lazy" src="/assets/mono/x-profile-2025.png" alt="Screenshot of the art project&#x27;s X profile"><figcaption>Header section on the profile page of the X user account</figcaption></figure></div>
 

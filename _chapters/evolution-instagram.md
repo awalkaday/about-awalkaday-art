@@ -2,7 +2,7 @@
 
 *Since July 2017*
 
-[Instagram](https://instagram.com/), July 2017: the first square, the first #awalkaday. Then almost every day, for years.
+[Instagram](https://instagram.com/): the first wall where the walks were hung, one by one.
 
 <div class="embed-link">
   <a href="https://www.instagram.com/walk.day/" rel="noopener" target="_blank">instagram.com</a>
