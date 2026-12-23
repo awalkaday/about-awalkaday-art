@@ -1,6 +1,6 @@
 ---
 title: "Artist's Proofs and Ethos"
-description: "Reframing version control philosophy as artistic methodology through transparent iteration, public refinement, and trails of GIT commits"
+description: "Reframing version control philosophy as artistic methodology through transparent iteration, public refinement, and trails of Git commits"
 permalink: /artists-proofs-and-ethos/
 body_class: part
 ---

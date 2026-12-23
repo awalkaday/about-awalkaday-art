@@ -1,6 +1,6 @@
 # READING GUIDE
 
-*A list of 17 chapters and 16 subchapters showing on which numbered page each one appears*
+*Every chapter and its parts, with the page on which each one begins*
 
 ## Contents
 
@@ -20,7 +20,7 @@
   * On-the-go Photography                              → <a class="toc-page" href="#mobile-studio-on-the-go"></a>&#x20;
   * Cameras and Photo Editing                          → <a class="toc-page" href="#mobile-studio-cameras"></a>&#x20;
   * Gaming Laptop                                      → <a class="toc-page" href="#mobile-studio-gaming"></a>&#x20;
-* Chronicle of Milestones Navigation                 → <a class="toc-page" href="#chronicle"></a>&#x20;
+* Chronicle of Milestones                 → <a class="toc-page" href="#chronicle"></a>&#x20;
   * Internet Footprints                                → <a class="toc-page" href="#chronicle-internet"></a>&#x20;
   * Blockchain Records                                 → <a class="toc-page" href="#chronicle-blockchain"></a>&#x20;
 * Evolution of a Trek on Platforms                   → <a class="toc-page" href="#evolution"></a>&#x20;
@@ -30,9 +30,9 @@
   * X (Twitter)                                       → <a class="toc-page" href="#evolution-twitter"></a>&#x20;
   * Ethereum                                           → <a class="toc-page" href="#evolution-ethereum"></a>&#x20;
 * Artist's Proofs and Ethos                          → <a class="toc-page" href="#artists-proofs"></a>&#x20;
-  * Public GIT Commits                                 → <a class="toc-page" href="#artists-proofs-commits"></a>&#x20;
+  * Public Git Commits                                 → <a class="toc-page" href="#artists-proofs-commits"></a>&#x20;
   * Open Source Software                               → <a class="toc-page" href="#artists-proofs-oss"></a>&#x20;
-  * GIT Usage History                                  → <a class="toc-page" href="#artists-proofs-git"></a>&#x20;
+  * Git Usage History                                  → <a class="toc-page" href="#artists-proofs-git"></a>&#x20;
 * Artist Profiling                                     → <a class="toc-page" href="#artist-profiling"></a>&#x20;
   * Human Identity                                    → <a class="toc-page" href="#artist-profiling-human"></a>&#x20;
   * Training Ground                                    → <a class="toc-page" href="#artist-profiling-training"></a>&#x20;

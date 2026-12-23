@@ -6,7 +6,7 @@
 
 The underlying codebase supporting at least three pillars of the `awalkaday` series of photos — gallery, book, shop — is hosted and runs on GitHub, where every single committed modification can be tracked, retraced, or audited in real time.
 
-In the winter of 2017, when free attendance at French-language lectures was just starting inside the Namur-based computer department of a Jesuit-affiliated public university, their testing phase began at [github.com/daqhris/awalkaday](https://github.com/daqhris/awalkaday) by use of a computer-readable language.
+In the winter of 2017, when free attendance at French-language lectures was just starting inside the Namur-based computer department of a Jesuit-affiliated university, the gallery's first tests were written in code at [github.com/daqhris/awalkaday](https://github.com/daqhris/awalkaday).
 
 <div class="embed-link">
   <a href="https://github.com/daqhris/awalkaday" rel="noopener" target="_blank">Source Code for the Gallery's Beta Testing</a>

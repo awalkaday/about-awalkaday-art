@@ -6,7 +6,7 @@ title: "Loss, Silence, Rebirth"
 
 Back on Belgian soil, behind the fence of the Red Cross camp near Namur, after half a year of posting on [Instagram](../evolution-of-a-trek-on-platforms/instagram.md) and coding on [GitHub](../evolution-of-a-trek-on-platforms/github.md) — from the second continent he had discovered in his lifetime — the mission was abruptly halted. His laptop crashed; his smartphone was stolen. Both losses occurred within the refugee camp enclosure in Francophone Belgium, at the start of 2018.
 
-Three years later, during the season of blooming lush gardens in 2021, the photographic odyssey relaunched. Funded by earnings from a painting job, the lonely photo walks were run from an attic room in Bastogne — near the Belgian-Luxembourg border — until the season of dry skin shivering in 2022.&#x20;
+Three years later, during the season of blooming lush gardens in 2021, the photographic odyssey relaunched. Funded by earnings from a painting job, the lonely photo walks were run from an attic room in Bastogne — near the Belgian–Luxembourg border — until the season of dry skin shivering in 2022.&#x20;
 
 <figure class="embed-media">
   <img decoding="async" data-token="181" data-arweave="https://arweave.net/HZUJofLsOWTGYRYAOMzbtKN7Ad0jMmtDlg4HDgT5Vp8" src="/assets/photos/web/t0181-awalkaday-40-2022.jpg" srcset="/assets/photos/web/t0181-awalkaday-40-2022.jpg 800w, /assets/photos/t0181-awalkaday-40-2022.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="A single stone house on a steep wooded hill, in the fog. The house catches a little light; the trees around it are almost black." loading="lazy">
@@ -17,7 +17,7 @@ Three years later, during the season of blooming lush gardens in 2021, the photo
 
 <div class="hint hint-info photo-note">
 
-<p><b>awalkaday 12-2018</b> → <em>A square lit as if for judgement day. He passed it on foot or by bicycle, uphill, in rain or frost, racing to reach the camp before dinner closed. Exams were near, with no ID to sign for them. Days or weeks later, the lights went down.</em></p>
+<p><b>awalkaday 12-2018</b> → <em>A square lit as if for judgment day. He passed it on foot or by bicycle, uphill, in rain or frost, racing to reach the camp before dinner closed. Exams were near, with no ID to sign for them. Days or weeks later, the lights went down.</em></p>
 
 </div>
 
@@ -25,7 +25,7 @@ Three years later, during the season of blooming lush gardens in 2021, the photo
 
 <div class="hint hint-info photo-note">
 
-<p><b>awalkaday 153-2021</b> → <em>A favourite stop on the walking trails of Bastogne, for a picnic with oneself: fresh air, passing clouds, the sound of a river. Here, the shelved project nudged him to begin again.</em></p>
+<p><b>awalkaday 153-2021</b> → <em>A favorite stop on the walking trails of Bastogne, for a picnic with oneself: fresh air, passing clouds, the sound of a river. Here, the shelved project nudged him to begin again.</em></p>
 
 </div>
 
@@ -44,7 +44,7 @@ One question strolled through his mind, circling the nervous pathways during eve
 
 A question answered intuitively by Chronos, the Greco-Roman God of Time: “_Fear not. Time will tell._” And then, quieter, the Catholic God whispered telepathically one word — a Hebrew loanword naturalized through Greek to Latin — to his inner ear: “_Amen._” \
 \
-In the spring of 2024, the photographic tool rang like some years ago, as if it were imitating a Church bell, to notify of the State's final, unappealable, and negative decision. His handheld computer sounded as ding-dong memories from past years of remote intrusions. Weeks later, phone calls rushed in, then were unanswered intuitively. However, the pace of outdoor walks was increased to donate to the Red Cross his body's lifesaving liquids one year later — in the spring of 2025.&#x20;
+In the spring of 2024, the photographic tool rang like some years ago, as if it were imitating a church bell, to notify of the State's final, unappealable, and negative decision. His handheld computer sounded as ding-dong memories from past years of remote intrusions. Weeks later, phone calls rushed in, then were unanswered intuitively. However, the pace of outdoor walks was increased to donate to the Red Cross his body's lifesaving liquids one year later — in the spring of 2025.&#x20;
 
 The Englishmen's adage “_a walk a day keeps the doctor away_” ceased to be true for the photographer, eight years post-conception of the project, by the grace of a Belgian network of caring women: a doctor, an ex-girlfriend, an anthropologist, a retired nurse, a public agent, a filmmaker, scientists, artists, etc.&#x20;
 

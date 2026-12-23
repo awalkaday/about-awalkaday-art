@@ -9,7 +9,7 @@ The underlying codebase supporting at least three pillars of the `awalkaday` ser
 
 <figure class="embed-media"><img decoding="async" data-token="95" data-arweave="https://g45uizvtj4rxqie5bobsz5pzcimp7je3gdnj6tz7634zyi6oubzq.arweave.net/NztEZrNPI3ggnQuDLPX5Ehj_pJsw2p9PP_b5nCPOoHM" src="/assets/photos/web/t0095-awalkaday-353-5-2017.jpg" srcset="/assets/photos/web/t0095-awalkaday-353-5-2017.jpg 800w, /assets/photos/t0095-awalkaday-353-5-2017.jpg 1600w" sizes="(min-width: 760px) 720px, 100vw" alt="A cobbled path along a canal, under a small wooden room that hangs from a stone wall. People cross the bridge beyond." loading="lazy"><figcaption>awalkaday 353.5-2017</figcaption></figure>
 
-In the winter of 2017, when free attendance at French-language lectures was just starting inside the Namur-based computer department of a Jesuit-affiliated public university, their testing phase began at [github.com/daqhris/awalkaday](https://github.com/daqhris/awalkaday) by use of a computer-readable language.
+In the winter of 2017, when free attendance at French-language lectures was just starting inside the Namur-based computer department of a Jesuit-affiliated university, the gallery's first tests were written in code at [github.com/daqhris/awalkaday](https://github.com/daqhris/awalkaday).
 
 <div class="embed-link">
   <a href="https://github.com/daqhris/awalkaday" rel="noopener" target="_blank">Source Code for the Gallery's Beta Testing</a>

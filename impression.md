@@ -118,14 +118,14 @@ title: "Walking Memories — Print / PDF"
 <ul class="part-contents"><li><a href="#chronicle-internet">Internet Footprints</a> <a class="toc-page" href="#chronicle-internet"></a></li><li><a href="#chronicle-blockchain">Blockchain Records</a> <a class="toc-page" href="#chronicle-blockchain"></a></li></ul>
 </section>
 
-<section class="chapter measure" id="chronicle-internet"><span class="part-mark">Chronicle of Milestones Navigation</span>
+<section class="chapter measure" id="chronicle-internet"><span class="part-mark">Chronicle of Milestones</span>
 {% capture chapter %}{% include_relative _chapters/chronicle-internet.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
 
 {% include plate.html token="18" %}
 
-<section class="chapter measure" id="chronicle-blockchain"><span class="part-mark">Chronicle of Milestones Navigation</span>
+<section class="chapter measure" id="chronicle-blockchain"><span class="part-mark">Chronicle of Milestones</span>
 {% capture chapter %}{% include_relative _chapters/chronicle-blockchain.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
@@ -184,7 +184,7 @@ title: "Walking Memories — Print / PDF"
 <section class="chapter part" id="artists-proofs">
 {% capture chapter %}{% include_relative _chapters/artists-proofs.md %}{% endcapture %}
 {{ chapter | markdownify }}
-<ul class="part-contents"><li><a href="#artists-proofs-commits">Public GIT Commits</a> <a class="toc-page" href="#artists-proofs-commits"></a></li><li><a href="#artists-proofs-oss">Open Source Software</a> <a class="toc-page" href="#artists-proofs-oss"></a></li><li><a href="#artists-proofs-git">GIT Usage History</a> <a class="toc-page" href="#artists-proofs-git"></a></li></ul>
+<ul class="part-contents"><li><a href="#artists-proofs-commits">Public Git Commits</a> <a class="toc-page" href="#artists-proofs-commits"></a></li><li><a href="#artists-proofs-oss">Open Source Software</a> <a class="toc-page" href="#artists-proofs-oss"></a></li><li><a href="#artists-proofs-git">Git Usage History</a> <a class="toc-page" href="#artists-proofs-git"></a></li></ul>
 </section>
 
 <section class="chapter measure" id="artists-proofs-commits"><span class="part-mark">Artist’s Proofs and Ethos</span>
@@ -279,7 +279,7 @@ title: "Walking Memories — Print / PDF"
 {% include inner-cover.html %}
 
 <div class="book-back">
-  <p class="back-synopsis">Artbook with open-source code, retracing the digital footprints of an exiled wanderer’s eight-year odyssey—263 photographs, a blockchain archive, and an asylum procedure—told in parallel across his Belgian pixels.</p>
+  <p class="back-synopsis">Artbook with open-source code, retracing the digital footprints of an exiled wanderer’s eight-year odyssey — 263 photographs, a blockchain archive, and an asylum procedure — told in parallel across his Belgian pixels.</p>
   <div class="back-origin">
     <p><strong>Made in the Kingdom of Belgium</strong></p>
     <p><span>An Undocumented Artistic Product Of Afro-Surrealism,<br>By An Undocumented Artist On The Land Of Surrealism.</span></p>
