@@ -7,13 +7,14 @@ Full guide: `.github/README.md`. Read only the section you need.
 - The edition is a **screen-first PDF**. A printed book comes later.
 - `book` (GitBook) is the master for wording. `printlab` is ahead of it for now, and its changes may be fed back by hand.
   Print-only wording is experimental until the final edition.
-- Roadmap, one small pull request per step: repairs (v0.1.0), text (v0.2.0), photobook layout (v0.3.0), web pages (v0.4.0), descriptions and notes (v0.5.0), corrections (v0.5.1), story first and new selection of photographs (v0.6.0), second review (v0.7.0), final (v1.0.0).
+- Roadmap, one small pull request per step: repairs (v0.1.0), text (v0.2.0), photobook layout (v0.3.0), web pages (v0.4.0), descriptions and notes (v0.5.0), corrections (v0.5.1), story first and new selection of photographs (v0.6.0), second review (v0.7.0), grey guide pages and new openings (v0.8.0), final (v1.0.0).
 - All 263 photographs should eventually appear: full pages, between chapters, or in a visual index.
 
 ## Rules
 - Branch from `printlab`; never push to it. A merge publishes the live site at once. The artist merges.
 - The text is autobiographical. Do not reword it without being asked; propose changes instead.
-- Three tones, each with a meaning: white (photographs, story), cover grey (covers, parts), black (life interrupted: the burned room after X (Twitter) and the pause before Project Inception, nowhere else).
+- Four tones, each with a meaning: white (photographs, story), cover grey (covers, parts, Reading Guide), light grey `#EDEEEA` (Imprint and Catalogue, the way out), black (life interrupted: the burned room after X (Twitter) and the pause before Project Inception, nowhere else).
+- A full-page photograph with a printed note is shown at 180 mm (class `has-note`), so the note sits under its white margin; without a note it stays 210 mm.
 - Print must stay recognisable next to the web version. Notes: black line, "→", grey label (a lighter grey than the covers), photo name in bold and printed once.
 - No colour, in print and on the web: pictures outside the series use grey copies from `assets/mono/` (`scripts/mono.py`). Never convert the 263.
 - Spoken descriptions (alt text) live in `_data/photo_alt.yml`, by token; after a change run `python3 scripts/photo-alt.py`. Describe what can be seen, plainly, without comment. Never invent a memory or a feeling; name a place only when the artist names it. For a photograph placed in a chapter, read the sentence beside it first: the placement is deliberate.
