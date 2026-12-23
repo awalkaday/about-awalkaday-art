@@ -1440,12 +1440,13 @@ pre {
 
 /* Two photographs on one page, from corner to corner, each label touching its print */
 .pair-page { page: plate; position: relative; width: 210mm; height: 209.5mm; background: #fff; overflow: hidden; break-before: page; break-after: page; }
-.pair-page figure { position: absolute; margin: 0; width: 107mm; height: 107mm; }
-.pair-page .p1 { left: 0; top: 0; }
-.pair-page .p2 { left: 103mm; top: 102.5mm; }
-.pair-page img { width: 107mm; height: 107mm; max-width: none; max-height: none; margin: 0; }
+/* the two prints side by side on one line, each with its note right under it, at the same width */
+.pair-page figure { position: absolute; margin: 0; top: 36mm; width: 99mm; }
+.pair-page .p1 { left: 4mm; }
+.pair-page .p2 { left: 107mm; }
+.pair-page img { display: block; width: 99mm; height: 99mm; max-width: none; max-height: none; margin: 0; }
 .pair-page figcaption {
-  position: absolute;
+  position: static; margin: 0 6.5mm; min-height: 30mm; box-sizing: border-box;
 
   padding: 2.6mm 4.5mm 2.8mm;
   border-left: 2pt solid var(--color-text);
@@ -1456,8 +1457,6 @@ pre {
   text-align: left;
   color: var(--color-muted);
 }
-.pair-page .p1 figcaption { left: 96.3mm; bottom: 10.7mm; width: 92mm; }
-.pair-page .p2 figcaption { right: 96.3mm; top: 10.7mm; width: 92mm; }
 .pair-page b { margin-right: 3mm; font-weight: 500; color: var(--color-text); }
 .pair-page em { display: block; margin-top: 0.8mm; font-family: var(--font-body); font-size: 8.6pt; line-height: 1.35; letter-spacing: normal; text-wrap: pretty; color: var(--color-text); }
 
@@ -1465,3 +1464,12 @@ pre {
 .fx-inset #artist-profiling-rebirth figure.embed-media:not(.plate) { width: 50mm; margin-bottom: 1mm; }
 #artist-profiling-rebirth h1 { margin-bottom: 4mm; }
 #artist-profiling-rebirth p { margin-bottom: 2mm; }
+/* Training Ground ends on p. 91, so that the playground (89-2022) faces "Loss, Silence, Rebirth" as a full page */
+#artist-profiling-training pre { margin: 2mm 0 2.5mm 6mm; padding: 2mm 2.5mm; line-height: 1.3; }
+#artist-profiling-training pre code { font-size: 6.6pt; }
+#artist-profiling-training p { margin-bottom: 2mm; }
+
+/* p. 3: the oldest sentence of the project, once, under the half-title. Quoted as written ("everyday"). */
+.still-page .epigraph { position: absolute; left: 24mm; right: 40mm; top: 112mm; margin: 0; padding: 0; border: 0; background: none; }
+.still-page .epigraph p { margin: 0; font-family: var(--font-body); font-style: italic; font-size: 14pt; line-height: 1.35; text-indent: 0; }
+.still-page .epigraph footer { margin-top: 3mm; font-family: var(--font-mono); font-size: 7.5pt; color: var(--color-muted); }

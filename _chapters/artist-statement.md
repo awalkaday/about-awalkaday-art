@@ -121,7 +121,7 @@ For an accurate time-stamped record of the book's drafts, or an analysis of my p
 
 <div class="hint hint-info">
 
-<em>The literary, cultural, political precedents of this artist's book, which are colored by resembling stylistic traits, are:</em>&#x20;
+<em>The literary, cultural and political precedents of this artist's book, which are colored by resembling stylistic traits, are:</em>&#x20;
 
 </div>
 
