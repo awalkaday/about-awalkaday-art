@@ -159,7 +159,7 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
-{% include plate.html token="105" %}
+{% include plate.html token="147" %}
 
 {% include plate.html token="253" side="left" %}
 
@@ -229,7 +229,7 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
-{% include plate.html token="208" side="left" %}
+{% include plate.html token="200" side="left" %}
 
 <section class="chapter measure" id="artist-profiling-rebirth"><span class="part-mark">Artist Profiling</span>
 {% capture chapter %}{% include_relative _chapters/artist-profiling-rebirth.md %}{% endcapture %}
