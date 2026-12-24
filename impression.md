@@ -47,8 +47,8 @@ title: "Walking Memories — Print / PDF"
 
 {% include walk.html title="Six days in Namur" dates="15–20 June 2021" tokens="29,28,26,27,25,24,23,22" %}
 
-{% include quiet.html token="133" %}
-{% include plate.html token="133" quiet="yes" %}
+{% include quiet.html token="226" %}
+{% include plate.html token="226" quiet="yes" %}
 
 {% include plate.html token="36" side="left" %}
 
@@ -265,7 +265,7 @@ title: "Walking Memories — Print / PDF"
 
 {% include walk.html title="Liège and Antwerp" dates="4 June – 7 July 2022" tokens="231,240,246,257" %}
 
-{% include plate.html token="57" %}
+{% include plate.html token="67" %}
 
 {% include plate.html token="117" side="left" mark="the first of 263" %}
 {% include plate.html token="247" mark="the last of 263" %}
