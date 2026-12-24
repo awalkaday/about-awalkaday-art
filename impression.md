@@ -69,8 +69,7 @@ title: "Walking Memories — Print / PDF"
 {{ chapter | markdownify }}
 </section>
 
-{% include plate.html token="238" side="left" %}
-{% include plate.html token="147" %}
+{% include walk.html title="Antwerp" dates="12 June – 5 July 2022" tokens="236,235,238,237,242,241,245,259" %}
 
 {% include plate.html token="61" side="left" %}
 {% include plate.html token="58" %}
