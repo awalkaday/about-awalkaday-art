@@ -25,7 +25,7 @@ There is no print, e-book or tokenized version available yet. No part of this on
 
 **Source code** (EUPL 1.2): it may be used, modified and shared, under the same license, with a copy of it and an indication of the modifications made.
 
-**Not covered by these licences:** the BRUZZ newspaper pages (photograph by Bart Dewaele), the sculpture _Les Filles de l’eau_ by Nat Neujean, the gallery template code, the contract template by Manifold, and all logos, badges and emblems. They belong to their owners and appear here as records of a relation, not as endorsements.
+**Not covered by these licences:** the BRUZZ newspaper pages (photograph by Bart Dewaele), the sculpture _Les Filles de l’eau_ by Nat Neujean, the gallery template code, the contract template by Manifold, the event photograph by Benjamin Arthur in the hackathon post of July 2024, and all logos, badges and emblems. They belong to their owners and appear here as records of a relation, not as endorsements.
 
 Its legal rights shall be governed by [Belgian law](https://www.wipo.int/wipolex/en/text/125254), as the licensor has no affiliation with another Member State of the European Union. The ‘right of the soil’ (in Latin, _jus soli_) applies to this book, without prejudice to the ethical virtues of [#public-licensing](imprint.md#public-licensing "mention"). The moral right of the author has been asserted.
 {% endhint %}
