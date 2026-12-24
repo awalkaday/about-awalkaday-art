@@ -1595,19 +1595,26 @@ p + figure + p, p + .inset-note + p, p + .photo-row + p, p + .embed-media + p, p
 /* D15: Appendix and Online Shop prose at the book's measure, against the spine; pictures, tables and cards keep the width */
 .pagedjs_right_page #appendix-domains ~ p:not([align]), .pagedjs_right_page #appendix-unbanked ~ p:not([align]), .pagedjs_right_page #imprint-shop ~ p:not([align]) { margin-right: 45mm; }
 .pagedjs_left_page #appendix-domains ~ p:not([align]), .pagedjs_left_page #appendix-unbanked ~ p:not([align]), .pagedjs_left_page #imprint-shop ~ p:not([align]) { margin-left: 45mm; }
-/* D16: the Imprint credits on one grid: two columns, each entry a heading, a logo 12 mm high and a mono label, all left-aligned */
-#imprint .credit-grid { margin-top: 6mm; }
-#imprint .credit-row { display: flex; gap: 8mm; margin-bottom: 7mm; break-inside: avoid; }
+/* D16, v0.8.3: the Imprint credits two by two, left-aligned, with logos at one height; the library's photograph
+   and the royal arms stay in the middle, as before. Smaller logos let the credits end a page earlier. */
+#imprint .credit-grid { margin-top: 5mm; }
+#imprint .credit-row { display: flex; gap: 8mm; margin-bottom: 4.5mm; break-inside: avoid; }
 #imprint .credit { flex: 1 1 0; min-width: 0; }
-#imprint .credit h4 { margin: 0 0 2mm; text-align: left; }
-#imprint .credit figure { margin: 0 0 1.5mm; text-align: left; }
-#imprint .credit img { height: 12mm; width: auto; max-width: 60mm; max-height: none; margin: 0; display: block; }
-#imprint .credit img[data-token] { height: auto; width: 40mm; max-width: 40mm; margin-top: 2mm; }
-#imprint .credit figcaption { text-align: left; margin-top: 1mm; }
-#imprint .credit-row.page-start { break-before: page; }
-#imprint .credit img[data-token] { width: 48mm; max-width: 48mm; }
+#imprint .credit h4 { margin: 0 0 1.5mm; text-align: left; }
+#imprint .credit figure { margin: 0 0 1mm; text-align: left; }
+#imprint .credit img { height: 10mm; width: auto; max-width: 56mm; max-height: none; margin: 0; display: block; }
+#imprint .credit figcaption { text-align: left; margin-top: 0.8mm; }
+#imprint .credit-pair { display: flex; flex-wrap: wrap; column-gap: 12mm; }
+#imprint .credit-pair > h4 { flex: 0 0 100%; }
+#imprint .credit-center { margin: 0 auto 4.5mm; text-align: center; break-inside: avoid; }
+#imprint .credit-center .credit h4, #imprint .credit-center figcaption, #imprint .credit-center figure { text-align: center; }
+#imprint .credit-center img { margin: 0 auto; display: block; }
+#imprint .credit-center img[src*="royal-arms"], #imprint .credit-center img[data-src-original*="Coat_of_Arms"] { height: 22mm; width: auto; max-height: none; }
+#imprint .credit-photo img[data-token] { width: 44mm; height: auto; max-width: none; max-height: none; }
+#imprint .credit-photo figcaption { margin-top: 1mm; }
 /* A photograph with a note (pp. 4, 34, 88): the published square, smaller, so that the print's own white mat
    and its shadow stand free on the page; the note sits apart below it, as wide as the print. 150 mm square:
    the print inside is 120 mm (the file keeps a 10 % white margin around it). */
 .plate-page.has-note img { width: 150mm; height: 150mm; left: 30mm; top: 10mm; }
 .plate-page.has-note figcaption.noted { left: 45mm; right: 45mm; top: 158mm; bottom: auto; }
+#imprint .credit-pair > div { flex: 0 0 auto; width: auto; } #imprint .credit-pair figure { width: max-content; max-width: 70mm; }
