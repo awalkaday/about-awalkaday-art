@@ -57,54 +57,11 @@ _A token of gratitude goes to:_&#x20;
 
 <p align="center">Diomède N., Espérance N., Shella I., Nicolas I. &#x26; Jobert I.</p>
 
-#### Online Book Publishing
-
-<div align="left"><figure><picture><source srcset="/.gitbook/assets/GitBook - Light Logo.png" media="(prefers-color-scheme: dark)"><img src="/assets/mono/gitbook-logo-clear.png" alt="GitBook logo" width="151"></picture><figcaption><a href="https://www.g2.com/products/gitbook/reviews/gitbook-review-9962377">Business Plan for Open-Source</a></figcaption></figure></div>
-
-<h4 align="right">Source Code Hosting</h4>
-
-<div align="right"><figure><picture><source srcset="/.gitbook/assets/GitHub_Lockup_Light.png" media="(prefers-color-scheme: dark)"><img src="/.gitbook/assets/GitHub_Lockup_Dark.png" alt="GitHub logo" width="188"></picture><figcaption><a href="https://github.com/awalkaday">Open-Source Organization account</a></figcaption></figure></div>
-
-#### Coding School
-
-<div align="left"><figure><picture><source srcset="/.gitbook/assets/freecodecamp_logo (1).png" media="(prefers-color-scheme: dark)"><img src="/.gitbook/assets/freecodecamp_alternative_logo.png" alt="freeCodeCamp logo" width="188"></picture><figcaption><a href="https://www.freecodecamp.org/certification/daqhris/responsive-web-design">Web Design &#x26; Development</a> <em>('16, '20–'21)</em></figcaption></figure></div>
-
-<h4 align="right">Internet Registry</h4>
-
-<div align="right"><figure><img src="/assets/mono/logo-art.svg" alt=".ART domains logo" width="188"><figcaption><a href="https://x.com/Art_Domains/status/1755917791658418315">Praised online by .ART domains</a> <em>('24)</em></figcaption></figure></div>
-
-#### Artwork Publication
-
-<div align="left"><figure><picture><source srcset="https://raw.githubusercontent.com/manifoldxyz/manifold-brand/refs/heads/main/logo%20with%20text/png/manifold_logo-w-text_white_transparent-bg.png" media="(prefers-color-scheme: dark)"><img data-src-original="https://raw.githubusercontent.com/manifoldxyz/manifold-brand/refs/heads/main/logo%20with%20text/png/manifold_logo-w-text_black_transparent-bg.png" src="/assets/external/manifold-logo-w-text-black-transparent-b-f2a10e73.png" alt="Manifold logo" width="188"></picture><figcaption><a href="https://forum.manifold.xyz/u/daqhris/summary">Onchain minting of photographs</a> <em>('23)</em></figcaption></figure></div>
-
-<h4 align="right">Data Preservation</h4>
-
-<div align="right"><figure><picture><source srcset="/.gitbook/assets/dark@2x.png" media="(prefers-color-scheme: dark)"><img src="/.gitbook/assets/light@2x.png" alt="Badge reading “Permanent on Arweave”" width="158"></picture><figcaption><a href="https://www.arweave.org/use/">Permanent storage of photos</a> <em>('23)</em></figcaption></figure></div>
-
-#### Blockchain Network
-
-<div align="left"><figure><img src="/assets/mono/logo-ethereum.png" alt="Ethereum logo" width="188"><figcaption><a href="https://etherscan.io/token/0xe31801c2e58b151c3ded2cb29da56147b7f27eb1">263 photos minted as WALK tokens</a> <em>('23)</em></figcaption></figure></div>
-
-<h4 align="right">Brussels Public Library</h4>
-
-<div align="right"><figure><picture><source srcset="/.gitbook/assets/MPS_Muntpunt_2022_White_RGB98.png" media="(prefers-color-scheme: dark)"><img src="/.gitbook/assets/MPS_Muntpunt_2022_Black_RGB98.png" alt="Muntpunt library logo" width="150"></picture><figcaption><a href="https://x.com/search?q=from%3A%40awalkadayart%20%40muntpunt&#x26;src=typed_query&#x26;f=top">Inspired by photo &#x26; art books</a> <em>('22–'24)</em></figcaption></figure></div>
-
-<div align="center"><figure><img data-token="224" data-arweave="https://456r5hpaktnuia4rvgd23ue2gnci6iy5cshax7565emfz3wj4eua.arweave.net/530eneBU20QDkamHrdCaM0SPIx0Ujgv_vukYXO7J4Sg" alt="A concrete library at dusk, its ground floor lit behind tall windows. Two people sit on a bench in front, on the wet pavement." src="/assets/photos/t0224-awalkaday-105-2022.jpg" width="375"><figcaption><code>awalkaday 105-2022</code> portrays <a href="https://muntpunt.be/over-muntpunt">Muntpunt</a></figcaption></figure></div>
-
-#### Storytelling Training
-
-<div align="left"><figure><img data-src-original="https://soundimageculture.org/wp-content/uploads/2023/05/sic_logo_white_circle_text_vec.svg" src="/assets/external/sic-logo-white-circle-text-vec-8f1544a8.svg" alt="Sound Image Culture Laboratory logo" width="188"><figcaption>Observer: <a href="https://soundimageculture.org/laboratory/#sic-regular-text-block_cd5d0fa1e38b295170f402ac3a73b7d6">SIC Collective Sessions</a> <em>('23–'24)</em></figcaption></figure></div>
-
-<h4 align="right">Artist Residency</h4>
-
-<div align="right"><figure><img src="/assets/external/hectolitre-logo-black.png" alt="Hectolitre logo" width="120"><figcaption>Artist-in-residence at <a href="https://hectolitre.space/">Hectolitre</a> while editing this book <em>('25–'26)</em></figcaption></figure></div>
-
-#### Political Asylum Overseers
-
-<div align="left"><figure><img data-src-original="https://www.cgra.be/sites/default/files/logo_cgvs-cgra.png" src="/assets/mono/logo-cgra.png" alt="Logo of the CGRS, Belgian Commissioner General for Refugees and Stateless Persons (CGVS/CGRA)" width="188"><figcaption>Queries by <a href="https://www.cgrs.be/en">Belgian Federal Agents</a> <em>('17/'18/'19)</em></figcaption></figure></div>
-
-<div align="left"><figure><img data-src-original="https://www.rvv-cce.be/sites/default/files/wlogo-fr.png" src="/assets/mono/logo-cce-clear.png" alt="Logo of the Conseil du Contentieux des Étrangers, Belgian Council for Alien Law Litigation" width="188"><figcaption>Appeals to the court of <a href="https://www.rvv-cce.be/fr">Judge R.V.</a> <em>('18/'19)</em></figcaption></figure></div>
-
-<h4 align="center">Terrestrial Land Ruler</h4>
-
-<div align="center"><figure><img data-src-original="https://upload.wikimedia.org/wikipedia/commons/d/d4/Coat_of_Arms_of_the_King_of_the_Belgians.svg" src="/assets/mono/royal-arms.svg" alt="Coat of arms of the King of the Belgians" width="188"><figcaption>His Majesty <a href="https://www.monarchie.be/en/royal-family/the-king">King Philippe</a> of the Belgians</figcaption></figure></div>
+<div class="credit-grid">
+<div class="credit-row"><div class="credit"><h4>Online Book Publishing</h4><div><figure><picture><source srcset="/.gitbook/assets/GitBook - Light Logo.png" media="(prefers-color-scheme: dark)"><img src="/assets/mono/gitbook-logo-clear.png" alt="GitBook logo" width="151"></picture><figcaption><a href="https://www.g2.com/products/gitbook/reviews/gitbook-review-9962377">Business Plan for Open-Source</a></figcaption></figure></div></div><div class="credit"><h4>Source Code Hosting</h4><div><figure><picture><source srcset="/.gitbook/assets/GitHub_Lockup_Light.png" media="(prefers-color-scheme: dark)"><img src="/.gitbook/assets/GitHub_Lockup_Dark.png" alt="GitHub logo" width="188"></picture><figcaption><a href="https://github.com/awalkaday">Open-Source Organization account</a></figcaption></figure></div></div></div>
+<div class="credit-row page-start"><div class="credit"><h4>Coding School</h4><div><figure><picture><source srcset="/.gitbook/assets/freecodecamp_logo (1).png" media="(prefers-color-scheme: dark)"><img src="/.gitbook/assets/freecodecamp_alternative_logo.png" alt="freeCodeCamp logo" width="188"></picture><figcaption><a href="https://www.freecodecamp.org/certification/daqhris/responsive-web-design">Web Design &#x26; Development</a> <em>('16, '20–'21)</em></figcaption></figure></div></div><div class="credit"><h4>Internet Registry</h4><div><figure><img src="/assets/mono/logo-art.svg" alt=".ART domains logo" width="188"><figcaption><a href="https://x.com/Art_Domains/status/1755917791658418315">Praised online by .ART domains</a> <em>('24)</em></figcaption></figure></div></div></div>
+<div class="credit-row"><div class="credit"><h4>Artwork Publication</h4><div><figure><picture><source srcset="https://raw.githubusercontent.com/manifoldxyz/manifold-brand/refs/heads/main/logo%20with%20text/png/manifold_logo-w-text_white_transparent-bg.png" media="(prefers-color-scheme: dark)"><img data-src-original="https://raw.githubusercontent.com/manifoldxyz/manifold-brand/refs/heads/main/logo%20with%20text/png/manifold_logo-w-text_black_transparent-bg.png" src="/assets/external/manifold-logo-w-text-black-transparent-b-f2a10e73.png" alt="Manifold logo" width="188"></picture><figcaption><a href="https://forum.manifold.xyz/u/daqhris/summary">Onchain minting of photographs</a> <em>('23)</em></figcaption></figure></div></div><div class="credit"><h4>Data Preservation</h4><div><figure><picture><source srcset="/.gitbook/assets/dark@2x.png" media="(prefers-color-scheme: dark)"><img src="/.gitbook/assets/light@2x.png" alt="Badge reading “Permanent on Arweave”" width="158"></picture><figcaption><a href="https://www.arweave.org/use/">Permanent storage of photos</a> <em>('23)</em></figcaption></figure></div></div></div>
+<div class="credit-row page-start"><div class="credit"><h4>Blockchain Network</h4><div><figure><img src="/assets/mono/logo-ethereum.png" alt="Ethereum logo" width="188"><figcaption><a href="https://etherscan.io/token/0xe31801c2e58b151c3ded2cb29da56147b7f27eb1">263 photos minted as WALK tokens</a> <em>('23)</em></figcaption></figure></div></div><div class="credit"><h4>Brussels Public Library</h4><div><figure><picture><source srcset="/.gitbook/assets/MPS_Muntpunt_2022_White_RGB98.png" media="(prefers-color-scheme: dark)"><img src="/.gitbook/assets/MPS_Muntpunt_2022_Black_RGB98.png" alt="Muntpunt library logo" width="150"></picture><figcaption><a href="https://x.com/search?q=from%3A%40awalkadayart%20%40muntpunt&#x26;src=typed_query&#x26;f=top">Inspired by photo &#x26; art books</a> <em>('22–'24)</em></figcaption></figure></div><div><figure><img data-token="224" data-arweave="https://456r5hpaktnuia4rvgd23ue2gnci6iy5cshax7565emfz3wj4eua.arweave.net/530eneBU20QDkamHrdCaM0SPIx0Ujgv_vukYXO7J4Sg" alt="A concrete library at dusk, its ground floor lit behind tall windows. Two people sit on a bench in front, on the wet pavement." src="/assets/photos/t0224-awalkaday-105-2022.jpg" width="375"><figcaption><code>awalkaday 105-2022</code> portrays <a href="https://muntpunt.be/over-muntpunt">Muntpunt</a></figcaption></figure></div></div></div>
+<div class="credit-row page-start"><div class="credit"><h4>Storytelling Training</h4><div><figure><img data-src-original="https://soundimageculture.org/wp-content/uploads/2023/05/sic_logo_white_circle_text_vec.svg" src="/assets/external/sic-logo-white-circle-text-vec-8f1544a8.svg" alt="Sound Image Culture Laboratory logo" width="188"><figcaption>Observer: <a href="https://soundimageculture.org/laboratory/#sic-regular-text-block_cd5d0fa1e38b295170f402ac3a73b7d6">SIC Collective Sessions</a> <em>('23–'24)</em></figcaption></figure></div></div><div class="credit"><h4>Artist Residency</h4><div><figure><img src="/assets/external/hectolitre-logo-black.png" alt="Hectolitre logo" width="120"><figcaption>Artist-in-residence at <a href="https://hectolitre.space/">Hectolitre</a> while editing this book <em>('25–'26)</em></figcaption></figure></div></div></div>
+<div class="credit-row"><div class="credit"><h4>Political Asylum Overseers</h4><div><figure><img data-src-original="https://www.cgra.be/sites/default/files/logo_cgvs-cgra.png" src="/assets/mono/logo-cgra.png" alt="Logo of the CGRS, Belgian Commissioner General for Refugees and Stateless Persons (CGVS/CGRA)" width="188"><figcaption>Queries by <a href="https://www.cgrs.be/en">Belgian Federal Agents</a> <em>('17/'18/'19)</em></figcaption></figure></div><div><figure><img data-src-original="https://www.rvv-cce.be/sites/default/files/wlogo-fr.png" src="/assets/mono/logo-cce-clear.png" alt="Logo of the Conseil du Contentieux des Étrangers, Belgian Council for Alien Law Litigation" width="188"><figcaption>Appeals to the court of <a href="https://www.rvv-cce.be/fr">Judge R.V.</a> <em>('18/'19)</em></figcaption></figure></div></div><div class="credit"><h4>Terrestrial Land Ruler</h4><div><figure><img data-src-original="https://upload.wikimedia.org/wikipedia/commons/d/d4/Coat_of_Arms_of_the_King_of_the_Belgians.svg" src="/assets/mono/royal-arms.svg" alt="Coat of arms of the King of the Belgians" width="188"><figcaption>His Majesty <a href="https://www.monarchie.be/en/royal-family/the-king">King Philippe</a> of the Belgians</figcaption></figure></div></div></div>
+</div>
