@@ -8,6 +8,8 @@ The visual art practice, reinforced by web surfing, began in [July 2017](https:/
   <a href="https://www.instagram.com/p/BWvILEmAPcy/" rel="noopener" target="_blank">The 1st photo on Instagram. Its original file as well as others shared on Instagram between July and November of 2017 were lost and not preserved on the Ethereum blockchain.</a>
 </div>
 
+<figure class="embed-media archive"><img src="/assets/mono/instagram-BWvILEmAPcy.jpg" alt="Screenshot of an Instagram post by walk.day in Jambes, Namur: a black-and-white photograph of a bridge parapet running toward apartment buildings, beside the caption “Don’t watch the clock. Do what it does. Keep going.”"><figcaption>Instagram, 19 July 2017</figcaption></figure>
+
 The first and last photographs, preserved in the collection on the blockchain, appeared online respectively in [November 2017](https://www.instagram.com/p/BbXjDXsH22K) and [September 2022](https://www.instagram.com/p/CidZs2BDRMz).
 
 <div class="embed-link">
@@ -29,3 +31,5 @@ A congratulatory message citing the virtual exhibition hall of the photo series 
 <div class="embed-link">
   <a href="https://www.instagram.com/walk.day/p/CkWOfX2DCPU/" rel="noopener" target="_blank">The final photo of October 2022 on Instagram. Its original file plus four others of that October were lost and not preserved on Ethereum.</a>
 </div>
+
+<figure class="embed-media archive"><img src="/assets/mono/instagram-CkWOfX2DCPU.jpg" alt="Screenshot of an Instagram post by walk.day in Brussels: a framed black-and-white photograph of an elevated walkway between office buildings, beside the caption “Did you grab the chance to stay healthy by walking outdoors?”"><figcaption>Instagram, 30 October 2022</figcaption></figure>

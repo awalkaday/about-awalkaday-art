@@ -1,5 +1,7 @@
 # Contact
 
+<figure class="embed-media archive"><img src="/assets/mono/instagram-BXlkT6igTqq.jpg" alt="Screenshot of an Instagram post by walk.day in Ghent: a black-and-white photograph of a narrow concrete staircase behind glass, with the faint reflection of a person, beside its hashtags."><figcaption>Instagram, 9 August 2017</figcaption></figure>
+
 <div class="embed-link">
   <a href="https://www.instagram.com/p/BXlkT6igTqq/" rel="noopener" target="_blank">instagram.com</a>
 </div>

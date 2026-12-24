@@ -698,3 +698,8 @@ del {
 /* /pdf/: on a phone the 210 mm page is too small to read; point to the web edition (D21, v0.8.2) */
 .phone-hint { display: none; }
 @media (max-width: 600px) { .phone-hint { display: block; margin: 0 0 1rem; font-size: 0.95rem; } }
+
+/* v0.8.3: archival screenshots of Instagram posts outside the minted series, under their link card */
+figure.archive { max-width: 30rem; margin: 0.75rem 0 1.5rem; }
+figure.archive img { width: 100%; height: auto; border: 1px solid var(--rule, #ccc); }
+figure.archive figcaption { font-size: 0.8rem; }
