@@ -16,6 +16,7 @@
 * Introduction to the Photo Series                   → <a class="toc-page" href="#introduction-to-the-photo-series"></a>
 * READING GUIDE                                      → <a class="toc-page" href="#reading-guide"><code>FRONT-2</code> · </a>
 * Beyond Pixels: A Stroll Into Nature                → <a class="toc-page" href="#beyond-pixels"></a>
+* <code>Walk · Antwerp</code>                               → <a class="toc-page" href="#walk-antwerp"></a>&#x20;
 * Project Inception                                  → <a class="toc-page" href="#artist-profiling-inception"></a>&#x20;
 * Mobile Studio and Digital Toolkit                  → <a class="toc-page" href="#mobile-studio"></a> &#x20;
   * On-the-go Photography                              → <a class="toc-page" href="#mobile-studio-on-the-go"></a>&#x20;
