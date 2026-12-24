@@ -1,11 +1,12 @@
 {%- comment -%}
-  A walk: eight photographs over a spread, four to a page.
+  A walk: four photographs to a page; eight make a spread, four a single page (always a left-hand page).
     {% include walk.html title="Six days in Namur" dates="15–20 June 2021" tokens="29,28,26,27,25,24,23,22" %}
 {%- endcomment -%}
 {%- assign list = include.tokens | split: "," -%}
-{%- for page in (0..1) -%}
+{%- assign last = list.size | plus: 3 | divided_by: 4 | minus: 1 -%}
+{%- for page in (0..last) -%}
 {%- assign from = page | times: 4 -%}
-<div class="walk-page{% if page == 0 %} on-left{% endif %}">{% if page == 0 %}<p class="walk-title" id="walk-{{ include.title | slugify }}"><b>{{ include.title }}</b> {{ include.dates }}</p>{% endif %}
+<div class="walk-page{% if page == 0 %} on-left{% endif %}">{% if page == 0 %}<p class="walk-title" id="walk-{{ include.title | slugify: "latin" }}"><b>{{ include.title }}</b> {{ include.dates }}</p>{% endif %}
 {%- for t in list offset: from limit: 4 -%}
 {%- assign p = site.data.tokens | where: "token_id", t | first -%}
 <figure class="q{{ forloop.index }}" data-token="{{ t }}"><img src="{% include photo-src.html token=t %}" alt="{{ site.data.photo_alt[t] | default: p.name | escape }}"><figcaption>{{ p.name | remove: "awalkaday " }}</figcaption></figure>
