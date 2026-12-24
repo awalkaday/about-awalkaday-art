@@ -32,6 +32,7 @@ SOURCES = {
     "logo-cgra.png": EXT / "logo-cgvs-cgra-f2c3827d.png",
     "logo-cce.png": EXT / "wlogo-fr-3c1607fa.png",
     "logo-art.svg": EXT / "Dot_Art_logo.svg",
+    "logo-freecodecamp.png": BOOK / "freecodecamp_alternative_logo.png",
     "royal-arms.svg": EXT / "coat-of-arms-of-the-king-of-the-belgians-ffa89a5b.svg",
 }
 
