@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-Black-and-white copies of the pictures that are not part of the 263 photographs: badges, logos, screenshots, snapshots.
+Black-and-white copies of the pictures that are not part of the 263 photographs: badges, logos, screenshots, snapshots,
+and the six Instagram posts outside the minted series (captured from instagram.com/walk.day on 24 December 2026).
 
     python3 scripts/mono.py                 write assets/mono/ from the colour originals, which are never changed
     python3 scripts/mono.py --pdf out.pdf   list the pages of a PDF that still show colour [--summary summary.md]
@@ -33,6 +34,12 @@ SOURCES = {
     "logo-cce.png": EXT / "wlogo-fr-3c1607fa.png",
     "logo-art.svg": EXT / "Dot_Art_logo.svg",
     "logo-freecodecamp.png": BOOK / "freecodecamp_alternative_logo.png",
+    "instagram-BWvILEmAPcy.jpg": EXT / "instagram-BWvILEmAPcy.jpg",
+    "instagram-BXlkT6igTqq.jpg": EXT / "instagram-BXlkT6igTqq.jpg",
+    "instagram-CkWOfX2DCPU.jpg": EXT / "instagram-CkWOfX2DCPU.jpg",
+    "instagram-C4lci5_r0a8.jpg": EXT / "instagram-C4lci5_r0a8.jpg",
+    "instagram-C8casQwtnMP.jpg": EXT / "instagram-C8casQwtnMP.jpg",
+    "instagram-C9sw6ZeNs7x.jpg": EXT / "instagram-C9sw6ZeNs7x.jpg",
     "royal-arms.svg": EXT / "coat-of-arms-of-the-king-of-the-belgians-ffa89a5b.svg",
 }
 
