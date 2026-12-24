@@ -22,6 +22,7 @@
   * Cameras and Photo Editing                          → <a class="toc-page" href="#mobile-studio-cameras"></a>&#x20;
   * Gaming Laptop                                      → <a class="toc-page" href="#mobile-studio-gaming"></a>&#x20;
 * <code>Walk · Bastogne</code>                              → <a class="toc-page" href="#walk-bastogne"></a>&#x20;
+* <code>Walk · Namur and Liège</code>                       → <a class="toc-page" href="#walk-namur-and-liege"></a>&#x20;
 * Chronicle of Milestones                 → <a class="toc-page" href="#chronicle"></a>&#x20;
   * Internet Footprints                                → <a class="toc-page" href="#chronicle-internet"></a>&#x20;
   * Blockchain Records                                 → <a class="toc-page" href="#chronicle-blockchain"></a>&#x20;
@@ -52,4 +53,5 @@
   * The Cover Photo's Secret                             → <a class="toc-page" href="#appendix-cover-photo"></a>&#x20;
   * Four Ethereal Domains                                → <a class="toc-page" href="#appendix-domains"></a>&#x20;
   * Unbanked Ether Underfoot                             → <a class="toc-page" href="#appendix-unbanked"></a>&#x20;
+* <code>Walk · Liège and Antwerp</code>                     → <a class="toc-page" href="#walk-liege-and-antwerp"></a>&#x20;
 * POSTSCRIPT                                         → <a class="toc-page" href="#postscript"><code>BACK-2</code> · </a>&#x20;

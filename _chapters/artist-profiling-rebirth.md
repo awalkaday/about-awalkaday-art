@@ -2,6 +2,8 @@
 
 Back on Belgian soil, behind the fence of the Red Cross camp near Namur, after half a year of posting on [Instagram](#evolution-instagram) and coding on [GitHub](#evolution-github) — from the second continent he had discovered in his lifetime — the mission was abruptly halted. His laptop crashed; his smartphone was stolen. Both losses occurred within the refugee camp enclosure in Francophone Belgium, at the start of 2018.
 
+<figure class="embed-media"><img data-token="2" data-arweave="https://arweave.net/nseb413j6HSO_Oh0ENiXSk3IW4ts8D24FJIYgaVJbrA" src="/assets/photos/t0002-awalkaday-158-2021.jpg" alt="Two curved staircases frame a stone wall with a plaque and two benches. Above it, a row of old town houses with balconies." loading="lazy"><figcaption>awalkaday 158-2021</figcaption></figure>
+
 Three years later, during the season of blooming lush gardens in 2021, the photographic odyssey relaunched. Funded by earnings from a painting job, the lonely photo walks were run from an attic room in Bastogne — near the Belgian–Luxembourg border — until the season of dry skin shivering in 2022.&#x20;
 
 <figure class="embed-media">
