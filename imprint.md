@@ -69,7 +69,7 @@ _A token of gratitude goes to:_&#x20;
 
 #### Coding School
 
-<div align="left"><figure><picture><source srcset="/.gitbook/assets/freecodecamp_logo (1).png" media="(prefers-color-scheme: dark)"><img decoding="async" loading="lazy" src="/.gitbook/assets/freecodecamp_alternative_logo.png" alt="freeCodeCamp logo" width="188"></picture><figcaption><a href="https://www.freecodecamp.org/certification/daqhris/responsive-web-design">Web Design &#x26; Development</a> <em>('16, '20–'21)</em></figcaption></figure></div>
+<div align="left"><figure><picture><source srcset="/.gitbook/assets/freecodecamp_logo (1).png" media="(prefers-color-scheme: dark)"><img decoding="async" loading="lazy" src="/assets/mono/logo-freecodecamp.png" alt="freeCodeCamp logo" width="188"></picture><figcaption><a href="https://www.freecodecamp.org/certification/daqhris/responsive-web-design">Web Design &#x26; Development</a> <em>('16, '20–'21)</em></figcaption></figure></div>
 
 <h4 align="right">Internet Registry</h4>
 

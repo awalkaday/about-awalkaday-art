@@ -1597,3 +1597,14 @@ p + figure + p, p + .inset-note + p, p + .photo-row + p, p + .embed-media + p, p
 .pagedjs_left_page #appendix-domains ~ p:not([align]), .pagedjs_left_page #appendix-unbanked ~ p:not([align]), .pagedjs_left_page #imprint-shop ~ p:not([align]) { margin-left: 45mm; }
 /* D17: a note under a full-page photograph as wide as the print's white mat above it */
 .plate-page.has-note figcaption.noted { left: 32.9mm; right: 33mm; }
+/* D16: the Imprint credits on one grid: two columns, each entry a heading, a logo 12 mm high and a mono label, all left-aligned */
+#imprint .credit-grid { margin-top: 6mm; }
+#imprint .credit-row { display: flex; gap: 8mm; margin-bottom: 7mm; break-inside: avoid; }
+#imprint .credit { flex: 1 1 0; min-width: 0; }
+#imprint .credit h4 { margin: 0 0 2mm; text-align: left; }
+#imprint .credit figure { margin: 0 0 1.5mm; text-align: left; }
+#imprint .credit img { height: 12mm; width: auto; max-width: 60mm; max-height: none; margin: 0; display: block; }
+#imprint .credit img[data-token] { height: auto; width: 40mm; max-width: 40mm; margin-top: 2mm; }
+#imprint .credit figcaption { text-align: left; margin-top: 1mm; }
+#imprint .credit-row.page-start { break-before: page; }
+#imprint .credit img[data-token] { width: 48mm; max-width: 48mm; }
