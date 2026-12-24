@@ -1618,3 +1618,7 @@ p + figure + p, p + .inset-note + p, p + .photo-row + p, p + .embed-media + p, p
 .plate-page.has-note img { width: 150mm; height: 150mm; left: 30mm; top: 10mm; }
 .plate-page.has-note figcaption.noted { left: 45mm; right: 45mm; top: 158mm; bottom: auto; }
 #imprint .credit-pair > div { flex: 0 0 auto; width: auto; } #imprint .credit-pair figure { width: max-content; max-width: 70mm; }
+/* v0.8.3: archival screenshots of Instagram posts outside the minted series, in the photo column beside
+   their link card; grey copies (scripts/mono.py), shown whole, with the date of the post. */
+.fx-inset .chapter figure.embed-media.archive:not(.plate) img { max-height: none; }
+figure.archive figcaption { white-space: normal; }

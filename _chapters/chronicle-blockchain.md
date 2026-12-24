@@ -45,6 +45,8 @@ Secondly, the recovery of a biometric passport requested for event attendance, w
 
 Thirdly, weeks before ending on a colorful note the visual art project, a tri-colored jacket made for cyclists attracted his shopping eyes at a second-hand clothing store in _Les Marolles_, the artistic heart of the capital city. With _Bastogne_ printed on the back of the sportswear worn during the last day, different kinds of eyes could notice the hilarious exporter of Belgian pixels walking around swarms of hackers.
 
+<figure class="embed-media archive"><img src="/assets/mono/instagram-C9sw6ZeNs7x.jpg" alt="Screenshot of an Instagram post by walk.day at The EGG Brussels: a photograph of a seated, applauding crowd at a hackathon, beside a caption about snapshots taken by others during a 36-hour hackathon hosted by ETHGlobal in Brussels."><figcaption>Instagram, 21 July 2024</figcaption></figure>
+
 <div class="embed-link">
   <a href="https://www.instagram.com/walk.day/p/C9sw6ZeNs7x/" rel="noopener" target="_blank">www.instagram.com</a>
 </div>

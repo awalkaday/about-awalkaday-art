@@ -48,6 +48,8 @@ A 3D exhibition hall, built from the springtime of 2023 onwards, welcomes all di
   <a href="https://oncyber.io/awalkaday.art" rel="noopener" target="_blank">Enter the virtual exhibition space inside an environment that simulates a lifelike display of 24 photographs</a>
 </div>
 
+<figure class="embed-media archive"><img src="/assets/mono/instagram-C4lci5_r0a8.jpg" alt="Screenshot of an Instagram video by walk.day: a frame of a virtual exhibition hall with framed black-and-white photographs on white walls under a skylit roof, beside the caption “Let me take you on a tour inside the digital exhibition hall dedicated to awalkaday.art.”"><figcaption>Instagram, 16 March 2024</figcaption></figure>
+
 <div class="embed-link">
   <a href="https://www.instagram.com/walk.day/reel/C4lci5_r0a8/" rel="noopener" target="_blank">A web browser-based tour of the virtual exhibition hall dedicated to <code>awalkaday.art</code></a>
 </div>
