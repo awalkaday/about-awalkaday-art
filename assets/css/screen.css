@@ -703,3 +703,8 @@ del {
 figure.archive { max-width: 30rem; margin: 0.75rem 0 1.5rem; }
 figure.archive img { width: 100%; height: auto; border: 1px solid var(--rule, #ccc); }
 figure.archive figcaption { font-size: 0.8rem; }
+
+/* A photograph written in characters (A5): small enough to see as a picture */
+figure.as-text { margin: 2rem 0; }
+figure.as-text pre { font-size: clamp(2px, 0.62vw, 5px); line-height: 1.02; overflow: hidden; background: none; border: 0; padding: 0; }
+figure.as-text figcaption { font-size: .85rem; color: #666; }

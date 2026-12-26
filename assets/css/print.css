@@ -1498,16 +1498,16 @@ pre {
    Designed pages keep their own widths (section without .measure). */
 .pagedjs_right_page .chapter.measure { padding-right: 45mm; }
 .pagedjs_left_page  .chapter.measure { padding-left: 45mm; }
-.chapter.measure :is(figure.embed-media:not(.plate):not(.inset-note figure):not(.photo-row figure), .inset-note) {
+.chapter.measure :is(figure.embed-media:not(.plate):not(.tail):not(.tail-wide):not(.inset-note figure):not(.photo-row figure), .inset-note) {
   width: 46mm; margin-top: 1mm; margin-bottom: 3mm;
 }
-.pagedjs_right_page .chapter.measure :is(figure.embed-media:not(.plate):not(.inset-note figure):not(.photo-row figure), .inset-note) {
+.pagedjs_right_page .chapter.measure :is(figure.embed-media:not(.plate):not(.tail):not(.tail-wide):not(.inset-note figure):not(.photo-row figure), .inset-note) {
   float: right; clear: right; margin-left: 0; margin-right: -51mm;
 }
-.pagedjs_left_page .chapter.measure :is(figure.embed-media:not(.plate):not(.inset-note figure):not(.photo-row figure), .inset-note) {
+.pagedjs_left_page .chapter.measure :is(figure.embed-media:not(.plate):not(.tail):not(.tail-wide):not(.inset-note figure):not(.photo-row figure), .inset-note) {
   float: left; clear: left; margin-right: 0; margin-left: -51mm;
 }
-.chapter.measure figure.embed-media:not(.plate):not(.photo-row figure) img { width: 46mm; max-width: 46mm; max-height: 60mm; }
+.chapter.measure figure.embed-media:not(.plate):not(.tail):not(.tail-wide):not(.photo-row figure) img { width: 46mm; max-width: 46mm; max-height: 60mm; }
 .chapter.measure .inset-note figure.embed-media:not(.plate) { float: none; width: 46mm; margin: 0 0 2mm; }
 .chapter.measure .inset-note .hint.photo-note { width: auto; margin: 0; }
 /* Photographs side by side that belong in the margin: class "side" on the row. */
@@ -1622,6 +1622,60 @@ p + figure + p, p + .inset-note + p, p + .photo-row + p, p + .embed-media + p, p
    their link card; grey copies (scripts/mono.py), shown whole, with the date of the post. */
 .fx-inset .chapter figure.embed-media.archive:not(.plate) img { max-height: none; }
 figure.archive figcaption { white-space: normal; }
+
+/* v0.8.4: a chapter that ends at half height closes on one photograph at the foot of its page (F4-F7) */
+.fx-inset .chapter figure.embed-media.tail:not(.plate),
+.fx-inset .chapter figure.embed-media.tail-wide:not(.plate) { float: none; clear: none; width: auto; margin: 8mm 0 0; break-inside: avoid; }
+.fx-inset .chapter figure.embed-media.tail:not(.plate) img { width: 70mm; max-width: 70mm; max-height: none; }
+.fx-inset .chapter figure.embed-media.tail-wide:not(.plate) img { width: 104mm; max-width: 104mm; max-height: none; }
+.fx-inset .chapter figure.embed-media.tail:not(.plate),
+.fx-inset .chapter figure.embed-media.tail-wide:not(.plate) { width: fit-content; margin-left: auto; margin-right: auto; }
+.fx-inset .chapter figure.embed-media.tail figcaption,
+.fx-inset .chapter figure.embed-media.tail-wide figcaption { text-align: center; }
+/* A5: a photograph written in characters, at the text's width */
+.chapter figure.as-text { float: none; clear: none; margin: 10mm 0 0; break-inside: avoid; }
+.chapter figure.as-text pre { font-family: var(--font-mono); font-size: 3.55pt; line-height: 1.02; letter-spacing: 0; white-space: pre; overflow: visible;
+  margin: 0; padding: 0; border: 0; background: none; color: var(--color-text); }
+.chapter figure.as-text figcaption { margin-top: 2mm; font-family: var(--font-mono); font-size: 7pt; color: var(--color-muted); text-align: left; }
+
+/* A6: the map of the walks, beside the Geographic Location table (Catalogue) */
+#catalogue .cat-geo { display: flex; gap: 8mm; align-items: flex-start; }
+#catalogue .cat-geo > table { flex: 0 0 74mm; width: 74mm; }
+#catalogue .cat-geo figure.town-map-fig { flex: 1 1 auto; margin: 0; }
+#catalogue .town-map { display: block; width: 88mm; height: 89mm; }
+#catalogue .town-map .tm-grid { stroke: #a9aaa5; stroke-width: 0.6; stroke-linecap: round; fill: none; }
+#catalogue .town-map .tm-dot { fill: #2b2b2b; stroke: #EDEEEA; stroke-width: 0.35; }
+#catalogue .town-map .tm-name { font-family: var(--font-mono, monospace); font-size: 2.5px; fill: #2b2b2b; paint-order: stroke; stroke: #EDEEEA; stroke-width: 0.9px; stroke-linejoin: round; }
+#catalogue .town-map-fig figcaption { font-size: 7pt; color: #6b6b67; margin-top: 2mm; }
+
+/* A7: the silent years, rows without photographs in the page's own grey, like the empty cell of the visual index */
+#catalogue tr.silent td { background: transparent; color: #a3a49f; }
+
+/* ================================================================
+   v0.8.4: the day strip (A1), the receipt line (A3), the anatomy of a name (A2)
+   ================================================================ */
+.day-strip { display: block; }
+.day-strip svg { display: block; width: 100%; height: 2.2mm; overflow: visible; }
+.day-strip .ds-year { stroke: var(--color-rule); stroke-width: 0.5; vector-effect: non-scaling-stroke; }
+.day-strip .ds-month { stroke: var(--color-rule); stroke-width: 0.5; vector-effect: non-scaling-stroke; }
+.day-strip .ds-day { stroke: var(--color-text); stroke-width: 1.4; vector-effect: non-scaling-stroke; }
+.day-strip .receipt { display: block; margin-top: 1mm; font-family: var(--font-mono); font-size: 6.5pt; color: var(--color-muted); letter-spacing: 0.02em; text-align: right; }
+.day-strip .receipt a { color: inherit; text-decoration: none; }
+/* on a full page: bottom right, mirroring the caption at bottom left, on the edge of the print */
+.plate-page > .day-strip { position: absolute; right: 21mm; bottom: 8.6mm; width: 52mm; }
+.plate-page.has-note > .day-strip { right: 45mm; }
+/* on a quiet page: under the name, place and date */
+.quiet-page > .day-strip { position: absolute; left: 16mm; bottom: 34mm; width: 52mm; }
+.quiet-page > .day-strip .receipt { text-align: left; }
+/* p. 19: the anatomy of a name, in the lower third of the Introduction */
+.name-anatomy { margin: 12mm 0 0; break-inside: avoid; }
+.name-anatomy .na-name { font-family: var(--font-mono); font-size: 22pt; line-height: 1; text-indent: 0; margin: 0 0 9mm; color: var(--color-text); white-space: nowrap; hyphens: none; }
+.name-anatomy .na-part { display: inline-block; vertical-align: top; text-align: left; position: relative; }
+.name-anatomy .na-part small { position: absolute; left: 0; right: 0; top: 100%; white-space: nowrap; margin-top: 2.2mm; font-size: 6.5pt; letter-spacing: 0.04em; color: var(--color-muted); border-top: 0.5pt solid var(--color-rule); padding-top: 1mm; }
+.name-anatomy .na-dash { display: inline-block; vertical-align: top; margin: 0 0.5mm; }
+.name-anatomy .day-strip svg { height: 4mm; }
+.name-anatomy .na-months span { position: absolute; top: 0; }
+.name-anatomy .na-months { position: relative; height: 3mm; margin: 1mm 0 0; text-indent: 0; font-family: var(--font-mono); font-size: 6.5pt; color: var(--color-muted); }
 
 /* A4: two pathways. Pages of the legal pathway (Parallel Pathways, Project Inception, Human Identity,
    Loss, Silence, Rebirth, Contact, the asylum credits) carry a grey edge at the spine; the artistic pathway stays white.

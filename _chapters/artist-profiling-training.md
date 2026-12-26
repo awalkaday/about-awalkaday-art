@@ -30,3 +30,5 @@ This winter is wrecking my bones and brains. Therefore, I am cheerfully answerin
 ```
 
 Later on, his artistic style cheaply improved upon digital photography techniques, aided by open-source computing software, playgrounds in public spaces, and dormant engineering know-how. The `awalkaday` photographs are monochrome with a 1:1 aspect ratio, and capture fleeting memories recorded during walks geofenced to Belgian and, in part, broader European landscapes.
+
+<figure class="embed-media tail"><img data-token="175" data-arweave="https://arweave.net/XE8-c8CWjbf6kql7Zbo8zLwsMP5Wwr0LbHJnIBbzuaw" src="/assets/photos/t0175-awalkaday-29-2022.jpg" alt="A narrow shopping street leads to the front of a Gothic cathedral with a round window. A man walks towards the camera, looking down." loading="lazy"><figcaption>awalkaday 29-2022</figcaption></figure>
