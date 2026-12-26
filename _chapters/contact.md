@@ -12,3 +12,4 @@ No letterbox stood at his door for the Belgian post to fill: for years, the walk
 
 [contact@awalkaday.art](mailto:contact@awalkaday.art)
 
+<figure class="embed-media tail"><img data-token="183" data-arweave="https://arweave.net/DUxGdknjMsF9UShaHBtL3HJ6NOFjl7-38CYzejXEs9U" src="/assets/photos/t0183-awalkaday-36-2022.jpg" alt="A row of similar houses along a quiet street, each with steps to its front door. The road bends away at the left." loading="lazy"><figcaption>awalkaday 36-2022</figcaption></figure>

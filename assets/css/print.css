@@ -1498,16 +1498,16 @@ pre {
    Designed pages keep their own widths (section without .measure). */
 .pagedjs_right_page .chapter.measure { padding-right: 45mm; }
 .pagedjs_left_page  .chapter.measure { padding-left: 45mm; }
-.chapter.measure :is(figure.embed-media:not(.plate):not(.inset-note figure):not(.photo-row figure), .inset-note) {
+.chapter.measure :is(figure.embed-media:not(.plate):not(.tail):not(.tail-wide):not(.inset-note figure):not(.photo-row figure), .inset-note) {
   width: 46mm; margin-top: 1mm; margin-bottom: 3mm;
 }
-.pagedjs_right_page .chapter.measure :is(figure.embed-media:not(.plate):not(.inset-note figure):not(.photo-row figure), .inset-note) {
+.pagedjs_right_page .chapter.measure :is(figure.embed-media:not(.plate):not(.tail):not(.tail-wide):not(.inset-note figure):not(.photo-row figure), .inset-note) {
   float: right; clear: right; margin-left: 0; margin-right: -51mm;
 }
-.pagedjs_left_page .chapter.measure :is(figure.embed-media:not(.plate):not(.inset-note figure):not(.photo-row figure), .inset-note) {
+.pagedjs_left_page .chapter.measure :is(figure.embed-media:not(.plate):not(.tail):not(.tail-wide):not(.inset-note figure):not(.photo-row figure), .inset-note) {
   float: left; clear: left; margin-right: 0; margin-left: -51mm;
 }
-.chapter.measure figure.embed-media:not(.plate):not(.photo-row figure) img { width: 46mm; max-width: 46mm; max-height: 60mm; }
+.chapter.measure figure.embed-media:not(.plate):not(.tail):not(.tail-wide):not(.photo-row figure) img { width: 46mm; max-width: 46mm; max-height: 60mm; }
 .chapter.measure .inset-note figure.embed-media:not(.plate) { float: none; width: 46mm; margin: 0 0 2mm; }
 .chapter.measure .inset-note .hint.photo-note { width: auto; margin: 0; }
 /* Photographs side by side that belong in the margin: class "side" on the row. */
@@ -1622,6 +1622,21 @@ p + figure + p, p + .inset-note + p, p + .photo-row + p, p + .embed-media + p, p
    their link card; grey copies (scripts/mono.py), shown whole, with the date of the post. */
 .fx-inset .chapter figure.embed-media.archive:not(.plate) img { max-height: none; }
 figure.archive figcaption { white-space: normal; }
+
+/* v0.8.4: a chapter that ends at half height closes on one photograph at the foot of its page (F4-F7) */
+.fx-inset .chapter figure.embed-media.tail:not(.plate),
+.fx-inset .chapter figure.embed-media.tail-wide:not(.plate) { float: none; clear: none; width: auto; margin: 8mm 0 0; break-inside: avoid; }
+.fx-inset .chapter figure.embed-media.tail:not(.plate) img { width: 70mm; max-width: 70mm; max-height: none; }
+.fx-inset .chapter figure.embed-media.tail-wide:not(.plate) img { width: 104mm; max-width: 104mm; max-height: none; }
+.fx-inset .chapter figure.embed-media.tail:not(.plate),
+.fx-inset .chapter figure.embed-media.tail-wide:not(.plate) { width: fit-content; margin-left: auto; margin-right: auto; }
+.fx-inset .chapter figure.embed-media.tail figcaption,
+.fx-inset .chapter figure.embed-media.tail-wide figcaption { text-align: center; }
+/* A5: a photograph written in characters, at the text's width */
+.chapter figure.as-text { float: none; clear: none; margin: 10mm 0 0; break-inside: avoid; }
+.chapter figure.as-text pre { font-family: var(--font-mono); font-size: 3.55pt; line-height: 1.02; letter-spacing: 0; white-space: pre; overflow: visible;
+  margin: 0; padding: 0; border: 0; background: none; color: var(--color-text); }
+.chapter figure.as-text figcaption { margin-top: 2mm; font-family: var(--font-mono); font-size: 7pt; color: var(--color-muted); text-align: left; }
 
 /* A6: the map of the walks, beside the Geographic Location table (Catalogue) */
 #catalogue .cat-geo { display: flex; gap: 8mm; align-items: flex-start; }
