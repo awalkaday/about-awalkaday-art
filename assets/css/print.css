@@ -1684,3 +1684,12 @@ figure.archive figcaption { white-space: normal; }
 .pagedjs_page.legal-path .pagedjs_sheet::after { content: ""; position: absolute; top: 0; bottom: 0; width: 2mm; background: var(--color-board, #c9cac5); }
 .pagedjs_left_page.legal-path .pagedjs_sheet::after { right: 0; }
 .pagedjs_right_page.legal-path .pagedjs_sheet::after { left: 0; }
+
+/* v0.8.5: the network's clock. A photograph's date is the day it went online (computer clock, Belgian time),
+   not the day of the walk: in captions, on quiet pages and in walk titles it is set apart in a lighter grey. */
+.plate-page .when, .quiet-page .when, .walk-page .walk-title .when { color: #8E8E8A; }
+.plate-page figcaption .when { margin-left: 2.5mm; }
+.name-anatomy .na-day small { margin-top: 6.4mm; overflow: visible; }
+.name-anatomy .na-day::after { content: ""; position: absolute; left: 0; top: 100%; height: 6.4mm; margin-top: 0; border-left: 0.5pt solid var(--color-rule); }
+.name-anatomy .na-name { margin-bottom: 13mm; }
+.name-anatomy .na-key { margin: 4mm 0 0; text-indent: 0; font-family: var(--font-mono); font-size: 6.5pt; color: var(--color-muted); }
