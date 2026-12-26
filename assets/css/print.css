@@ -1628,8 +1628,10 @@ figure.archive figcaption { white-space: normal; }
 .fx-inset .chapter figure.embed-media.tail-wide:not(.plate) { float: none; clear: none; width: auto; margin: 8mm 0 0; break-inside: avoid; }
 .fx-inset .chapter figure.embed-media.tail:not(.plate) img { width: 70mm; max-width: 70mm; max-height: none; }
 .fx-inset .chapter figure.embed-media.tail-wide:not(.plate) img { width: 104mm; max-width: 104mm; max-height: none; }
+.fx-inset .chapter figure.embed-media.tail:not(.plate),
+.fx-inset .chapter figure.embed-media.tail-wide:not(.plate) { width: fit-content; margin-left: auto; margin-right: auto; }
 .fx-inset .chapter figure.embed-media.tail figcaption,
-.fx-inset .chapter figure.embed-media.tail-wide figcaption { text-align: left; }
+.fx-inset .chapter figure.embed-media.tail-wide figcaption { text-align: center; }
 /* A5: a photograph written in characters, at the text's width */
 .chapter figure.as-text { float: none; clear: none; margin: 10mm 0 0; break-inside: avoid; }
 .chapter figure.as-text pre { font-family: var(--font-mono); font-size: 3.55pt; line-height: 1.02; letter-spacing: 0; white-space: pre; overflow: visible;
