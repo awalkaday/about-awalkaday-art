@@ -1,0 +1,9 @@
+{%- comment -%}
+  The day strip (A1, v0.8.4): the year as a hairline with a tick at each month, and the photograph's day
+  marked by a taller black tick. The day is read from the name (awalkaday 71-2022 = day 71), never typed.
+    {% include day-strip.html token="195" %}   (or name="awalkaday 71-2022")
+  receipt="yes" adds the receipt line (A3): token number and the start of the Arweave record, linked.
+{%- endcomment -%}
+{%- if include.token -%}{%- assign ds = site.data.tokens | where: "token_id", include.token | first -%}{%- assign dsname = ds.name -%}{%- else -%}{%- assign dsname = include.name -%}{%- endif -%}
+{%- assign dsday = dsname | remove: "awalkaday " | split: "-" | first | floor -%}
+<span class="day-strip"><svg viewBox="0 0 366 8" preserveAspectRatio="none" aria-label="day {{ dsday }} of the year" role="img"><line x1="0" y1="7.5" x2="365" y2="7.5" class="ds-year"/>{%- for m in site.data.month_starts -%}<line x1="{{ m }}" y1="5.5" x2="{{ m }}" y2="7.5" class="ds-month"/>{%- endfor -%}<line x1="{{ dsday }}" y1="0" x2="{{ dsday }}" y2="7.5" class="ds-day"/></svg>{%- if include.receipt and ds -%}<span class="receipt">token {{ ds.token_id }} · <a href="https://arweave.net/{{ ds.image_txid }}">ar:{{ ds.image_txid | slice: 0, 8 }}…</a></span>{%- endif -%}</span>
