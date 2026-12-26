@@ -1638,6 +1638,19 @@ figure.archive figcaption { white-space: normal; }
   margin: 0; padding: 0; border: 0; background: none; color: var(--color-text); }
 .chapter figure.as-text figcaption { margin-top: 2mm; font-family: var(--font-mono); font-size: 7pt; color: var(--color-muted); text-align: left; }
 
+/* A6: the map of the walks, beside the Geographic Location table (Catalogue) */
+#catalogue .cat-geo { display: flex; gap: 8mm; align-items: flex-start; }
+#catalogue .cat-geo > table { flex: 0 0 74mm; width: 74mm; }
+#catalogue .cat-geo figure.town-map-fig { flex: 1 1 auto; margin: 0; }
+#catalogue .town-map { display: block; width: 88mm; height: 89mm; }
+#catalogue .town-map .tm-grid { stroke: #a9aaa5; stroke-width: 0.6; stroke-linecap: round; fill: none; }
+#catalogue .town-map .tm-dot { fill: #2b2b2b; stroke: #EDEEEA; stroke-width: 0.35; }
+#catalogue .town-map .tm-name { font-family: var(--font-mono, monospace); font-size: 2.5px; fill: #2b2b2b; paint-order: stroke; stroke: #EDEEEA; stroke-width: 0.9px; stroke-linejoin: round; }
+#catalogue .town-map-fig figcaption { font-size: 7pt; color: #6b6b67; margin-top: 2mm; }
+
+/* A7: the silent years, rows without photographs in the page's own grey, like the empty cell of the visual index */
+#catalogue tr.silent td { background: transparent; color: #a3a49f; }
+
 /* ================================================================
    v0.8.4: the day strip (A1), the receipt line (A3), the anatomy of a name (A2)
    ================================================================ */
