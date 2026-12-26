@@ -1676,3 +1676,11 @@ figure.archive figcaption { white-space: normal; }
 .name-anatomy .day-strip svg { height: 4mm; }
 .name-anatomy .na-months span { position: absolute; top: 0; }
 .name-anatomy .na-months { position: relative; height: 3mm; margin: 1mm 0 0; text-indent: 0; font-family: var(--font-mono); font-size: 6.5pt; color: var(--color-muted); }
+
+/* A4: two pathways. Pages of the legal pathway (Parallel Pathways, Project Inception, Human Identity,
+   Loss, Silence, Rebirth, Contact, the asylum credits) carry a grey edge at the spine; the artistic pathway stays white.
+   The class is set by the Paged.js handler in _layouts/impression.html; full-page photographs are left untouched. */
+.pagedjs_page.legal-path .pagedjs_sheet { position: relative; }
+.pagedjs_page.legal-path .pagedjs_sheet::after { content: ""; position: absolute; top: 0; bottom: 0; width: 2mm; background: var(--color-board, #c9cac5); }
+.pagedjs_left_page.legal-path .pagedjs_sheet::after { right: 0; }
+.pagedjs_right_page.legal-path .pagedjs_sheet::after { left: 0; }

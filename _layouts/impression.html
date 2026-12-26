@@ -37,6 +37,10 @@
       beforeParsed(content) {
         content.querySelectorAll('img[loading]').forEach(function (i) { i.setAttribute('loading', 'eager'); });
       }
+      // A4: pages that tell the legal pathway get a grey edge at the spine (see print.css, "two pathways").
+      afterPageLayout(page) {
+        if (page.querySelector('.legal') && !page.querySelector('.plate-page, .pair-page, .black-page, .still-page')) page.classList.add('legal-path');
+      }
     });
   </script>
 </head>
