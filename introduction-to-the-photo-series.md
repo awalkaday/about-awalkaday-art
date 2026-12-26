@@ -6,7 +6,7 @@ This is a series of black-and-white photographs depicting sights observed in the
 
 Near the physical endpoint of the digital odyssey, 263 of the 454 snapshots shown on Instagram were assigned unique names and identification tokens on a public blockchain, so that each picture carries its own receipt: issued by him, on that day, open to anyone who looks.
 
-Each name reads like a page of a logbook: awalkaday, the day of the year the picture was first posted, then the year. awalkaday 71-2022 is the seventy-first day of 2022, the twelfth of March; a decimal appears when one day gave more than one photograph.
+Each name reads like a page of a logbook: awalkaday, the day of the year the picture was first posted, then the year. The day is the one the computer clock gave when the picture went online, in Belgian time, not the day of the walk. awalkaday 71-2022 is the seventy-first day of 2022, the twelfth of March; a decimal appears when one day gave more than one photograph.
 
 {% embed url="https://clbxzh7mtjfyeo56l7xzmuclv74yrjpdagus55v3labbyvnxfpgq.arweave.net/EsN8n-yaS4I7vl_vllBLr_mIpeMBqS72u1gCHFW3K80" %}
 **awalkaday 168.5-2021**
