@@ -1,5 +1,7 @@
 # Blockchain Records
 
+<div class="photo-row side"><figure class="embed-media"><img data-token="34" data-arweave="https://arweave.net/pTlgP6my_2u0U-iet4EU4lg4fHNpYDXWd_AZZFXigcM" src="/assets/photos/t0034-awalkaday-176-2021.jpg" alt="An old railway station of striped brick and stone, with a taller middle part and arched windows. The wide road in front of it is empty." loading="lazy"><figcaption>awalkaday 176-2021</figcaption></figure><figure class="embed-media"><img data-token="33" data-arweave="https://arweave.net/l4RlbOrtmvHpl0xOI_uI61mfM6XUEju0QhGSoSnhVs0" src="/assets/photos/t0033-awalkaday-177-2021.jpg" alt="A dark car crosses a wide junction. Behind it, a row of shops with banks and small trimmed trees, under heavy clouds." loading="lazy"><figcaption>awalkaday 177-2021</figcaption></figure></div>
+
 According to traces of footprints found in public records, the photo odyssey was revived in the Francophone city of Bastogne. The small town, deprived of a train station, had on its main street an electronics shop. A shopkeeper facilitated human access, without asking for proofs of human identity, to an automated banking machine exchanging paper bills with blockchain currencies.&#x20;
 
 After verification at the end of 2020 of token conversion operations near a tax haven kingdom, what the photographer dreamt of was earning banknotes in cash form. His greedy dreams used to take place on a king-size bed, adjacent to a smoking chimney, below the wooden roof of a six-person Burundian family that was naturalized as Belgian by laws of the 20th century.&#x20;
@@ -53,3 +55,4 @@ Thirdly, weeks before ending on a colorful note the visual art project, a tri-co
 
 Since then, after honing his skillsets as an **Ethereum app developer** and overcoming the learning curve of hackathons, his next blockchain-based artistic projects were set in motion: [Mission Enrollment](https://mission-enrollment.daqhris.com/) first, then [Zinneke Rescue Mission](https://ethglobal.com/showcase/zinnekerescuemission-9fwjf).&#x20;
 
+<figure class="as-text" aria-label="The photograph awalkaday 256-2022, the last of the 263, rendered as monospace characters."><pre>{% include as-text-247.txt %}</pre><figcaption>awalkaday 256-2022, the last of 263, written in characters</figcaption></figure>
