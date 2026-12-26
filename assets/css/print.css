@@ -1622,3 +1622,11 @@ p + figure + p, p + .inset-note + p, p + .photo-row + p, p + .embed-media + p, p
    their link card; grey copies (scripts/mono.py), shown whole, with the date of the post. */
 .fx-inset .chapter figure.embed-media.archive:not(.plate) img { max-height: none; }
 figure.archive figcaption { white-space: normal; }
+
+/* A4: two pathways. Pages of the legal pathway (Parallel Pathways, Project Inception, Human Identity,
+   Loss, Silence, Rebirth, Contact, the asylum credits) carry a grey edge at the spine; the artistic pathway stays white.
+   The class is set by the Paged.js handler in _layouts/impression.html; full-page photographs are left untouched. */
+.pagedjs_page.legal-path .pagedjs_sheet { position: relative; }
+.pagedjs_page.legal-path .pagedjs_sheet::after { content: ""; position: absolute; top: 0; bottom: 0; width: 2mm; background: var(--color-board, #c9cac5); }
+.pagedjs_left_page.legal-path .pagedjs_sheet::after { right: 0; }
+.pagedjs_right_page.legal-path .pagedjs_sheet::after { left: 0; }

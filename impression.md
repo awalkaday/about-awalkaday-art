@@ -30,7 +30,7 @@ title: "Walking Memories — Print / PDF"
 
 {% include plate.html token="195" side="left" %}
 
-<section class="chapter measure" id="chronicle-parallel"><span class="part-mark">Walking Memories</span>
+<section class="chapter measure legal" id="chronicle-parallel"><span class="part-mark">Walking Memories</span>
 {% capture chapter %}{% include_relative _chapters/chronicle-parallel.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
@@ -77,7 +77,7 @@ title: "Walking Memories — Print / PDF"
 <div class="black-page"></div>
 <div class="black-page"></div>
 
-<section class="chapter measure" id="artist-profiling-inception"><span class="part-mark">Walking Memories</span>
+<section class="chapter measure legal" id="artist-profiling-inception"><span class="part-mark">Walking Memories</span>
 {% capture chapter %}{% include_relative _chapters/artist-profiling-inception.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
@@ -219,7 +219,7 @@ title: "Walking Memories — Print / PDF"
 
 {% include plate.html token="63" side="left" %}
 
-<section class="chapter measure" id="artist-profiling-human"><span class="part-mark">Artist Profiling</span>
+<section class="chapter measure legal" id="artist-profiling-human"><span class="part-mark">Artist Profiling</span>
 {% capture chapter %}{% include_relative _chapters/artist-profiling-human.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
@@ -231,7 +231,7 @@ title: "Walking Memories — Print / PDF"
 
 {% include plate.html token="200" side="left" %}
 
-<section class="chapter measure" id="artist-profiling-rebirth"><span class="part-mark">Artist Profiling</span>
+<section class="chapter measure legal" id="artist-profiling-rebirth"><span class="part-mark">Artist Profiling</span>
 {% capture chapter %}{% include_relative _chapters/artist-profiling-rebirth.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
@@ -242,7 +242,7 @@ title: "Walking Memories — Print / PDF"
 
 {% include plate.html token="223" side="left" %}
 
-<section class="chapter measure" id="contact"><span class="part-mark">Walking Memories</span>
+<section class="chapter measure legal" id="contact"><span class="part-mark">Walking Memories</span>
 {% capture chapter %}{% include_relative _chapters/contact.md %}{% endcapture %}
 {{ chapter | markdownify }}
 </section>
