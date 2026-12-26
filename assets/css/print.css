@@ -1635,3 +1635,29 @@ figure.archive figcaption { white-space: normal; }
 
 /* A7: the silent years, rows without photographs in the page's own grey, like the empty cell of the visual index */
 #catalogue tr.silent td { background: transparent; color: #a3a49f; }
+
+/* ================================================================
+   v0.8.4: the day strip (A1), the receipt line (A3), the anatomy of a name (A2)
+   ================================================================ */
+.day-strip { display: block; }
+.day-strip svg { display: block; width: 100%; height: 2.2mm; overflow: visible; }
+.day-strip .ds-year { stroke: var(--color-rule); stroke-width: 0.5; vector-effect: non-scaling-stroke; }
+.day-strip .ds-month { stroke: var(--color-rule); stroke-width: 0.5; vector-effect: non-scaling-stroke; }
+.day-strip .ds-day { stroke: var(--color-text); stroke-width: 1.4; vector-effect: non-scaling-stroke; }
+.day-strip .receipt { display: block; margin-top: 1mm; font-family: var(--font-mono); font-size: 6.5pt; color: var(--color-muted); letter-spacing: 0.02em; text-align: right; }
+.day-strip .receipt a { color: inherit; text-decoration: none; }
+/* on a full page: bottom right, mirroring the caption at bottom left, on the edge of the print */
+.plate-page > .day-strip { position: absolute; right: 21mm; bottom: 8.6mm; width: 52mm; }
+.plate-page.has-note > .day-strip { right: 45mm; }
+/* on a quiet page: under the name, place and date */
+.quiet-page > .day-strip { position: absolute; left: 16mm; bottom: 34mm; width: 52mm; }
+.quiet-page > .day-strip .receipt { text-align: left; }
+/* p. 19: the anatomy of a name, in the lower third of the Introduction */
+.name-anatomy { margin: 12mm 0 0; break-inside: avoid; }
+.name-anatomy .na-name { font-family: var(--font-mono); font-size: 22pt; line-height: 1; text-indent: 0; margin: 0 0 9mm; color: var(--color-text); white-space: nowrap; hyphens: none; }
+.name-anatomy .na-part { display: inline-block; vertical-align: top; text-align: left; position: relative; }
+.name-anatomy .na-part small { position: absolute; left: 0; right: 0; top: 100%; white-space: nowrap; margin-top: 2.2mm; font-size: 6.5pt; letter-spacing: 0.04em; color: var(--color-muted); border-top: 0.5pt solid var(--color-rule); padding-top: 1mm; }
+.name-anatomy .na-dash { display: inline-block; vertical-align: top; margin: 0 0.5mm; }
+.name-anatomy .day-strip svg { height: 4mm; }
+.name-anatomy .na-months span { position: absolute; top: 0; }
+.name-anatomy .na-months { position: relative; height: 3mm; margin: 1mm 0 0; text-indent: 0; font-family: var(--font-mono); font-size: 6.5pt; color: var(--color-muted); }

@@ -8,3 +8,9 @@ Near the physical endpoint of the digital odyssey, 263 of the 454 snapshots show
 
 Each name reads like a page of a logbook: awalkaday, the day of the year the picture was first posted, then the year. awalkaday 71-2022 is the seventy-first day of 2022, the twelfth of March; a decimal appears when one day gave more than one photograph.
 
+
+<div class="name-anatomy" aria-label="How a name reads: awalkaday, the series; 71, the day of the year; 2022, the year. The line below is that year, with day 71 marked.">
+<p class="na-name"><span class="na-part">awalkaday<small>the series</small></span> <span class="na-part">71<small>the day</small></span><span class="na-dash">-</span><span class="na-part">2022<small>the year</small></span></p>
+{% include day-strip.html name="awalkaday 71-2022" %}
+<p class="na-months"><span style="left: 0">Jan</span><span style="left: 24.6%">Apr</span><span style="left: 49.5%">Jul</span><span style="left: 74.6%">Oct</span></p>
+</div>
