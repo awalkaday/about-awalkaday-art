@@ -40,6 +40,7 @@ SOURCES = {
     "instagram-C4lci5_r0a8.jpg": EXT / "instagram-C4lci5_r0a8.jpg",
     "instagram-C8casQwtnMP.jpg": EXT / "instagram-C8casQwtnMP.jpg",
     "instagram-C9sw6ZeNs7x.jpg": EXT / "instagram-C9sw6ZeNs7x.jpg",
+    "gitbook-book-awalkaday-art.jpg": EXT / "gitbook-book-awalkaday-art.jpg",
     "royal-arms.svg": EXT / "coat-of-arms-of-the-king-of-the-belgians-ffa89a5b.svg",
 }
 

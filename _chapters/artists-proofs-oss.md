@@ -20,3 +20,4 @@ As a volunteer, one of his most memorable acts was standing onstage, in front of
 
 In the second half of 2024, `daqhris` began to craft an online artist's book, `book.awalkaday.art`, which spotlights various aspects of his <span class="nobr">`git`-dependent</span> artistic practice, and meets the public eye from a technical documentation platform, [GitBook](https://www.gitbook.com/).
 
+<figure class="embed-media tail-wide"><img src="/assets/mono/gitbook-book-awalkaday-art.jpg" alt="Screenshot of the online artist’s book at book.awalkaday.art, on GitBook: the title Walking Memories, its one-line description, the list of chapters at the left and the cover photograph awalkaday 251-2022."><figcaption>book.awalkaday.art, 26 December 2026</figcaption></figure>

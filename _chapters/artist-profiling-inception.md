@@ -59,3 +59,5 @@ In the absence of photographic evidence of the surreal story — made in and imp
 Until the day his exhausted mind and hypervigilant body gave an incorrect location — his father was in Rwanda, he told the male judge, though this was untrue. Then life spiraled: from the courtroom question «[Il est où ton papa?](https://genius.com/1828413)» ('Where is your father?') to spinning like a «[toupie](https://en.wiktionary.org/wiki/toupie)» ('spinning top') — untethered, directionless, out of control.
 
 At the start of 2018, inside the same camp, the walks stopped. They would wait three years for the next step.
+
+<figure class="embed-media tail"><img data-token="99" data-arweave="https://arweave.net/_3EGy4YOXg8XssWaw4_xuo22IZopRi0xlm3qkZWEKhE" src="/assets/photos/t0099-awalkaday-351-5-2017.jpg" alt="A closed iron gate and a brick wall. Behind them, a long old brick building with rows of white windows." loading="lazy"><figcaption>awalkaday 351.5-2017</figcaption></figure>
